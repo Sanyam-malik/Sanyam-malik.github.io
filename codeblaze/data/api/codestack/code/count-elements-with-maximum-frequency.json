@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/count_elements_with_maximum_frequency.java\n*/\nclass Solution {\n    public int maxFrequencyElements(int[] nums) {\n        int max = -1;\n        for(int num: nums) {\n            max = Math.max(num, max);\n        }\n\n        int[] temp = new int[max+1];\n        for(int num:nums) {\n            temp[num] += 1;\n        }\n\n        max = -1;\n        for(int t: temp) {\n            max = Math.max(max, t);\n        }\n\n        int count = 0;\n        for(int t: temp) {\n            if(max == t) count+=t;\n        }\n        return count;\n    }\n}",
-  "timestamp": "2026-12-02T20:36:39.081561926Z"
+  "timestamp": "2026-12-02T20:48:56.762719463Z"
 }

@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/toeplitz_matrix.java\n*/\nclass Solution {\n\n    public boolean isToeplitzMatrix(int[][] matrix) {\n\n        // Get the total number of rows and columns\n        int totalRows = matrix.length;\n        int totalColumns = matrix[0].length;\n\n        // Traverse each row except the last row\n        for (int currentRow = 0; currentRow < totalRows - 1; currentRow++) {\n\n            // Traverse each column except the last column\n            for (int currentColumn = 0; currentColumn < totalColumns - 1; currentColumn++) {\n\n                // Get the current element\n                int currentElement = matrix[currentRow][currentColumn];\n\n                // Get the element diagonally adjacent (bottom-right)\n                int diagonalElement = matrix[currentRow + 1][currentColumn + 1];\n\n                // Compare both elements\n                if (currentElement != diagonalElement) {\n\n                    // If they are different, the matrix is not Toeplitz\n                    return false;\n                }\n            }\n        }\n\n        // All diagonally adjacent elements matched\n        return true;\n    }\n}",
-  "timestamp": "2026-12-02T20:37:02.826504889Z"
+  "timestamp": "2026-12-02T20:49:20.551122670Z"
 }

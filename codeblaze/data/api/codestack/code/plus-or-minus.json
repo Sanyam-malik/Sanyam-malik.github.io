@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Basics/plus_or_minus.java\n*/\npackage Basics;\nimport java.io.BufferedReader;\nimport java.io.IOException;\nimport java.io.InputStreamReader;\nimport java.util.StringTokenizer;\npublic class Main {\n  public static char plusMinus(int a, int b, int c) {\n    return (a + b == c) ? '+': '-';\n  }\n  public static void main(String[] args) throws IOException {\n    BufferedReader br = new BufferedReader(new InputStreamReader(System. in ));\n    int t = Integer.parseInt(br.readLine().trim());\n    while (t-->0) {\n      StringTokenizer st = new StringTokenizer(br.readLine());\n      int a = Integer.parseInt(st.nextToken());\n      int b = Integer.parseInt(st.nextToken());\n      int c = Integer.parseInt(st.nextToken());\n      System.out.println(plusMinus(a, b, c));\n    }\n  }\n}",
-  "timestamp": "2026-12-02T20:36:55.068521611Z"
+  "timestamp": "2026-12-02T20:49:12.802568600Z"
 }

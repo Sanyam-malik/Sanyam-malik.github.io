@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/odd_swap_sort.java\n*/\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        int t = sc.nextInt();\n\n        while (t-- > 0) {\n            int n = sc.nextInt();\n\n            int lastOdd = Integer.MIN_VALUE;\n            int lastEven = Integer.MIN_VALUE;\n            boolean ok = true;\n\n            for (int i = 0; i < n; i++) {\n                int x = sc.nextInt();\n\n                if (x % 2 != 0) {\n                    if (x < lastOdd) {\n                        ok = false;\n                    }\n                    lastOdd = x;\n                } else {\n                    if (x < lastEven) {\n                        ok = false;\n                    }\n                    lastEven = x;\n                }\n            }\n\n            System.out.println(ok ? \"YES\" : \"NO\");\n        }\n\n        sc.close();\n    }\n}",
-  "timestamp": "2026-12-02T20:36:53.469373582Z"
+  "timestamp": "2026-12-02T20:49:11.202325196Z"
 }

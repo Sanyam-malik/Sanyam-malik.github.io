@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Basics/sum_of_digits.java\n*/\npackage Basics;\n\nclass Solution {\n    static int sumOfDigits(int n) {\n        // code here\n        int sum = 0;\n        while(n > 0) {\n            sum += n%10;\n            n /= 10;\n        }\n        \n        return sum;\n    }\n}",
-  "timestamp": "2026-12-02T20:37:01.501272734Z"
+  "timestamp": "2026-12-02T20:49:19.229562506Z"
 }

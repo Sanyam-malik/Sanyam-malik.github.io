@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/valid_palindrome.java\n*/\nclass Solution {\n    public boolean isPalindrome(String s) {\n        int left = 0;\n        int right = s.length() - 1;\n\n        while (left < right) {\n            if (!Character.isLetterOrDigit(s.charAt(left))) {\n                left++;\n                continue;\n            }\n\n            if (!Character.isLetterOrDigit(s.charAt(right))) {\n                right--;\n                continue;\n            }\n\n            if (Character.toLowerCase(s.charAt(left)) !=\n                Character.toLowerCase(s.charAt(right))) {\n                return false;\n            }\n\n            left++;\n            right--;\n        }\n\n        return true;\n    }\n}",
-  "timestamp": "2026-12-02T20:37:04.423827900Z"
+  "timestamp": "2026-12-02T20:49:22.159141631Z"
 }

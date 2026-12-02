@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/binary_subarrays_with_sum.java\n*/\nclass Solution {\n    public int numSubarraysWithSum(int[] nums, int goal) {\n        return atMost(nums, goal) - atMost(nums, goal - 1);\n    }\n\n    private int atMost(int[] nums, int goal) {\n        if (goal < 0) return 0;\n\n        int left = 0;\n        int sum = 0;\n        int count = 0;\n\n        for (int right = 0; right < nums.length; right++) {\n            sum += nums[right];\n\n            while (sum > goal) {\n                sum -= nums[left++];\n            }\n\n            count += right - left + 1;\n        }\n\n        return count;\n    }\n}",
-  "timestamp": "2026-12-02T20:36:37.477934221Z"
+  "timestamp": "2026-12-02T20:48:55.162575896Z"
 }

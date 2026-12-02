@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/running_sum_of_1d_array.java\n*/\nclass Solution {\n    public int[] runningSum(int[] nums) {\n        int[] prefixNum = new int[nums.length];\n        prefixNum[0] = nums[0];\n        for(int i=1; i<nums.length;i++) {\n            prefixNum[i] = nums[i] + prefixNum[i-1];\n        }\n        return prefixNum;\n    }\n}",
-  "timestamp": "2026-12-02T20:36:58.273940041Z"
+  "timestamp": "2026-12-02T20:49:16.030718312Z"
 }
