@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Prefix Max Array",
+    "slug": "prefix-max-array",
+    "description": null,
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://learnyard.com/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-12-01",
+    "filename": "prefix_max_array.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "8s4HdTfVT7CRD2NElY3ARQ"
+  },
+  "timestamp": "2026-12-02T20:36:26.749124552Z"
+}

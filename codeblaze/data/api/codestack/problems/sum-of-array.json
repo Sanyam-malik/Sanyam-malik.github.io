@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Sum of Array",
+    "slug": "sum-of-array",
+    "description": "<p>Given an integer array <strong>arr[]</strong>, return the sum<strong> </strong>of all elements of arr.</p><p><br></p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [1, 2, 3, 4]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 10</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 1 + 2 + 3 + 4 = 10.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [1, 3, 3]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 7</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation:&nbsp;1 + 3 + 3 = 7.</div></div><p><br></p><p><strong>Constraints:</strong></p><p>0 ≤ arr.size() ≤ 10<sup>5</sup></p><p>0 ≤ arr[i] ≤ 10<sup>4</sup></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/sum-all-array-elements/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-29",
+    "filename": "sum_of_array.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "XaW3Ooo2R8666IvmBK8BEw"
+  },
+  "timestamp": "2026-12-02T20:36:32.359536060Z"
+}

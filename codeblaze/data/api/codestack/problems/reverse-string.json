@@ -1,0 +1,95 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Reverse String",
+    "slug": "reverse-string",
+    "description": "<p>Write a function that reverses a string. The input string is given as an array of characters <code>s</code>.</p><p>You must do this by modifying the input array <a href=\"https://en.wikipedia.org/wiki/In-place_algorithm\" rel=\"noopener noreferrer\" target=\"_blank\">in-place</a> with <code>O(1)</code> extra memory.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = [\"h\",\"e\",\"l\",\"l\",\"o\"]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [\"o\",\"l\",\"l\",\"e\",\"h\"]</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = [\"H\",\"a\",\"n\",\"n\",\"a\",\"h\"]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [\"h\",\"a\",\"n\",\"n\",\"a\",\"H\"]</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>s[i]</code> is a <a href=\"https://en.wikipedia.org/wiki/ASCII#Printable_characters\" rel=\"noopener noreferrer\" target=\"_blank\">printable ascii character</a>.</li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://leetcode.com/problems/reverse-string/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-11",
+    "filename": "reverse_string.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Atiie6DuQCGwQWciQo5xg",
+        "color_light": "#a7b7ca",
+        "color_dark": "#85812b"
+      },
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "HKGAi6bSSeucnWyIzJ0XoQ",
+        "color_light": "#fdf5b7",
+        "color_dark": "#2c5a47"
+      },
+      {
+        "name": "Adobe",
+        "slug": "adobe",
+        "logo": null,
+        "gitSynced": true,
+        "id": "zUU2231Tgm2sk30BTOpSw",
+        "color_light": "#dbfac8",
+        "color_dark": "#4c4562"
+      },
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "7fcNGsA9SlWYbFFByll1w",
+        "color_light": "#bccde5",
+        "color_dark": "#371f66"
+      },
+      {
+        "name": "Tcs",
+        "slug": "tcs",
+        "logo": null,
+        "gitSynced": true,
+        "id": "frgPLI0nS5yhLVcooEkFg",
+        "color_light": "#d8b5c4",
+        "color_dark": "#379c27"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "22KGGxJeSe60b0dfS3ShxQ",
+        "color_light": "#fbf4dd",
+        "color_dark": "#897e2e"
+      },
+      {
+        "name": "Intel",
+        "slug": "intel",
+        "logo": null,
+        "gitSynced": true,
+        "id": "bxbvVWNNRKehIfxqEtyLZg",
+        "color_light": "#acb5bc",
+        "color_dark": "#67365a"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "4cwcBHSCRC6NEjtQbR3QDg"
+  },
+  "timestamp": "2026-12-02T20:36:28.077924981Z"
+}

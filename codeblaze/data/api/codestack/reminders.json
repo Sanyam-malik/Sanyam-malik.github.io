@@ -1,0 +1,28 @@
+{
+  "message": "success",
+  "reminders": [
+    {
+      "name": "Monthly Contest",
+      "slug": "monthly-contest",
+      "description": "Solve Problem Every Month to enhance your skills.",
+      "recurrence": "MONTHLY",
+      "date": null,
+      "gitSynced": true,
+      "id": "jNomuAQEa51kju3NqmnQ",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "name": "Weekly Contest",
+      "slug": "weekly-contest",
+      "description": "Solve Problem Every Weekday to enhance your skills.",
+      "recurrence": "EVERY_SATURDAY",
+      "date": null,
+      "gitSynced": true,
+      "id": "XLr82Bp3RqSFfJyCFpHEJQ",
+      "start_time": "18:30:00",
+      "end_time": "20:00:00"
+    }
+  ],
+  "timestamp": "2026-12-02T20:36:01.774641479Z"
+}

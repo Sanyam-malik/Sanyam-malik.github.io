@@ -1,0 +1,104 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Find Pivot Index",
+    "slug": "find-pivot-index",
+    "description": "<p>Given an array of integers <code>nums</code>, calculate the <strong>pivot index</strong> of this array.</p><p>The <strong>pivot index</strong> is the index where the sum of all the numbers <strong>strictly</strong> to the left of the index is equal to the sum of all the numbers <strong>strictly</strong> to the index's right.</p><p>If the index is on the left edge of the array, then the left sum is <code>0</code> because there are no elements to the left. This also applies to the right edge of the array.</p><p>Return <em>the </em><strong><em>leftmost pivot index</em></strong>. If no such index exists, return <code>-1</code>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [1,7,3,6,5,6]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 3</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation:</div><div class=\"ql-code-block\" data-language=\"plain\">The pivot index is 3.</div><div class=\"ql-code-block\" data-language=\"plain\">Left sum = nums[0] + nums[1] + nums[2] = 1 + 7 + 3 = 11</div><div class=\"ql-code-block\" data-language=\"plain\">Right sum = nums[4] + nums[5] = 5 + 6 = 11</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [1,2,3]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: -1</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation:</div><div class=\"ql-code-block\" data-language=\"plain\">There is no index that satisfies the conditions in the problem statement.</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [2,1,-1]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 0</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation:</div><div class=\"ql-code-block\" data-language=\"plain\">The pivot index is 0.</div><div class=\"ql-code-block\" data-language=\"plain\">Left sum = 0 (no elements to the left of index 0)</div><div class=\"ql-code-block\" data-language=\"plain\">Right sum = nums[1] + nums[2] = 1 + -1 = 0</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= nums.length &lt;= 10<sup>4</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>-1000 &lt;= nums[i] &lt;= 1000</code></li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://leetcode.com/problems/find-pivot-index/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-10",
+    "filename": "find_pivot_index.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "7fcNGsA9SlWYbFFByll1w",
+        "color_light": "#bccde5",
+        "color_dark": "#371f66"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "22KGGxJeSe60b0dfS3ShxQ",
+        "color_light": "#fbf4dd",
+        "color_dark": "#897e2e"
+      },
+      {
+        "name": "Google",
+        "slug": "google",
+        "logo": null,
+        "gitSynced": true,
+        "id": "78xVxGmFQO2iSXQQalQkiw",
+        "color_light": "#c6b4e9",
+        "color_dark": "#80489c"
+      },
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "HKGAi6bSSeucnWyIzJ0XoQ",
+        "color_light": "#fdf5b7",
+        "color_dark": "#2c5a47"
+      },
+      {
+        "name": "Goldman Sachs",
+        "slug": "goldman-sachs",
+        "logo": null,
+        "gitSynced": true,
+        "id": "nI9qYkhVQAqnKMgFwa7qAg",
+        "color_light": "#c6a9db",
+        "color_dark": "#298641"
+      },
+      {
+        "name": "Cisco",
+        "slug": "cisco",
+        "logo": null,
+        "gitSynced": true,
+        "id": "ZSvt4xK9Q0eossifBC6gfQ",
+        "color_light": "#b5e4a6",
+        "color_dark": "#583983"
+      },
+      {
+        "name": "Expedia",
+        "slug": "expedia",
+        "logo": null,
+        "gitSynced": true,
+        "id": "0X5Oo6dHQzOjwavjFv7cLw",
+        "color_light": "#cdcea8",
+        "color_dark": "#643861"
+      },
+      {
+        "name": "Adobe",
+        "slug": "adobe",
+        "logo": null,
+        "gitSynced": true,
+        "id": "zUU2231Tgm2sk30BTOpSw",
+        "color_light": "#dbfac8",
+        "color_dark": "#4c4562"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "2kNOrW3kStq5zRsGb3iJkA"
+  },
+  "timestamp": "2026-12-02T20:36:13.598867783Z"
+}

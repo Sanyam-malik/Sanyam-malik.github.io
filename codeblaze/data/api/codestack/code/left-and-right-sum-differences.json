@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Arrays/left_and_right_sum_differences.java\n*/\nclass Solution {\n    public int[] leftRightDifference(int[] nums) {\n        int n = nums.length;\n        int[] leftSum = new int[n];\n        int[] rightSum = new int[n];\n\n        for (int i = 1; i < n; i++) {\n            // left sum (forward)\n            leftSum[i] = leftSum[i - 1] + nums[i - 1];\n\n            // right sum (backward)\n            rightSum[n - i - 1] = rightSum[n - i] + nums[n - i];\n        }\n\n        int[] result = new int[n];\n        for (int i = 0; i < n; i++) {\n            result[i] = Math.abs(leftSum[i] - rightSum[i]);\n        }\n\n        return result;\n    }\n}",
+  "timestamp": "2026-12-02T20:36:45.479420038Z"
+}

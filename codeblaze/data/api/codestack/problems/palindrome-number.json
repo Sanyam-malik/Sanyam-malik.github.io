@@ -1,0 +1,113 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Palindrome Number",
+    "slug": "palindrome-number",
+    "description": "<p>Given an integer <code>x</code>, return <code>true</code> if <code>x</code> is a , and <code>false</code> otherwise.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: x = 121</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 121 reads as 121 from left to right and from right to left.</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: x = -121</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: x = 10</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: Reads 01 from right to left. Therefore it is not a palindrome.</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>-2<sup>31</sup> &lt;= x &lt;= 2<sup>31</sup> - 1</code></li></ol><p> </p><p><strong>Follow up:</strong> Could you solve it without converting the integer to a string?</p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://leetcode.com/problems/palindrome-number/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-02",
+    "filename": "palindrome_number.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Google",
+        "slug": "google",
+        "logo": null,
+        "gitSynced": true,
+        "id": "78xVxGmFQO2iSXQQalQkiw",
+        "color_light": "#c6b4e9",
+        "color_dark": "#80489c"
+      },
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "7fcNGsA9SlWYbFFByll1w",
+        "color_light": "#bccde5",
+        "color_dark": "#371f66"
+      },
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Atiie6DuQCGwQWciQo5xg",
+        "color_light": "#a7b7ca",
+        "color_dark": "#85812b"
+      },
+      {
+        "name": "Bloomberg",
+        "slug": "bloomberg",
+        "logo": null,
+        "gitSynced": true,
+        "id": "gSyuUqSGaPFAHbteFXg",
+        "color_light": "#cacfc2",
+        "color_dark": "#9d7455"
+      },
+      {
+        "name": "Adobe",
+        "slug": "adobe",
+        "logo": null,
+        "gitSynced": true,
+        "id": "zUU2231Tgm2sk30BTOpSw",
+        "color_light": "#dbfac8",
+        "color_dark": "#4c4562"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "22KGGxJeSe60b0dfS3ShxQ",
+        "color_light": "#fbf4dd",
+        "color_dark": "#897e2e"
+      },
+      {
+        "name": "Yahoo",
+        "slug": "yahoo",
+        "logo": null,
+        "gitSynced": true,
+        "id": "TGt5CGmaQICITpE27af9nA",
+        "color_light": "#a5f3f9",
+        "color_dark": "#717372"
+      },
+      {
+        "name": "Uber",
+        "slug": "uber",
+        "logo": null,
+        "gitSynced": true,
+        "id": "5mnugnMDRtODUDATjNPQQ",
+        "color_light": "#e0a29f",
+        "color_dark": "#823c29"
+      },
+      {
+        "name": "Accenture",
+        "slug": "accenture",
+        "logo": null,
+        "gitSynced": true,
+        "id": "87dwronzQD2B2pPGliqEug",
+        "color_light": "#eedefd",
+        "color_dark": "#684f99"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "VZzC1viPRHm0djA8MwhAww"
+  },
+  "timestamp": "2026-12-02T20:36:25.127969712Z"
+}

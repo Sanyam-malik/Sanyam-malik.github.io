@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Reverse Only Letters",
+    "slug": "reverse-only-letters",
+    "description": "<p>Given a string <code>s</code>, reverse the string according to the following rules:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>All the characters that are not English letters remain in the same position.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>All the English letters (lowercase or uppercase) should be reversed.</li></ol><p>Return <code>s</code><em> after reversing it</em>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"ab-cd\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: \"dc-ba\"</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"a-bC-dEf-ghIj\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: \"j-Ih-gfE-dCba\"</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"Test1ng-Leet=code-Q!\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: \"Qedo1ct-eeLg=ntse-T!\"</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= s.length &lt;= 100</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>s</code> consists of characters with ASCII values in the range <code>[33, 122]</code>.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>s</code> does not contain <code>'\\\"'</code> or <code>'\\\\'</code>.</li></ol><p><br></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://leetcode.com/problems/reverse-only-letters/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-02",
+    "filename": "reverse_only_letters.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Atiie6DuQCGwQWciQo5xg",
+        "color_light": "#a7b7ca",
+        "color_dark": "#85812b"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "mW3Lz8BSxKLdpMjUoNMiA"
+  },
+  "timestamp": "2026-12-02T20:36:27.807644963Z"
+}

@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Arrays/count_occurrences_in_sorted.java\n*/\nclass Solution {\n    \n    int findBound(int[] nums, int target, boolean first) {\n        int start = 0;\n        int end = nums.length - 1;\n        int ans = -1;\n\n        while (start <= end) {\n            int mid = start + (end - start) / 2;\n\n            if (nums[mid] == target) {\n                ans = mid;\n\n                if (first) {\n                    end = mid - 1;      // keep searching left\n                } else {\n                    start = mid + 1;    // keep searching right\n                }\n            } else if (nums[mid] < target) {\n                start = mid + 1;\n            } else {\n                end = mid - 1;\n            }\n        }\n\n        return ans;\n    }\n    \n    int countFreq(int[] arr, int target) {\n        // code here\n        int first = findBound(arr, target, true);\n        if(first == -1) {\n            return 0;\n        }\n        \n        int last = findBound(arr, target, false);\n        \n        return last - first + 1;\n    }\n\n}",
+  "timestamp": "2026-12-02T20:36:39.882208002Z"
+}

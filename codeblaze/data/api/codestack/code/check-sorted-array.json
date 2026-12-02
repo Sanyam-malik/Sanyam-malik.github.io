@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Arrays/check_sorted_array.java\n*/\nclass Solution {\n    public boolean isSorted(int[] arr) {\n        // code here\n        \n        boolean isSorted = true;\n        for(int i=1;i<arr.length;i++) {\n            if(arr[i-1] > arr[i]) {\n                isSorted = false;\n                break;\n            }\n        }\n        \n        return isSorted;\n    }\n}",
+  "timestamp": "2026-12-02T20:36:38.277646296Z"
+}

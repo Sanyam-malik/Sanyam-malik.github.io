@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Toeplitz Matrix",
+    "slug": "toeplitz-matrix",
+    "description": "<p>Given an <code>m x n</code> <code>matrix</code>, return <code><em>true</em></code><em> if the matrix is Toeplitz. Otherwise, return </em><code><em>false</em></code><em>.</em></p><p>A matrix is <strong>Toeplitz</strong> if every diagonal from top-left to bottom-right has the same elements.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: matrix = [[1,2,3,4],[5,1,2,3],[9,5,1,2]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation:</div><div class=\"ql-code-block\" data-language=\"plain\">In the above grid, the&nbsp;diagonals are:</div><div class=\"ql-code-block\" data-language=\"plain\">\"[9]\", \"[5, 5]\", \"[1, 1, 1]\", \"[2, 2, 2]\", \"[3, 3]\", \"[4]\".</div><div class=\"ql-code-block\" data-language=\"plain\">In each diagonal all elements are the same, so the answer is True.</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: matrix = [[1,2],[2,2]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation:</div><div class=\"ql-code-block\" data-language=\"plain\">The diagonal \"[1, 2]\" has different elements.</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>m == matrix.length</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>n == matrix[i].length</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= m, n &lt;= 20</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>0 &lt;= matrix[i][j] &lt;= 99</code></li></ol><p> </p><p><strong>Follow up:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>What if the <code>matrix</code> is stored on disk, and the memory is limited such that you can only load at most one row of the matrix into the memory at once?</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>What if the <code>matrix</code> is so large that you can only load up a partial row into the memory at once?</li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://leetcode.com/problems/toeplitz-matrix/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-07",
+    "filename": "toeplitz_matrix.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "tov4gf5IStqxALOtB8jQA"
+  },
+  "timestamp": "2026-12-02T20:36:33.957100174Z"
+}

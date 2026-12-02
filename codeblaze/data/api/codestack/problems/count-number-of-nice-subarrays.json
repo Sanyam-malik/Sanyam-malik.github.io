@@ -1,0 +1,75 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Count Number of Nice Subarrays",
+    "slug": "count-number-of-nice-subarrays",
+    "description": "<p>Given an array of integers <code>nums</code> and an integer <code>k</code>. A continuous subarray is called <strong>nice</strong> if there are <code>k</code> odd numbers on it.</p><p>Return <em>the number of </em><strong><em>nice</em></strong><em> sub-arrays</em>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [1,1,2,1,1], k = 3</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 2</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The only sub-arrays with 3 odd numbers are [1,1,2,1] and [1,2,1,1].</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [2,4,6], k = 1</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 0</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: There are no odd numbers in the array.</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [2,2,2,1,2,2,1,2,2,2], k = 2</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 16</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= nums.length &lt;= 50000</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= nums[i] &lt;= 10^5</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= k &lt;= nums.length</code></li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-11-10",
+    "filename": "count_number_of_nice_subarrays.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Atiie6DuQCGwQWciQo5xg",
+        "color_light": "#a7b7ca",
+        "color_dark": "#85812b"
+      },
+      {
+        "name": "Adobe",
+        "slug": "adobe",
+        "logo": null,
+        "gitSynced": true,
+        "id": "zUU2231Tgm2sk30BTOpSw",
+        "color_light": "#dbfac8",
+        "color_dark": "#4c4562"
+      },
+      {
+        "name": "Booking.com",
+        "slug": "booking-com",
+        "logo": null,
+        "gitSynced": true,
+        "id": "JF9JhSnIS7adhZ46SXY37A",
+        "color_light": "#b9b5cb",
+        "color_dark": "#985550"
+      },
+      {
+        "name": "Roblox",
+        "slug": "roblox",
+        "logo": null,
+        "gitSynced": true,
+        "id": "my5fZ3CTRQOsSeKVsAv7g",
+        "color_light": "#f9b6f8",
+        "color_dark": "#53274a"
+      }
+    ],
+    "remarks": [
+      {
+        "remark": "At Most Technique",
+        "slug": "at-most-technique",
+        "gitSynced": true,
+        "id": "bRoEsbglTeGgl519HasNhA"
+      }
+    ],
+    "concepts": [],
+    "id": "abYIjVQXWZmEKqMbABTQ"
+  },
+  "timestamp": "2026-12-02T20:36:10.547715507Z"
+}

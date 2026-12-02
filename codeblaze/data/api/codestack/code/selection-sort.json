@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Arrays/selection_sort.java\n*/\nclass Solution {\n    void selectionSort(int[] arr) {\n        // code here\n        for(int i=0;i<arr.length;i++) {\n            int minIndex = i;\n            for(int j=i+1; j<arr.length;j++) {\n                if(arr[minIndex] > arr[j]) {\n                    minIndex = j;\n                }\n            }\n            \n            swap(arr, i, minIndex);\n        }\n    }\n    \n    public void swap(int[] arr, int i, int j) {\n        int temp = arr[i];\n        arr[i] = arr[j];\n        arr[j] = temp;\n    }\n}",
+  "timestamp": "2026-12-02T20:36:58.816724237Z"
+}

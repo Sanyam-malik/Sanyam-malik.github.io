@@ -1,0 +1,59 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Count Occurrences in Sorted",
+    "slug": "count-occurrences-in-sorted",
+    "description": "<p>Given a sorted<strong> </strong>array <strong>arr[] </strong>and a number <strong>target</strong>, find the number of occurrences of target in given array. </p><p><br></p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [1, 1, 2, 2, 2, 2, 3], target = 2</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 4</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: target = 2 occurs 4 times in the given array so the output is 4.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [1, 1, 2, 2, 2, 2, 3], target = 4</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 0</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: target = 4 is not present in the given array so the output is 0.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [8, 9, 10, 12, 12, 12], target = 12</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 3</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: target = 12 occurs 3 times in the given array so the output is 3.</div></div><p><br></p><p><strong>Constraints:</strong></p><p>1 ≤ arr.size(), arr[i], target ≤ 10<sup>6</sup></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/number-of-occurrence2259/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-10-29",
+    "filename": "count_occurrences_in_sorted.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Zoho",
+        "slug": "zoho",
+        "logo": null,
+        "gitSynced": true,
+        "id": "0FhgaWlfTzmR8MY723biQ",
+        "color_light": "#eac8d1",
+        "color_dark": "#635348"
+      },
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Atiie6DuQCGwQWciQo5xg",
+        "color_light": "#a7b7ca",
+        "color_dark": "#85812b"
+      },
+      {
+        "name": "Makemytrip",
+        "slug": "makemytrip",
+        "logo": null,
+        "gitSynced": true,
+        "id": "S5PCGw90QPS5OFLK9LOw",
+        "color_light": "#e7fdad",
+        "color_dark": "#246d6b"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "sVQp5aJ1Qxm6V9zXyn4CBA"
+  },
+  "timestamp": "2026-12-02T20:36:10.830359501Z"
+}

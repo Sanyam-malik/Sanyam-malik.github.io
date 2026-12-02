@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Arrays/erase_first_or_second_letter.java\n*/\nimport java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        int t = sc.nextInt();\n\n        while (t-- > 0) {\n            int n = sc.nextInt();\n            String s = sc.next();\n\n            boolean[] seen = new boolean[26];\n            int distinct = 0;\n            long ans = 0;\n\n            for (int i = 0; i < n; i++) {\n                int idx = s.charAt(i) - 'a';\n\n                if (!seen[idx]) {\n                    seen[idx] = true;\n                    distinct++;\n                }\n\n                ans += distinct;\n            }\n\n            System.out.println(ans);\n        }\n\n        sc.close();\n    }\n}",
+  "timestamp": "2026-12-02T20:36:41.732174169Z"
+}

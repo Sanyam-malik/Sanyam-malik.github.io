@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Number of Employees Who Met the Target",
+    "slug": "number-of-employees-who-met-the-target",
+    "description": "<p>There are <code>n</code> employees in a company, numbered from <code>0</code> to <code>n - 1</code>. Each employee <code>i</code> has worked for <code>hours[i]</code> hours in the company.</p><p>The company requires each employee to work for <strong>at least</strong> <code>target</code> hours.</p><p>You are given a <strong>0-indexed</strong> array of non-negative integers <code>hours</code> of length <code>n</code> and a non-negative integer <code>target</code>.</p><p>Return <em>the integer denoting the number of employees who worked at least</em> <code>target</code> <em>hours</em>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: hours = [0,1,2,3,4], target = 2</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 3</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The company wants each employee to work for at least 2 hours.</div><div class=\"ql-code-block\" data-language=\"plain\">- Employee 0 worked for 0 hours and didn't meet the target.</div><div class=\"ql-code-block\" data-language=\"plain\">- Employee 1 worked for 1 hours and didn't meet the target.</div><div class=\"ql-code-block\" data-language=\"plain\">- Employee 2 worked for 2 hours and met the target.</div><div class=\"ql-code-block\" data-language=\"plain\">- Employee 3 worked for 3 hours and met the target.</div><div class=\"ql-code-block\" data-language=\"plain\">- Employee 4 worked for 4 hours and met the target.</div><div class=\"ql-code-block\" data-language=\"plain\">There are 3 employees who met the target.</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: hours = [5,1,4,2,2], target = 6</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 0</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The company wants each employee to work for at least 6 hours.</div><div class=\"ql-code-block\" data-language=\"plain\">There are 0 employees who met the target.</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= n == hours.length &lt;= 50</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>0 &lt;= hours[i], target &lt;= 10<sup>5</sup></code></li></ol><p><br></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://leetcode.com/problems/number-of-employees-who-met-the-target/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-29",
+    "filename": "number_of_employees_who_met_the_target.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "xWHWD1dPS286xBmJy3cVg"
+  },
+  "timestamp": "2026-12-02T20:36:23.516773033Z"
+}

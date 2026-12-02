@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Sum of Round Numbers",
+    "slug": "sum-of-round-numbers",
+    "description": "<p>A positive (strictly greater than zero) integer is called round if it is of the form d00...0. In other words, a positive integer is round if all its digits except the leftmost (most significant) are equal to zero. In particular, all numbers from 1 to 9 (inclusive) are round.</p><p>For example, the following numbers are round: 4000, 1, 9, 800, 90. The following numbers are not round: 110, 707, 222, 1001.</p><p>You are given a positive integer <em>n</em> (1≤<em>n</em>≤104). Represent the number <em>n</em> as a sum of round numbers using the minimum number of summands (addends). In other words, you need to represent the given number <em>n</em> as a sum of the least number of terms, each of which is a round number.</p><p>Input</p><p>The first line contains an integer <em>t</em> (1≤<em>t</em>≤104) — the number of test cases in the input. Then <em>t</em> test cases follow.</p><p>Each test case is a line containing an integer <em>n</em> (1≤<em>n</em>≤104).</p><p>Output</p><p>Print <em>t</em> answers to the test cases. Each answer must begin with an integer <em>k</em> — the minimum number of summands. Next, <em>k</em> terms must follow, each of which is a round number, and their sum is <em>n</em>. The terms can be printed in any order. If there are several answers, print any of them.</p><p><br></p><p>Example</p><p>Input</p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">5</div><div class=\"ql-code-block\" data-language=\"plain\">5009</div><div class=\"ql-code-block\" data-language=\"plain\">7</div><div class=\"ql-code-block\" data-language=\"plain\">9876</div><div class=\"ql-code-block\" data-language=\"plain\">10000</div><div class=\"ql-code-block\" data-language=\"plain\">10</div></div><p>Output</p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">2</div><div class=\"ql-code-block\" data-language=\"plain\">5000 9</div><div class=\"ql-code-block\" data-language=\"plain\">1</div><div class=\"ql-code-block\" data-language=\"plain\">7 </div><div class=\"ql-code-block\" data-language=\"plain\">4</div><div class=\"ql-code-block\" data-language=\"plain\">800 70 6 9000 </div><div class=\"ql-code-block\" data-language=\"plain\">1</div><div class=\"ql-code-block\" data-language=\"plain\">10000 </div><div class=\"ql-code-block\" data-language=\"plain\">1</div><div class=\"ql-code-block\" data-language=\"plain\">10 </div></div><p><br></p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "lrxr2JWCTjKJPzLVwzY4gA"
+    },
+    "url": "https://codeforces.com/contest/1352/problem/A",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-28",
+    "filename": "sum_of_round_numbers.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "oeS7uvNBRpK9xnvRHHwxbQ"
+  },
+  "timestamp": "2026-12-02T20:36:33.162650015Z"
+}

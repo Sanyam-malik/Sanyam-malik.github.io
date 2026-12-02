@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Arrays/buy_two_chocolates.java\n*/\nclass Solution {\n    public int buyChoco(int[] prices, int money) {\n        int min = Integer.MAX_VALUE;\n        int secMin = Integer.MAX_VALUE;\n\n        for(int price : prices) {\n            if(price < min) {\n                secMin = min;\n                min = price;\n            } else if(price < secMin) {  // use else if + remove price != min\n                secMin = price;\n            }\n        }\n\n        if(min + secMin <= money) {\n            return money - (min + secMin);\n        } else {\n            return money;\n        }\n    }\n}",
+  "timestamp": "2026-12-02T20:36:38.009178700Z"
+}

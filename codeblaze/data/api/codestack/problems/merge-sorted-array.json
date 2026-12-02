@@ -1,0 +1,113 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Merge Sorted Array",
+    "slug": "merge-sorted-array",
+    "description": "<p>You are given two integer arrays <code>nums1</code> and <code>nums2</code>, sorted in <strong>non-decreasing order</strong>, and two integers <code>m</code> and <code>n</code>, representing the number of elements in <code>nums1</code> and <code>nums2</code> respectively.</p><p><strong>Merge</strong> <code>nums1</code> and <code>nums2</code> into a single array sorted in <strong>non-decreasing order</strong>.</p><p>The final sorted array should not be returned by the function, but instead be <em>stored inside the array </em><code>nums1</code>. To accommodate this, <code>nums1</code> has a length of <code>m + n</code>, where the first <code>m</code> elements denote the elements that should be merged, and the last <code>n</code> elements are set to <code>0</code> and should be ignored. <code>nums2</code> has a length of <code>n</code>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums1 = [1,2,3,0,0,0], m = 3, nums2 = [2,5,6], n = 3</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1,2,2,3,5,6]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The arrays we are merging are [1,2,3] and [2,5,6].</div><div class=\"ql-code-block\" data-language=\"plain\">The result of the merge is [1,2,2,3,5,6] with the underlined elements coming from nums1.</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums1 = [1], m = 1, nums2 = [], n = 0</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The arrays we are merging are [1] and [].</div><div class=\"ql-code-block\" data-language=\"plain\">The result of the merge is [1].</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums1 = [0], m = 0, nums2 = [1], n = 1</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The arrays we are merging are [] and [1].</div><div class=\"ql-code-block\" data-language=\"plain\">The result of the merge is [1].</div><div class=\"ql-code-block\" data-language=\"plain\">Note that because m = 0, there are no elements in nums1. The 0 is only there to ensure the merge result can fit in nums1.</div></div>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://leetcode.com/problems/merge-sorted-array/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-25",
+    "filename": "merge_sorted_array.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "7fcNGsA9SlWYbFFByll1w",
+        "color_light": "#bccde5",
+        "color_dark": "#371f66"
+      },
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "HKGAi6bSSeucnWyIzJ0XoQ",
+        "color_light": "#fdf5b7",
+        "color_dark": "#2c5a47"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "22KGGxJeSe60b0dfS3ShxQ",
+        "color_light": "#fbf4dd",
+        "color_dark": "#897e2e"
+      },
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Atiie6DuQCGwQWciQo5xg",
+        "color_light": "#a7b7ca",
+        "color_dark": "#85812b"
+      },
+      {
+        "name": "Linkedin",
+        "slug": "linkedin",
+        "logo": null,
+        "gitSynced": true,
+        "id": "w1sOK0SPTIma6oCzISQCqw",
+        "color_light": "#edbdba",
+        "color_dark": "#444d47"
+      },
+      {
+        "name": "Bloomberg",
+        "slug": "bloomberg",
+        "logo": null,
+        "gitSynced": true,
+        "id": "gSyuUqSGaPFAHbteFXg",
+        "color_light": "#cacfc2",
+        "color_dark": "#9d7455"
+      },
+      {
+        "name": "Indeed",
+        "slug": "indeed",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Ren3BjqdSg69WiiXgcVFIQ",
+        "color_light": "#ccc9e4",
+        "color_dark": "#3d9b1f"
+      },
+      {
+        "name": "Uber",
+        "slug": "uber",
+        "logo": null,
+        "gitSynced": true,
+        "id": "5mnugnMDRtODUDATjNPQQ",
+        "color_light": "#e0a29f",
+        "color_dark": "#823c29"
+      },
+      {
+        "name": "Oracle",
+        "slug": "oracle",
+        "logo": null,
+        "gitSynced": true,
+        "id": "3A2TZV5TXaDtsRi6i7Eg",
+        "color_light": "#fec8e9",
+        "color_dark": "#509689"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "Qo2iZXTbQ9WwNNppDoDUmA"
+  },
+  "timestamp": "2026-12-02T20:36:21.374294563Z"
+}

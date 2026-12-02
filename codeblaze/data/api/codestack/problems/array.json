@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Array",
+    "slug": "array",
+    "description": "<p>Vitaly has an array of <em>n</em> distinct integers. Vitaly wants to divide this array into three non-empty sets so as the following conditions hold:</p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>The product of all numbers in the first set is less than zero ( &lt; 0).</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>The product of all numbers in the second set is greater than zero ( &gt; 0).</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>The product of all numbers in the third set is equal to zero.</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Each number from the initial array must occur in exactly one set.</li></ol><p>Help Vitaly. Divide the given array.</p><p><br></p><p>Example 1</p><p>Input: </p><p>3</p><p>-1 2 0</p><p><br></p><p>Output:</p><p>1 -1</p><p>1 2</p><p>1 0</p><p><br></p><p>Example 2</p><p>Input:</p><p>4</p><p>-1 -2 -3 0</p><p><br></p><p>Output:</p><p>1 -1</p><p>2 -3 -2</p><p>1 0</p><p><br></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://codeforces.com/problemset/problem/300/A",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-01",
+    "filename": "array.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "EX9PTGoySy654G8Q1AWNEw"
+  },
+  "timestamp": "2026-12-02T20:36:07.885064187Z"
+}

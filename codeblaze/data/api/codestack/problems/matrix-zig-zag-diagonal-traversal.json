@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Matrix Zig Zag Diagonal Traversal",
+    "slug": "matrix-zig-zag-diagonal-traversal",
+    "description": "<p>Given a square matrix <strong>mat[][]</strong>, find its diagonal pattern, where the elements are arranged linearly by traversing the matrix diagonally, as illustrated in the examples below.</p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: mat[][] = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1, 2, 4, 7, 5, 3, 6, 8, 9]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: </div><div class=\"ql-code-block\" data-language=\"plain\">Start from 1. </div><div class=\"ql-code-block\" data-language=\"plain\">Then from upward to downward diagonally i.e. 2 and 4.</div><div class=\"ql-code-block\" data-language=\"plain\">Then from downward to upward diagonally i.e 7, 5, 3.</div><div class=\"ql-code-block\" data-language=\"plain\">Then from up to down diagonally i.e 6, 8.</div><div class=\"ql-code-block\" data-language=\"plain\">Then down to up i.e. end at 9.</div><div class=\"ql-code-block\" data-language=\"plain\"><br></div><div class=\"ql-code-block\" data-language=\"plain\">Input: mat[][] = [[1, 2, 3, 10], [4, 5, 6, 11], [7, 8, 9, 12], [13, 14, 15, 16]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1, 2, 4, 7, 5, 3, 10, 6, 8, 13, 14, 9, 11, 12, 15, 16]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: Start from 1.</div><div class=\"ql-code-block\" data-language=\"plain\">Then from upward to downward diagonally i.e. 2 and 4.</div><div class=\"ql-code-block\" data-language=\"plain\">Then from downward to upward diagonally i.e 7, 5, 3.</div><div class=\"ql-code-block\" data-language=\"plain\">Then from upward to downward diagonally i.e. 10 6 8 13.</div><div class=\"ql-code-block\" data-language=\"plain\">Then from downward to upward diagonally i.e 14 9 11.</div><div class=\"ql-code-block\" data-language=\"plain\">Then from upward to downward diagonally i.e. 12 15 then end at 16.</div><div class=\"ql-code-block\" data-language=\"plain\"><br></div></div><p><strong>Constraints:</strong></p><p>1 ≤ mat.size() ≤ 10<sup>3</sup></p><p>-100 ≤ mat[i][j] ≤ 100</p><p>mat[i].size() = mat.size()</p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/print-matrix-in-diagonal-pattern/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-11-07",
+    "filename": "matrix_zig_zag_diagonal_traversal.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Atiie6DuQCGwQWciQo5xg",
+        "color_light": "#a7b7ca",
+        "color_dark": "#85812b"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "pi13BgHAQbagguq2sIoc2Q"
+  },
+  "timestamp": "2026-12-02T20:36:18.410188431Z"
+}

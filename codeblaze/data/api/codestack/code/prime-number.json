@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Basics/prime_number.java\n*/\npackage Basics;\n\nclass Solution {\n    static boolean isPrime(int n) {\n        if (n <= 1) {\n            return false;\n        }\n\n        for (int i = 2; i * i <= n; i++) {\n            if (n % i == 0) {\n                return false;\n            }\n        }\n\n        return true;\n    }\n}",
+  "timestamp": "2026-12-02T20:36:55.863799420Z"
+}

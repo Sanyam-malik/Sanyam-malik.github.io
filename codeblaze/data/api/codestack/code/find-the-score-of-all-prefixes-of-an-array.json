@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Arrays/find_the_score_of_all_prefixes_of_an_array.java\n*/\nclass Solution {\n    public long[] findPrefixScore(int[] nums) {\n        if(nums.length == 1) {\n            return new long[]{nums[0]};\n        }\n        int[] maxPrefix = new int[nums.length];\n        maxPrefix[0] = nums[0];\n        for(int i=1; i<nums.length;i++) {\n            maxPrefix[i] = Math.max(maxPrefix[i-1], nums[i]);\n        }\n\n        long[] result = new long[nums.length];\n        long sum = 0;\n\n        for (int i = 0; i < nums.length; i++) {\n\n            sum += nums[i] + maxPrefix[i];\n\n            result[i] = sum;\n\n        }\n\n        return result;\n    }\n}",
+  "timestamp": "2026-12-02T20:36:42.808188484Z"
+}

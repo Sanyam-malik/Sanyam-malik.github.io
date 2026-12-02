@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Selection Sort",
+    "slug": "selection-sort",
+    "description": "<p>Given an array <strong>arr[]</strong>, use selection sort to sort arr[] in increasing order.</p><p><strong>Examples :</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [4, 1, 3, 9, 7]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1, 3, 4, 7, 9]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: Maintain sorted (in bold) and unsorted subarrays. Select 1. Array becomes 1 4 3 9 7. Select 3. Array becomes 1 3 4 9 7. Select 4. Array becomes 1 3 4 9 7. Select 7. Array becomes 1 3 4 7 9. Select 9. Array becomes 1 3 4 7 9.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]</div><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [38, 31, 20, 14, 30]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [14, 20, 30, 31, 38]</div></div><p><strong>Constraints:</strong></p><p>1 ≤ arr.size() ≤ 10<sup>3</sup></p><p>1 ≤ arr[i] ≤ 10<sup>6</sup></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/selection-sort/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-16",
+    "filename": "selection_sort.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "HKGAi6bSSeucnWyIzJ0XoQ",
+        "color_light": "#fdf5b7",
+        "color_dark": "#2c5a47"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "WXHgdbLVS8OStzknZzOv8w"
+  },
+  "timestamp": "2026-12-02T20:36:29.945981360Z"
+}

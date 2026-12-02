@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Arrays/array_leaders.java\n*/\nclass Solution {\n    static ArrayList<Integer> leaders(int arr[]) {\n        // code here\n        \n        int currentLeader = arr[arr.length-1];\n        ArrayList<Integer> result = new ArrayList<>(List.of(currentLeader));\n        \n        for(int i=arr.length-2; i>=0;i--) {\n            if(currentLeader <= arr[i]) {\n                currentLeader = arr[i];\n                result.add(currentLeader);\n            }\n        }\n        \n        Collections.reverse(result);\n        return result;\n    }\n}",
+  "timestamp": "2026-12-02T20:36:37.212557306Z"
+}

@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "trackers": [
+    {
+      "name": "Arrays",
+      "slug": "arrays",
+      "level": "Easy, Medium, Hard",
+      "gitSynced": true,
+      "id": "zG1QK9L1REOGgTr3nfrzGg"
+    },
+    {
+      "name": "Extra Problems",
+      "slug": "extra-problems",
+      "level": "Easy, Medium, Hard",
+      "gitSynced": true,
+      "id": "pFu0ViOtRhS7FkUlL3GCA"
+    },
+    {
+      "name": "Queues",
+      "slug": "queues",
+      "level": "Easy, Medium, Hard",
+      "gitSynced": true,
+      "id": "89PgkT4xTa24UR6PKPKw"
+    },
+    {
+      "name": "Stacks",
+      "slug": "stacks",
+      "level": "Easy, Medium, Hard",
+      "gitSynced": true,
+      "id": "njCc0JvhSUiPCsGtx8XaiA"
+    },
+    {
+      "name": "Strings",
+      "slug": "strings",
+      "level": "Easy, Medium, Hard",
+      "gitSynced": true,
+      "id": "q4ppndKT9yfFvgkyYabtg"
+    }
+  ],
+  "timestamp": "2026-12-02T20:36:01.511146924Z"
+}

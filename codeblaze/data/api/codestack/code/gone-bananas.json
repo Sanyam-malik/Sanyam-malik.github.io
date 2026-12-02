@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Basics/gone_bananas.java\n*/\npackage Basics;\nimport java.io. * ;\n\npublic class TestClass {\n\n  public static void main(String[] args) throws IOException {\n    BufferedReader br = new BufferedReader(new InputStreamReader(System.in));\n    PrintWriter wr = new PrintWriter(System.out);\n\n    int T = Integer.parseInt(br.readLine().trim());\n\n    for (int t = 0; t < T; t++) {\n      int N = Integer.parseInt(br.readLine().trim());\n\n      String output = solve(N);\n      wr.println(output);\n    }\n\n    wr.close();\n    br.close();\n  }\n\n  static int isPrime(int N) {\n    for (int i = 2; i <= Math.sqrt(N); i++) {\n      if (N % i == 0) {\n        return 0;\n      }\n    }\n\n    return 1;\n  }\n\n  static String solve(int N) {\n    if (N < 4) {\n      return \"No\";\n    } else if (isPrime(N) == 1) {\n      return \"No\";\n    } else {\n      return \"Yes\";\n    }\n  }\n}",
+  "timestamp": "2026-12-02T20:36:43.604983054Z"
+}

@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Does it divide?",
+    "slug": "does-it-divide",
+    "description": "<p>Consider a permutation of numbers  to  written on a paper. Let’s denote the product of its element as  and the sum of its elements as . Given a positive integer , your task is to determine whether  is divisible by  or not. </p><p><strong>Input Format</strong></p><p> There will be multiple test cases, each input will start with an integer  , number of test cases.</p><p> Each test case will contain an integer  , length of the permutation.</p><p><strong>Output Format </strong></p><p> For each test case, print “YES” if  is divisible by , otherwise print “NO”.</p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "lrxr2JWCTjKJPzLVwzY4gA"
+    },
+    "url": "https://www.hackerearth.com/practice/math/number-theory/primality-tests/practice-problems/algorithm/does-it-divide-3c60b8fb/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-29",
+    "filename": "does_it_divide.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "Hl7XRWmkRPm9tIzdINKA"
+  },
+  "timestamp": "2026-12-02T20:36:12.527395172Z"
+}

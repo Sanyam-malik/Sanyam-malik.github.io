@@ -1,0 +1,5 @@
+{
+  "message": "success",
+  "content": "/*\nFile: <root>/src/Arrays/make_the_string_great.java\n*/\nclass Solution {\n  public String makeGood(String s) {\n    int n = s.length();\n    StringBuilder sb = new StringBuilder();\n\n    for (int i = 0; i < n; i++) {\n      char ch = s.charAt(i);\n\n      if (sb.length() > 0 && Math.abs(ch - sb.charAt(sb.length() - 1)) == 32) {\n        sb.deleteCharAt(sb.length() - 1);\n      } else {\n        sb.append(ch);\n      }\n    }\n\n    return sb.toString();\n  }\n\n}",
+  "timestamp": "2026-12-02T20:36:46.542636929Z"
+}

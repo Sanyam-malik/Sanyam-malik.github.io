@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Plus or Minus",
+    "slug": "plus-or-minus",
+    "description": "<p>You are given three integers <em>a</em>, <em>b</em>, and <em>c</em> such that exactly one of these two equations is true:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><em>a</em>+<em>b</em>=<em>c</em></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><em>a</em>−<em>b</em>=<em>c</em></li></ol><p>Output + if the first equation is true, and - otherwise.</p><p>Input</p><p>The first line contains a single integer <em>t</em> (1≤<em>t</em>≤162) — the number of test cases.</p><p>The description of each test case consists of three integers <em>a</em>, <em>b</em>, <em>c</em> (1≤<em>a</em>,<em>b</em>≤9, −8≤<em>c</em>≤18). The additional constraint on the input: it will be generated so that exactly one of the two equations will be true.</p><p>Output</p><p>For each test case, output either + or - on a new line, representing the correct equation.</p><p>Example</p><p>Input</p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">11</div><div class=\"ql-code-block\" data-language=\"plain\">1 2 3</div><div class=\"ql-code-block\" data-language=\"plain\">3 2 1</div><div class=\"ql-code-block\" data-language=\"plain\">2 9 -7</div><div class=\"ql-code-block\" data-language=\"plain\">3 4 7</div><div class=\"ql-code-block\" data-language=\"plain\">1 1 2</div><div class=\"ql-code-block\" data-language=\"plain\">1 1 0</div><div class=\"ql-code-block\" data-language=\"plain\">3 3 6</div><div class=\"ql-code-block\" data-language=\"plain\">9 9 18</div><div class=\"ql-code-block\" data-language=\"plain\">9 9 0</div><div class=\"ql-code-block\" data-language=\"plain\">1 9 -8</div><div class=\"ql-code-block\" data-language=\"plain\">1 9 10</div></div><p><br></p><p>Output</p><p><br></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">+</div><div class=\"ql-code-block\" data-language=\"plain\">-</div><div class=\"ql-code-block\" data-language=\"plain\">-</div><div class=\"ql-code-block\" data-language=\"plain\">+</div><div class=\"ql-code-block\" data-language=\"plain\">+</div><div class=\"ql-code-block\" data-language=\"plain\">-</div><div class=\"ql-code-block\" data-language=\"plain\">+</div><div class=\"ql-code-block\" data-language=\"plain\">+</div><div class=\"ql-code-block\" data-language=\"plain\">-</div><div class=\"ql-code-block\" data-language=\"plain\">-</div><div class=\"ql-code-block\" data-language=\"plain\">+</div></div><p>Note</p><p>In the first test case, 1+2=3.</p><p>In the second test case, 3−2=1.</p><p>In the third test case, 2−9=−7. Note that <em>c</em> can be negative.</p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "lrxr2JWCTjKJPzLVwzY4gA"
+    },
+    "url": "https://codeforces.com/problemset/problem/1807/A",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-28",
+    "filename": "plus_or_minus.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "0w9KkpKOTGyghMUEQGaSrQ"
+  },
+  "timestamp": "2026-12-02T20:36:26.218436883Z"
+}

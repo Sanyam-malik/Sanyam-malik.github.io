@@ -1,0 +1,436 @@
+{
+  "message": "success",
+  "analytics": {
+    "levels": [
+      {
+        "level": "Easy",
+        "slug": "easy",
+        "count": 82
+      },
+      {
+        "level": "Medium",
+        "slug": "medium",
+        "count": 26
+      }
+    ],
+    "statuses": [
+      {
+        "status": "Completed",
+        "slug": "completed",
+        "count": 108
+      }
+    ],
+    "types": [
+      {
+        "type": "Arrays",
+        "slug": "arrays",
+        "count": 90
+      },
+      {
+        "type": "Basics",
+        "slug": "basics",
+        "count": 18
+      }
+    ],
+    "companies": [
+      {
+        "company": "Accenture",
+        "slug": "accenture",
+        "count": 5
+      },
+      {
+        "company": "Adobe",
+        "slug": "adobe",
+        "count": 20
+      },
+      {
+        "company": "Affirm",
+        "slug": "affirm",
+        "count": 1
+      },
+      {
+        "company": "Amazon",
+        "slug": "amazon",
+        "count": 35
+      },
+      {
+        "company": "American Express",
+        "slug": "american-express",
+        "count": 1
+      },
+      {
+        "company": "Apple",
+        "slug": "apple",
+        "count": 21
+      },
+      {
+        "company": "Bloomberg",
+        "slug": "bloomberg",
+        "count": 14
+      },
+      {
+        "company": "Booking.com",
+        "slug": "booking-com",
+        "count": 1
+      },
+      {
+        "company": "Browserstack",
+        "slug": "browserstack",
+        "count": 1
+      },
+      {
+        "company": "Bytedance",
+        "slug": "bytedance",
+        "count": 1
+      },
+      {
+        "company": "Cisco",
+        "slug": "cisco",
+        "count": 9
+      },
+      {
+        "company": "Dell",
+        "slug": "dell",
+        "count": 1
+      },
+      {
+        "company": "Deshaw",
+        "slug": "deshaw",
+        "count": 1
+      },
+      {
+        "company": "Expedia",
+        "slug": "expedia",
+        "count": 1
+      },
+      {
+        "company": "Goldman Sachs",
+        "slug": "goldman-sachs",
+        "count": 4
+      },
+      {
+        "company": "Google",
+        "slug": "google",
+        "count": 20
+      },
+      {
+        "company": "Grofers",
+        "slug": "grofers",
+        "count": 1
+      },
+      {
+        "company": "Huawei",
+        "slug": "huawei",
+        "count": 1
+      },
+      {
+        "company": "Indeed",
+        "slug": "indeed",
+        "count": 1
+      },
+      {
+        "company": "Intel",
+        "slug": "intel",
+        "count": 1
+      },
+      {
+        "company": "Intuit",
+        "slug": "intuit",
+        "count": 1
+      },
+      {
+        "company": "Jio",
+        "slug": "jio",
+        "count": 1
+      },
+      {
+        "company": "Jpmorgan",
+        "slug": "jpmorgan",
+        "count": 2
+      },
+      {
+        "company": "Linkedin",
+        "slug": "linkedin",
+        "count": 2
+      },
+      {
+        "company": "Makemytrip",
+        "slug": "makemytrip",
+        "count": 1
+      },
+      {
+        "company": "Meta",
+        "slug": "meta",
+        "count": 18
+      },
+      {
+        "company": "Microsoft",
+        "slug": "microsoft",
+        "count": 26
+      },
+      {
+        "company": "Morgan Stanley",
+        "slug": "morgan-stanley",
+        "count": 1
+      },
+      {
+        "company": "Npci",
+        "slug": "npci",
+        "count": 2
+      },
+      {
+        "company": "Oracle",
+        "slug": "oracle",
+        "count": 6
+      },
+      {
+        "company": "Oyo",
+        "slug": "oyo",
+        "count": 2
+      },
+      {
+        "company": "Paypal",
+        "slug": "paypal",
+        "count": 2
+      },
+      {
+        "company": "Paytm",
+        "slug": "paytm",
+        "count": 2
+      },
+      {
+        "company": "Roblox",
+        "slug": "roblox",
+        "count": 1
+      },
+      {
+        "company": "Salesforce",
+        "slug": "salesforce",
+        "count": 1
+      },
+      {
+        "company": "Samsung",
+        "slug": "samsung",
+        "count": 2
+      },
+      {
+        "company": "Sap Labs",
+        "slug": "sap-labs",
+        "count": 3
+      },
+      {
+        "company": "Servicenow",
+        "slug": "servicenow",
+        "count": 1
+      },
+      {
+        "company": "Snapchat",
+        "slug": "snapchat",
+        "count": 1
+      },
+      {
+        "company": "Snapdeal",
+        "slug": "snapdeal",
+        "count": 1
+      },
+      {
+        "company": "Spotify",
+        "slug": "spotify",
+        "count": 1
+      },
+      {
+        "company": "Synopsys",
+        "slug": "synopsys",
+        "count": 1
+      },
+      {
+        "company": "Tcs",
+        "slug": "tcs",
+        "count": 2
+      },
+      {
+        "company": "Tesla",
+        "slug": "tesla",
+        "count": 1
+      },
+      {
+        "company": "Tiktok",
+        "slug": "tiktok",
+        "count": 1
+      },
+      {
+        "company": "Uber",
+        "slug": "uber",
+        "count": 6
+      },
+      {
+        "company": "Veritas",
+        "slug": "veritas",
+        "count": 2
+      },
+      {
+        "company": "Vmware",
+        "slug": "vmware",
+        "count": 4
+      },
+      {
+        "company": "Walmart",
+        "slug": "walmart",
+        "count": 1
+      },
+      {
+        "company": "Wayfair",
+        "slug": "wayfair",
+        "count": 1
+      },
+      {
+        "company": "Wipro",
+        "slug": "wipro",
+        "count": 1
+      },
+      {
+        "company": "Yahoo",
+        "slug": "yahoo",
+        "count": 2
+      },
+      {
+        "company": "Yandex",
+        "slug": "yandex",
+        "count": 2
+      },
+      {
+        "company": "Zoho",
+        "slug": "zoho",
+        "count": 4
+      },
+      {
+        "company": "Zoom",
+        "slug": "zoom",
+        "count": 1
+      }
+    ],
+    "relevance": [],
+    "trackers": [
+      {
+        "name": "Arrays",
+        "counts": [
+          {
+            "name": "Easy",
+            "count": 64
+          },
+          {
+            "name": "Medium",
+            "count": 26
+          },
+          {
+            "name": "Hard",
+            "count": 0
+          },
+          {
+            "name": "Total",
+            "count": 90
+          }
+        ]
+      },
+      {
+        "name": "Extra Problems",
+        "counts": [
+          {
+            "name": "Easy",
+            "count": 0
+          },
+          {
+            "name": "Medium",
+            "count": 0
+          },
+          {
+            "name": "Hard",
+            "count": 0
+          },
+          {
+            "name": "Total",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "name": "Queues",
+        "counts": [
+          {
+            "name": "Easy",
+            "count": 0
+          },
+          {
+            "name": "Medium",
+            "count": 0
+          },
+          {
+            "name": "Hard",
+            "count": 0
+          },
+          {
+            "name": "Total",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "name": "Stacks",
+        "counts": [
+          {
+            "name": "Easy",
+            "count": 0
+          },
+          {
+            "name": "Medium",
+            "count": 0
+          },
+          {
+            "name": "Hard",
+            "count": 0
+          },
+          {
+            "name": "Total",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "name": "Strings",
+        "counts": [
+          {
+            "name": "Easy",
+            "count": 0
+          },
+          {
+            "name": "Medium",
+            "count": 0
+          },
+          {
+            "name": "Hard",
+            "count": 0
+          },
+          {
+            "name": "Total",
+            "count": 0
+          }
+        ]
+      }
+    ],
+    "playlists": {
+      "completed": [],
+      "in-progress": []
+    },
+    "sheets": {
+      "completed": [],
+      "in-progress": []
+    },
+    "total_count": 108,
+    "today_count": 0,
+    "month_count": 5,
+    "prev_month_count": 76,
+    "month_focus": "Arrays",
+    "prev_month_focus": "Arrays"
+  },
+  "timestamp": "2026-12-02T20:36:03.114293642Z"
+}

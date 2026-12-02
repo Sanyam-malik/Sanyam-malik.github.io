@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "The Deadly Sin",
+    "slug": "the-deadly-sin",
+    "description": "<p>Meliodas and Ban are fighting over chocolates. Meliodas has XX chocolates, while Ban has YY. Whoever has lesser number of chocolates eats as many chocolates as he has from the other's collection. This eatfest war continues till either they have the <strong>same number of chocolates</strong>, or atleast one of them is left with <strong>no chocolates</strong>.</p><p> Can you help Elizabeth predict the total no of chocolates they'll be left with at the end of their war?</p><h3>Input Format</h3><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>First line will contain TT, number of testcases. Then the testcases follow.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Each testcase contains of a single line of input, which contains two integers X,YX,Y, the no of chocolates Meliodas and Ban have, respectively.</li></ol><h3>Output Format</h3><p>For each testcase, output in a single line the no of chocolates that remain after Ban and Meliodas stop fighting.</p><h3>Constraints</h3><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>1≤T≤1000001≤T≤100000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>0≤X,Y≤1090≤X,Y≤109</li></ol><h3><br></h3><h3>Sample 1:</h3><p>Input</p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">3</div><div class=\"ql-code-block\" data-language=\"plain\">5 3</div><div class=\"ql-code-block\" data-language=\"plain\">10 10</div><div class=\"ql-code-block\" data-language=\"plain\">4 8</div></div><p><br></p><p>Output</p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">2</div><div class=\"ql-code-block\" data-language=\"plain\">20</div><div class=\"ql-code-block\" data-language=\"plain\">8</div></div><p><br></p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "lrxr2JWCTjKJPzLVwzY4gA"
+    },
+    "url": "https://www.codechef.com/problems/SINS?tab=statement",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-11",
+    "filename": "the_deadly_sin.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "CfVhsgzTZvzrLwLPEcbg"
+  },
+  "timestamp": "2026-12-02T20:36:33.692545236Z"
+}

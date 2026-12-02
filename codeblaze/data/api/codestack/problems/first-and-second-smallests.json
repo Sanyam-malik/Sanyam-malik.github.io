@@ -1,0 +1,59 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "First and Second Smallests",
+    "slug": "first-and-second-smallests",
+    "description": "<p>Given an array, <strong>arr[]</strong> of integers, your task is to return the <strong>smallest</strong> and <strong>second smallest</strong> element in the array. If the smallest and second smallest do not exist, return <strong>-1.</strong></p><p><br></p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [2, 4, 3, 5, 6]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [2, 3] </div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 2 and 3 are respectively the smallest and second smallest elements in the array.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [1, 1, 1]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [-1]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: Only element is 1 which is smallest, so there is no second smallest element.</div></div><p><br></p><p><strong>Constraints:</strong></p><p>1 ≤ arr.size(), arr[i] ≤ 10<sup>5</sup></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/find-the-smallest-and-second-smallest-element-in-an-array3226/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-30",
+    "filename": "first_and_second_smallests.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Atiie6DuQCGwQWciQo5xg",
+        "color_light": "#a7b7ca",
+        "color_dark": "#85812b"
+      },
+      {
+        "name": "Goldman Sachs",
+        "slug": "goldman-sachs",
+        "logo": null,
+        "gitSynced": true,
+        "id": "nI9qYkhVQAqnKMgFwa7qAg",
+        "color_light": "#c6a9db",
+        "color_dark": "#298641"
+      },
+      {
+        "name": "Npci",
+        "slug": "npci",
+        "logo": null,
+        "gitSynced": true,
+        "id": "YJ1540e2TFmuw3Pr4SwXUg",
+        "color_light": "#fcaeea",
+        "color_dark": "#986f86"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "Zx1RuNrQS5yLs0MppcpMQ"
+  },
+  "timestamp": "2026-12-02T20:36:14.130892196Z"
+}

@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Sum of Matrix",
+    "slug": "sum-of-matrix",
+    "description": "<p>Given an integer matrix <strong>mat[][]</strong>, compute the sum of all its elements.</p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: mat[][] = [[1, 0, 1], [-8, 9, -2]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 1</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The sum of all elements of the matrix is: (1 + 0 + 1 - 8 + 9 - 2) = 1.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: mat[][] = [[1, 0, 1, 0, 1], [0, 1, 0, 1, 0], [-1, -1, -1, -1, -1]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 0</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The sum of all elements of the matrix is: (1 + 0 + 1 + 0 + 1 + 0 + 1 + 0 + 1 + 0 - 1 - 1 - 1 - 1 - 1) = 0.</div></div><p><strong>Constraints:</strong></p><p>1 ≤ mat.size(), mat[i].size() ≤ 10<sup>3</sup></p><p>-10<sup>3</sup> ≤ mat[i][j] ≤ 10<sup>3</sup></p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "lrxr2JWCTjKJPzLVwzY4gA"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/sum-of-elements-in-a-matrix2000/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-02",
+    "filename": "sum_of_matrix.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Zoho",
+        "slug": "zoho",
+        "logo": null,
+        "gitSynced": true,
+        "id": "0FhgaWlfTzmR8MY723biQ",
+        "color_light": "#eac8d1",
+        "color_dark": "#635348"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "iBFlIgwmTU6fzFC0fBoUFA"
+  },
+  "timestamp": "2026-12-02T20:36:32.892374078Z"
+}

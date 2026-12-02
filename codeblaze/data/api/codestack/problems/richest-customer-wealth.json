@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Richest Customer Wealth",
+    "slug": "richest-customer-wealth",
+    "description": "<p>You are given an <code>m x n</code> integer grid <code>accounts</code> where <code>accounts[i][j]</code> is the amount of money the <code>i​​​​​<sup>​​​​​​th</sup>​​​​</code> customer has in the <code>j​​​​​<sup>​​​​​​th</sup></code>​​​​ bank. Return<em> the </em><strong><em>wealth</em></strong><em> that the richest customer has.</em></p><p>A customer's <strong>wealth</strong> is the amount of money they have in all their bank accounts. The richest customer is the customer that has the maximum <strong>wealth</strong>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: accounts = [[1,2,3],[3,2,1]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 6</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation:</div><div class=\"ql-code-block\" data-language=\"plain\">1st customer has wealth = 1 + 2 + 3 = 6</div><div class=\"ql-code-block\" data-language=\"plain\">2nd customer has wealth = 3 + 2 + 1 = 6</div><div class=\"ql-code-block\" data-language=\"plain\">Both customers are considered the richest with a wealth of 6 each, so return 6.</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: accounts = [[1,5],[7,3],[3,5]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 10</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: </div><div class=\"ql-code-block\" data-language=\"plain\">1st customer has wealth = 6</div><div class=\"ql-code-block\" data-language=\"plain\">2nd customer has wealth = 10 </div><div class=\"ql-code-block\" data-language=\"plain\">3rd customer has wealth = 8</div><div class=\"ql-code-block\" data-language=\"plain\">The 2nd customer is the richest with a wealth of 10.</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: accounts = [[2,8,7],[7,1,3],[1,9,5]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 17</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>m == accounts.length</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>n == accounts[i].length</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= m, n &lt;= 50</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= accounts[i][j] &lt;= 100</code></li></ol><p><br></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "aM5k8ExRQf9evJLJNGqIQ"
+    },
+    "url": "https://leetcode.com/problems/richest-customer-wealth/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-02",
+    "filename": "richest_customer_wealth.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Adobe",
+        "slug": "adobe",
+        "logo": null,
+        "gitSynced": true,
+        "id": "zUU2231Tgm2sk30BTOpSw",
+        "color_light": "#dbfac8",
+        "color_dark": "#4c4562"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "wQi091To6olCn2r1LlQ"
+  },
+  "timestamp": "2026-12-02T20:36:28.344543070Z"
+}
