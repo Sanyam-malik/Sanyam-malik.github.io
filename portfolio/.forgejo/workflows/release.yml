@@ -63,10 +63,12 @@ jobs:
           </html>
           EOF
 
+          touch "$target_dir/.nojekyll"
+
           cd "$target_dir"
           git config user.name "Sanyam-malik"
           git config user.email "sanyammalik105@gmail.com"
-          git add -A -f portfolio index.html
+          git add -A -f .nojekyll portfolio index.html
 
           if git diff --cached --quiet; then
             echo "No changes to portfolio; skipping commit and push."
