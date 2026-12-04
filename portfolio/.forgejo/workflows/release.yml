@@ -1,0 +1,77 @@
+name: Sync Portfolio
+
+on:
+  push:
+    branches:
+      - release
+  workflow_dispatch:
+
+jobs:
+  sync-portfolio:
+    name: Sync Portfolio
+    runs-on: ubuntu
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Detect Current Domain
+        id: detect-domain
+        uses: actions/forgejo/utils/detect-domain@v1
+
+      - name: Push Build to GitHub
+        if: ${{ steps.detect-domain.outputs.root_domain == 'maxiton.in' }}
+        env:
+          GIT_TOKEN: ${{ vars.GIT_TOKEN }}
+        run: |
+          set -eu
+
+          if [ -z "${GIT_TOKEN}" ]; then
+            echo "GIT_TOKEN is not configured."
+            exit 1
+          fi
+
+          source_dir="$(pwd)"
+          target_dir="$(mktemp -d)"
+          trap 'rm -rf "$target_dir"' EXIT
+          repo_url="https://x-access-token:${GIT_TOKEN}@github.com/Sanyam-malik/Sanyam-malik.github.io.git"
+
+          if git clone --depth 1 --branch main "$repo_url" "$target_dir" 2>/dev/null; then
+            :
+          else
+            echo "Branch 'main' not found; cloning default branch instead."
+            rm -rf "$target_dir"
+            git clone --depth 1 "$repo_url" "$target_dir"
+            git -C "$target_dir" checkout -B main
+          fi
+
+          rm -rf "$target_dir/portfolio"
+          mkdir -p "$target_dir/portfolio"
+          git -C "$source_dir" archive HEAD | tar -x -C "$target_dir/portfolio"
+
+          cat > "$target_dir/index.html" <<'EOF'
+          <!DOCTYPE html>
+          <html>
+            <head>
+              <meta charset="utf-8" />
+              <meta http-equiv="refresh" content="0; url=/portfolio/" />
+              <script>window.location.replace("/portfolio/");</script>
+            </head>
+            <body>
+              Redirecting to <a href="/portfolio/">/portfolio/</a>...
+            </body>
+          </html>
+          EOF
+
+          cd "$target_dir"
+          git config user.name "Sanyam-malik"
+          git config user.email "sanyammalik105@gmail.com"
+          git add -A -f portfolio index.html
+
+          if git diff --cached --quiet; then
+            echo "No changes to portfolio; skipping commit and push."
+            exit 0
+          fi
+
+          git commit -m "Update Portfolio Build"
+          git push origin HEAD:main

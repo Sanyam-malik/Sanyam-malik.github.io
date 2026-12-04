@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796243513591,
+  "timestamp": 1796367298970,
   "index": "/portfolio/index.html",
   "assetGroups": [
     {
@@ -13,8 +13,7 @@
       "urls": [
         "/portfolio/favicon.ico",
         "/portfolio/index.html",
-        "/portfolio/main.d37ddb6919014ee1.js",
-        "/portfolio/manifest.webmanifest",
+        "/portfolio/main.c20baa81fdc813b6.js",
         "/portfolio/polyfills.77f99e1bd04e01c5.js",
         "/portfolio/runtime.37c76042b9174ed7.js",
         "/portfolio/scripts.8c844e0f4a27dcd1.js",
@@ -274,9 +273,8 @@
     "/portfolio/fa-solid-900.6bcd6c9c0a9fcfbf.woff2": "a9922842a120a7f1eaced667480c5e185a106d69",
     "/portfolio/fa-solid-900.9d21645b52658faa.svg": "33fe5758f3992d8da2635c4fa230b54376dd18d1",
     "/portfolio/favicon.ico": "4aaaee69e3871c04d7d7c9d65d07916c6425dbbb",
-    "/portfolio/index.html": "6f805b748dd56efcab08596f40922bfacccec17e",
-    "/portfolio/main.d37ddb6919014ee1.js": "e0ae14aa7f18ebe63f832cd44c8ba597fe2520b6",
-    "/portfolio/manifest.webmanifest": "da3e8e425ff6d531cb662336ac1b0913d27e80c0",
+    "/portfolio/index.html": "4bef6c7fd4cd698b88ce4c90695f2e8a6ddad91b",
+    "/portfolio/main.c20baa81fdc813b6.js": "a434e0d8bba30929145cc7c3f1fb2f931520882f",
     "/portfolio/owl.video.play.e3b436436832b027.png": "c0d64356ec2758cb280d183b4829c923e5ff61e5",
     "/portfolio/polyfills.77f99e1bd04e01c5.js": "88e8c11c9fd62ac9a41331658b3aaaaf01776078",
     "/portfolio/runtime.37c76042b9174ed7.js": "552c60101fad93d1fd7bbeec34a675e5a7c335a5",
