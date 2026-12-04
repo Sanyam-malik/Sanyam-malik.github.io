@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/pascal_triangle.java\n*/\nclass Solution {\n    ArrayList<Integer> nthRowOfPascalTriangle(int n) {\n\n        // Stores all elements of the nth row of Pascal's Triangle.\n        ArrayList<Integer> ans = new ArrayList<>();\n\n        // The first element of every row is always 1.\n        // Using long to avoid intermediate integer overflow.\n        long val = 1;\n        ans.add(1);\n\n        // Generate the remaining elements of the row.\n        for (int i = 1; i < n; i++) {\n\n            // Calculate the next element using the previous element.\n            // Formula: C(n-1, i) = C(n-1, i-1) * (n-i) / i\n            val = val * (n - i);\n\n            // Divide by i to get the exact binomial coefficient.\n            val = val / i;\n\n            // Add the calculated element to the result.\n            ans.add((int) val);\n        }\n\n        // Return the complete nth row of Pascal's Triangle.\n        return ans;\n    }\n}",
-  "timestamp": "2026-12-04T05:27:06.563264343Z"
+  "timestamp": "2026-12-04T05:36:13.729768375Z"
 }

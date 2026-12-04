@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/first_and_second_smallests.java\n*/\nclass Solution {\n    public ArrayList<Integer> minAnd2ndMin(int[] arr) {\n        int small = Integer.MAX_VALUE;\n        int secondSmall = Integer.MAX_VALUE;\n\n        for (int i : arr) {\n            if (i < small) {\n                secondSmall = small;\n                small = i;\n            } else if (i > small && i < secondSmall) {\n                secondSmall = i;\n            }\n        }\n\n        ArrayList<Integer> result = new ArrayList<>();\n\n        if (secondSmall == Integer.MAX_VALUE) {\n            result.add(-1);\n            return result;\n        }\n\n        result.add(small);\n        result.add(secondSmall);\n\n        return result;\n    }\n}",
-  "timestamp": "2026-12-04T05:26:55.118042439Z"
+  "timestamp": "2026-12-04T05:35:59.196260985Z"
 }

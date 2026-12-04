@@ -4,576 +4,605 @@
     "full_timeline": {
       "2026-10-28": [
         {
-          "id": 42967,
+          "id": 204141,
           "name": "Add Digits",
           "slug": "add-digits"
         },
         {
-          "id": 42960,
+          "id": 204133,
           "name": "GCD of Two",
           "slug": "gcd-of-two"
         },
         {
-          "id": 42969,
+          "id": 204143,
           "name": "Number of Common Factors",
           "slug": "number-of-common-factors"
         },
         {
-          "id": 42972,
+          "id": 204145,
           "name": "Plus or Minus",
           "slug": "plus-or-minus"
         },
         {
-          "id": 42964,
+          "id": 204138,
           "name": "Power of Two",
           "slug": "power-of-two"
         },
         {
-          "id": 42973,
+          "id": 204147,
           "name": "Prime Number",
           "slug": "prime-number"
         },
         {
-          "id": 42958,
+          "id": 204132,
           "name": "Sum Of Digits",
           "slug": "sum-of-digits"
         },
         {
-          "id": 42968,
+          "id": 204142,
           "name": "Sum of Round Numbers",
           "slug": "sum-of-round-numbers"
         },
         {
-          "id": 42957,
+          "id": 204131,
           "name": "Ugly Number",
           "slug": "ugly-number"
         }
       ],
       "2026-10-29": [
         {
-          "id": 42965,
+          "id": 204139,
           "name": "Armstrong Numbers",
           "slug": "armstrong-numbers"
         },
         {
-          "id": 43054,
+          "id": 204228,
           "name": "Check Sorted Array",
           "slug": "check-sorted-array"
         },
         {
-          "id": 43026,
+          "id": 204199,
           "name": "Count Occurrences in Sorted",
           "slug": "count-occurrences-in-sorted"
         },
         {
-          "id": 42966,
+          "id": 204140,
           "name": "Does it divide?",
           "slug": "does-it-divide"
         },
         {
-          "id": 42961,
+          "id": 204136,
           "name": "Gone bananas",
           "slug": "gone-bananas"
         },
         {
-          "id": 42987,
+          "id": 204161,
           "name": "Min and Max in Array",
           "slug": "min-and-max-in-array"
         },
         {
-          "id": 42981,
+          "id": 204155,
           "name": "Number of Employees Who Met the Target",
           "slug": "number-of-employees-who-met-the-target"
         },
         {
-          "id": 42990,
+          "id": 204164,
           "name": "Number of Good Pairs",
           "slug": "number-of-good-pairs"
         },
         {
-          "id": 42963,
+          "id": 204137,
           "name": "Odd One Out",
           "slug": "odd-one-out"
         },
         {
-          "id": 42959,
+          "id": 204134,
           "name": "Sum Multiples",
           "slug": "sum-multiples"
         },
         {
-          "id": 43047,
+          "id": 204221,
           "name": "Sum of Array",
           "slug": "sum-of-array"
         }
       ],
       "2026-10-30": [
         {
-          "id": 43059,
+          "id": 204233,
           "name": "Array Leaders",
           "slug": "array-leaders"
         },
         {
-          "id": 43060,
+          "id": 204234,
           "name": "Count Elements With Maximum Frequency",
           "slug": "count-elements-with-maximum-frequency"
         },
         {
-          "id": 43053,
+          "id": 204226,
           "name": "First and Second Smallests",
           "slug": "first-and-second-smallests"
         },
         {
-          "id": 43038,
+          "id": 204212,
           "name": "Minimum Number Game",
           "slug": "minimum-number-game"
         }
       ],
       "2026-10-31": [
         {
-          "id": 43061,
+          "id": 204235,
           "name": "Count Pairs Whose Sum is Less than Target",
           "slug": "count-pairs-whose-sum-is-less-than-target"
         },
         {
-          "id": 43012,
+          "id": 204187,
           "name": "Replace Elements with Greatest Element on Right Side",
           "slug": "replace-elements-with-greatest-element-on-right-side"
         },
         {
-          "id": 43046,
+          "id": 204220,
           "name": "Unique Number of Occurrences",
           "slug": "unique-number-of-occurrences"
         }
       ],
       "2026-11-01": [
         {
-          "id": 43041,
+          "id": 204215,
           "name": "Array",
           "slug": "array"
         },
         {
-          "id": 43052,
+          "id": 204227,
           "name": "Good Pairs",
           "slug": "good-pairs"
         }
       ],
       "2026-11-02": [
         {
-          "id": 43025,
+          "id": 204200,
           "name": "Count Asterisks",
           "slug": "count-asterisks"
         },
         {
-          "id": 43000,
+          "id": 204174,
           "name": "Count Sorted Rows",
           "slug": "count-sorted-rows"
         },
         {
-          "id": 43055,
+          "id": 204229,
           "name": "Jewels and Stones",
           "slug": "jewels-and-stones"
         },
         {
-          "id": 43010,
+          "id": 204183,
           "name": "Make The String Great",
           "slug": "make-the-string-great"
         },
         {
-          "id": 42986,
+          "id": 204158,
           "name": "Palindrome Number",
           "slug": "palindrome-number"
         },
         {
-          "id": 42983,
+          "id": 204157,
           "name": "Plus One",
           "slug": "plus-one"
         },
         {
-          "id": 43021,
+          "id": 204194,
           "name": "Reverse Only Letters",
           "slug": "reverse-only-letters"
         },
         {
-          "id": 43006,
+          "id": 204180,
           "name": "Richest Customer Wealth",
           "slug": "richest-customer-wealth"
         },
         {
-          "id": 42996,
+          "id": 204170,
           "name": "Row with Max 1s in Rowwise Sorted",
           "slug": "row-with-max-1s-in-rowwise-sorted"
         },
         {
-          "id": 43032,
+          "id": 204207,
           "name": "Special Positions in a Binary Matrix",
           "slug": "special-positions-in-a-binary-matrix"
         },
         {
-          "id": 42971,
+          "id": 204146,
           "name": "Sum of Matrix",
           "slug": "sum-of-matrix"
         },
         {
-          "id": 42974,
+          "id": 204148,
           "name": "Sums of i-th row and i-th column",
           "slug": "sums-of-i-th-row-and-i-th-column"
         },
         {
-          "id": 43007,
+          "id": 204181,
           "name": "To Lower Case",
           "slug": "to-lower-case"
         },
         {
-          "id": 43063,
+          "id": 204237,
           "name": "Valid Anagram",
           "slug": "valid-anagram"
         },
         {
-          "id": 43022,
+          "id": 204196,
           "name": "Valid Palindrome",
           "slug": "valid-palindrome"
         },
         {
-          "id": 43003,
+          "id": 204177,
           "name": "Valid Palindrome II",
           "slug": "valid-palindrome-ii"
         }
       ],
       "2026-11-04": [
         {
-          "id": 43004,
+          "id": 204179,
           "name": "Alternate Positive Negative",
           "slug": "alternate-positive-negative"
         },
         {
-          "id": 43042,
+          "id": 204216,
           "name": "Common in 3 Sorted",
           "slug": "common-in-3-sorted"
         },
         {
-          "id": 43049,
+          "id": 204223,
           "name": "Find All Numbers Disappeared in an Array",
           "slug": "find-all-numbers-disappeared-in-an-array"
         },
         {
-          "id": 43020,
+          "id": 204195,
           "name": "Longest Substring with Distinct Characters",
           "slug": "longest-substring-with-distinct-characters"
         },
         {
-          "id": 43051,
+          "id": 204225,
           "name": "Matrix Diagonal Sum",
           "slug": "matrix-diagonal-sum"
         },
         {
-          "id": 43016,
+          "id": 204190,
           "name": "Matrix Snake Pattern",
           "slug": "matrix-snake-pattern"
         },
         {
-          "id": 43019,
+          "id": 204193,
           "name": "Maximum Average Subarray I",
           "slug": "maximum-average-subarray-i"
         },
         {
-          "id": 43001,
+          "id": 204175,
           "name": "Maximum Number of Vowels in a Substring of Given Length",
           "slug": "maximum-number-of-vowels-in-a-substring-of-given-length"
         },
         {
-          "id": 42962,
+          "id": 204135,
           "name": "Rotate Array by One",
           "slug": "rotate-array-by-one"
         },
         {
-          "id": 42978,
+          "id": 204152,
           "name": "Satisfying Constraints",
           "slug": "satisfying-constraints"
         },
         {
-          "id": 42977,
+          "id": 204150,
           "name": "Squares of a Sorted Array",
           "slug": "squares-of-a-sorted-array"
         },
         {
-          "id": 43058,
+          "id": 204232,
           "name": "Transpose Matrix",
           "slug": "transpose-matrix"
         }
       ],
       "2026-11-07": [
         {
-          "id": 42999,
+          "id": 204173,
           "name": "Count Vowel Strings in Ranges",
           "slug": "count-vowel-strings-in-ranges"
         },
         {
-          "id": 42988,
+          "id": 204162,
           "name": "Find the Score of All Prefixes of an Array",
           "slug": "find-the-score-of-all-prefixes-of-an-array"
         },
         {
-          "id": 42976,
+          "id": 204151,
           "name": "Left and Right Sum Differences",
           "slug": "left-and-right-sum-differences"
         },
         {
-          "id": 43039,
+          "id": 204214,
           "name": "Lucky Numbers in a Matrix",
           "slug": "lucky-numbers-in-a-matrix"
         },
         {
-          "id": 43045,
+          "id": 204219,
           "name": "Matrix Zig Zag Diagonal Traversal",
           "slug": "matrix-zig-zag-diagonal-traversal"
         },
         {
-          "id": 43005,
+          "id": 204178,
           "name": "Rearrange Array Elements by Sign",
           "slug": "rearrange-array-elements-by-sign"
         },
         {
-          "id": 42991,
+          "id": 204165,
           "name": "Rotate Image",
           "slug": "rotate-image"
         },
         {
-          "id": 43036,
+          "id": 204210,
           "name": "Spiral Matrix",
           "slug": "spiral-matrix"
         },
         {
-          "id": 43064,
+          "id": 204238,
           "name": "Toeplitz Matrix",
           "slug": "toeplitz-matrix"
         }
       ],
       "2026-11-09": [
         {
-          "id": 43009,
+          "id": 204185,
           "name": "Longest Alternating Subarray",
           "slug": "longest-alternating-subarray"
         },
         {
-          "id": 43013,
+          "id": 204188,
           "name": "Maximum Population Year",
           "slug": "maximum-population-year"
         },
         {
-          "id": 43043,
+          "id": 204217,
           "name": "Shifting Letters II",
           "slug": "shifting-letters-ii"
         }
       ],
       "2026-11-10": [
         {
-          "id": 42980,
+          "id": 204154,
           "name": "Binary Subarrays With Sum",
           "slug": "binary-subarrays-with-sum"
         },
         {
-          "id": 43011,
+          "id": 204184,
           "name": "Count Number of Nice Subarrays",
           "slug": "count-number-of-nice-subarrays"
         },
         {
-          "id": 43023,
+          "id": 204197,
           "name": "Find Pivot Index",
           "slug": "find-pivot-index"
         },
         {
-          "id": 42992,
+          "id": 204166,
           "name": "Max Prefix Sum For Range",
           "slug": "max-prefix-sum-for-range"
         },
         {
-          "id": 42989,
+          "id": 204163,
           "name": "Minimum Average Difference",
           "slug": "minimum-average-difference"
         },
         {
-          "id": 43024,
+          "id": 204198,
           "name": "Modify the Matrix",
           "slug": "modify-the-matrix"
         },
         {
-          "id": 42985,
+          "id": 204159,
           "name": "Smallest Range I",
           "slug": "smallest-range-i"
         }
       ],
       "2026-11-11": [
         {
-          "id": 43037,
+          "id": 204211,
           "name": "Fibonacci Number",
           "slug": "fibonacci-number"
         },
         {
-          "id": 43056,
+          "id": 204231,
           "name": "Palindrome Digit Sum",
           "slug": "palindrome-digit-sum"
         },
         {
-          "id": 43002,
+          "id": 204176,
           "name": "Palindrome String",
           "slug": "palindrome-string"
         },
         {
-          "id": 43008,
+          "id": 204182,
           "name": "Reverse String",
           "slug": "reverse-string"
         },
         {
-          "id": 42970,
+          "id": 204144,
           "name": "The Deadly Sin",
           "slug": "the-deadly-sin"
         }
       ],
       "2026-11-15": [
         {
-          "id": 43057,
+          "id": 204230,
           "name": "Buy Two Chocolates",
           "slug": "buy-two-chocolates"
         },
         {
-          "id": 43035,
+          "id": 204208,
           "name": "Lecture Sleep",
           "slug": "lecture-sleep"
         },
         {
-          "id": 43040,
+          "id": 204213,
           "name": "Minimize the Heights",
           "slug": "minimize-the-heights"
         },
         {
-          "id": 43044,
+          "id": 204218,
           "name": "Number of Subarrays That Match a Pattern I",
           "slug": "number-of-subarrays-that-match-a-pattern-i"
         }
       ],
       "2026-11-16": [
         {
-          "id": 42994,
+          "id": 204168,
           "name": "Bubble Sort",
           "slug": "bubble-sort"
         },
         {
-          "id": 43062,
+          "id": 204236,
           "name": "Insertion Sort",
           "slug": "insertion-sort"
         },
         {
-          "id": 43033,
+          "id": 204205,
           "name": "Jump Game II",
           "slug": "jump-game-ii"
         },
         {
-          "id": 43018,
+          "id": 204192,
           "name": "Odd Swap Sort",
           "slug": "odd-swap-sort"
         },
         {
-          "id": 43031,
+          "id": 204206,
           "name": "Selection Sort",
           "slug": "selection-sort"
         }
       ],
       "2026-11-19": [
         {
-          "id": 42997,
+          "id": 204171,
           "name": "Erase First or Second Letter",
           "slug": "erase-first-or-second-letter"
         },
         {
-          "id": 42975,
+          "id": 204149,
           "name": "K-Concatenation Maximum Sum",
           "slug": "k-concatenation-maximum-sum"
         }
       ],
       "2026-11-21": [
         {
-          "id": 43048,
+          "id": 204222,
           "name": "Decreasing Increasing Pattern",
           "slug": "decreasing-increasing-pattern"
         },
         {
-          "id": 42995,
+          "id": 204169,
           "name": "Pascal Triangle",
           "slug": "pascal-triangle"
         },
         {
-          "id": 42998,
+          "id": 204172,
           "name": "Subarrays with Sum ‘k'",
           "slug": "subarrays-with-sum-k"
         }
       ],
       "2026-11-23": [
         {
-          "id": 43017,
+          "id": 204191,
           "name": "Count Inversions",
           "slug": "count-inversions"
         },
         {
-          "id": 43034,
+          "id": 204209,
           "name": "Different queries",
           "slug": "different-queries"
         },
         {
-          "id": 42993,
+          "id": 204167,
           "name": "Minimum Common Value",
           "slug": "minimum-common-value"
         },
         {
-          "id": 42979,
+          "id": 204153,
           "name": "Sort an Array",
           "slug": "sort-an-array"
         }
       ],
       "2026-11-25": [
         {
-          "id": 43029,
+          "id": 204203,
           "name": "Max Consecutive Ones",
           "slug": "max-consecutive-ones"
         },
         {
-          "id": 42982,
+          "id": 204156,
           "name": "Max Sum Subarray of Size K",
           "slug": "max-sum-subarray-of-size-k"
         },
         {
-          "id": 43050,
+          "id": 204224,
           "name": "Merge Sorted Array",
           "slug": "merge-sorted-array"
         },
         {
-          "id": 43030,
+          "id": 204204,
           "name": "Running Sum of 1d Array",
           "slug": "running-sum-of-1d-array"
         }
       ],
       "2026-12-01": [
         {
-          "id": 42984,
+          "id": 204160,
           "name": "Max Consecutive Ones II",
           "slug": "max-consecutive-ones-ii"
         },
         {
-          "id": 43028,
+          "id": 204202,
           "name": "Max Consecutive Ones III",
           "slug": "max-consecutive-ones-iii"
         },
         {
-          "id": 43014,
+          "id": 204186,
           "name": "Maximum Difference Between Increasing Elements",
           "slug": "maximum-difference-between-increasing-elements"
         },
         {
-          "id": 43015,
+          "id": 204189,
           "name": "Maximum Subarray",
           "slug": "maximum-subarray"
         },
         {
-          "id": 43027,
+          "id": 204201,
+          "name": "Prefix Max Array",
+          "slug": "prefix-max-array"
+        }
+      ]
+    },
+    "current_timeline": {
+      "2026-12-01": [
+        {
+          "id": 204160,
+          "name": "Max Consecutive Ones II",
+          "slug": "max-consecutive-ones-ii"
+        },
+        {
+          "id": 204202,
+          "name": "Max Consecutive Ones III",
+          "slug": "max-consecutive-ones-iii"
+        },
+        {
+          "id": 204186,
+          "name": "Maximum Difference Between Increasing Elements",
+          "slug": "maximum-difference-between-increasing-elements"
+        },
+        {
+          "id": 204189,
+          "name": "Maximum Subarray",
+          "slug": "maximum-subarray"
+        },
+        {
+          "id": 204201,
           "name": "Prefix Max Array",
           "slug": "prefix-max-array"
         }
@@ -582,440 +611,411 @@
     "previous_timeline": {
       "2026-11-01": [
         {
-          "id": 43041,
+          "id": 204215,
           "name": "Array",
           "slug": "array"
         },
         {
-          "id": 43052,
+          "id": 204227,
           "name": "Good Pairs",
           "slug": "good-pairs"
         }
       ],
       "2026-11-02": [
         {
-          "id": 43025,
+          "id": 204200,
           "name": "Count Asterisks",
           "slug": "count-asterisks"
         },
         {
-          "id": 43000,
+          "id": 204174,
           "name": "Count Sorted Rows",
           "slug": "count-sorted-rows"
         },
         {
-          "id": 43055,
+          "id": 204229,
           "name": "Jewels and Stones",
           "slug": "jewels-and-stones"
         },
         {
-          "id": 43010,
+          "id": 204183,
           "name": "Make The String Great",
           "slug": "make-the-string-great"
         },
         {
-          "id": 42986,
+          "id": 204158,
           "name": "Palindrome Number",
           "slug": "palindrome-number"
         },
         {
-          "id": 42983,
+          "id": 204157,
           "name": "Plus One",
           "slug": "plus-one"
         },
         {
-          "id": 43021,
+          "id": 204194,
           "name": "Reverse Only Letters",
           "slug": "reverse-only-letters"
         },
         {
-          "id": 43006,
+          "id": 204180,
           "name": "Richest Customer Wealth",
           "slug": "richest-customer-wealth"
         },
         {
-          "id": 42996,
+          "id": 204170,
           "name": "Row with Max 1s in Rowwise Sorted",
           "slug": "row-with-max-1s-in-rowwise-sorted"
         },
         {
-          "id": 43032,
+          "id": 204207,
           "name": "Special Positions in a Binary Matrix",
           "slug": "special-positions-in-a-binary-matrix"
         },
         {
-          "id": 42971,
+          "id": 204146,
           "name": "Sum of Matrix",
           "slug": "sum-of-matrix"
         },
         {
-          "id": 42974,
+          "id": 204148,
           "name": "Sums of i-th row and i-th column",
           "slug": "sums-of-i-th-row-and-i-th-column"
         },
         {
-          "id": 43007,
+          "id": 204181,
           "name": "To Lower Case",
           "slug": "to-lower-case"
         },
         {
-          "id": 43063,
+          "id": 204237,
           "name": "Valid Anagram",
           "slug": "valid-anagram"
         },
         {
-          "id": 43022,
+          "id": 204196,
           "name": "Valid Palindrome",
           "slug": "valid-palindrome"
         },
         {
-          "id": 43003,
+          "id": 204177,
           "name": "Valid Palindrome II",
           "slug": "valid-palindrome-ii"
         }
       ],
       "2026-11-04": [
         {
-          "id": 43004,
+          "id": 204179,
           "name": "Alternate Positive Negative",
           "slug": "alternate-positive-negative"
         },
         {
-          "id": 43042,
+          "id": 204216,
           "name": "Common in 3 Sorted",
           "slug": "common-in-3-sorted"
         },
         {
-          "id": 43049,
+          "id": 204223,
           "name": "Find All Numbers Disappeared in an Array",
           "slug": "find-all-numbers-disappeared-in-an-array"
         },
         {
-          "id": 43020,
+          "id": 204195,
           "name": "Longest Substring with Distinct Characters",
           "slug": "longest-substring-with-distinct-characters"
         },
         {
-          "id": 43051,
+          "id": 204225,
           "name": "Matrix Diagonal Sum",
           "slug": "matrix-diagonal-sum"
         },
         {
-          "id": 43016,
+          "id": 204190,
           "name": "Matrix Snake Pattern",
           "slug": "matrix-snake-pattern"
         },
         {
-          "id": 43019,
+          "id": 204193,
           "name": "Maximum Average Subarray I",
           "slug": "maximum-average-subarray-i"
         },
         {
-          "id": 43001,
+          "id": 204175,
           "name": "Maximum Number of Vowels in a Substring of Given Length",
           "slug": "maximum-number-of-vowels-in-a-substring-of-given-length"
         },
         {
-          "id": 42962,
+          "id": 204135,
           "name": "Rotate Array by One",
           "slug": "rotate-array-by-one"
         },
         {
-          "id": 42978,
+          "id": 204152,
           "name": "Satisfying Constraints",
           "slug": "satisfying-constraints"
         },
         {
-          "id": 42977,
+          "id": 204150,
           "name": "Squares of a Sorted Array",
           "slug": "squares-of-a-sorted-array"
         },
         {
-          "id": 43058,
+          "id": 204232,
           "name": "Transpose Matrix",
           "slug": "transpose-matrix"
         }
       ],
       "2026-11-07": [
         {
-          "id": 42999,
+          "id": 204173,
           "name": "Count Vowel Strings in Ranges",
           "slug": "count-vowel-strings-in-ranges"
         },
         {
-          "id": 42988,
+          "id": 204162,
           "name": "Find the Score of All Prefixes of an Array",
           "slug": "find-the-score-of-all-prefixes-of-an-array"
         },
         {
-          "id": 42976,
+          "id": 204151,
           "name": "Left and Right Sum Differences",
           "slug": "left-and-right-sum-differences"
         },
         {
-          "id": 43039,
+          "id": 204214,
           "name": "Lucky Numbers in a Matrix",
           "slug": "lucky-numbers-in-a-matrix"
         },
         {
-          "id": 43045,
+          "id": 204219,
           "name": "Matrix Zig Zag Diagonal Traversal",
           "slug": "matrix-zig-zag-diagonal-traversal"
         },
         {
-          "id": 43005,
+          "id": 204178,
           "name": "Rearrange Array Elements by Sign",
           "slug": "rearrange-array-elements-by-sign"
         },
         {
-          "id": 42991,
+          "id": 204165,
           "name": "Rotate Image",
           "slug": "rotate-image"
         },
         {
-          "id": 43036,
+          "id": 204210,
           "name": "Spiral Matrix",
           "slug": "spiral-matrix"
         },
         {
-          "id": 43064,
+          "id": 204238,
           "name": "Toeplitz Matrix",
           "slug": "toeplitz-matrix"
         }
       ],
       "2026-11-09": [
         {
-          "id": 43009,
+          "id": 204185,
           "name": "Longest Alternating Subarray",
           "slug": "longest-alternating-subarray"
         },
         {
-          "id": 43013,
+          "id": 204188,
           "name": "Maximum Population Year",
           "slug": "maximum-population-year"
         },
         {
-          "id": 43043,
+          "id": 204217,
           "name": "Shifting Letters II",
           "slug": "shifting-letters-ii"
         }
       ],
       "2026-11-10": [
         {
-          "id": 42980,
+          "id": 204154,
           "name": "Binary Subarrays With Sum",
           "slug": "binary-subarrays-with-sum"
         },
         {
-          "id": 43011,
+          "id": 204184,
           "name": "Count Number of Nice Subarrays",
           "slug": "count-number-of-nice-subarrays"
         },
         {
-          "id": 43023,
+          "id": 204197,
           "name": "Find Pivot Index",
           "slug": "find-pivot-index"
         },
         {
-          "id": 42992,
+          "id": 204166,
           "name": "Max Prefix Sum For Range",
           "slug": "max-prefix-sum-for-range"
         },
         {
-          "id": 42989,
+          "id": 204163,
           "name": "Minimum Average Difference",
           "slug": "minimum-average-difference"
         },
         {
-          "id": 43024,
+          "id": 204198,
           "name": "Modify the Matrix",
           "slug": "modify-the-matrix"
         },
         {
-          "id": 42985,
+          "id": 204159,
           "name": "Smallest Range I",
           "slug": "smallest-range-i"
         }
       ],
       "2026-11-11": [
         {
-          "id": 43037,
+          "id": 204211,
           "name": "Fibonacci Number",
           "slug": "fibonacci-number"
         },
         {
-          "id": 43056,
+          "id": 204231,
           "name": "Palindrome Digit Sum",
           "slug": "palindrome-digit-sum"
         },
         {
-          "id": 43002,
+          "id": 204176,
           "name": "Palindrome String",
           "slug": "palindrome-string"
         },
         {
-          "id": 43008,
+          "id": 204182,
           "name": "Reverse String",
           "slug": "reverse-string"
         },
         {
-          "id": 42970,
+          "id": 204144,
           "name": "The Deadly Sin",
           "slug": "the-deadly-sin"
         }
       ],
       "2026-11-15": [
         {
-          "id": 43057,
+          "id": 204230,
           "name": "Buy Two Chocolates",
           "slug": "buy-two-chocolates"
         },
         {
-          "id": 43035,
+          "id": 204208,
           "name": "Lecture Sleep",
           "slug": "lecture-sleep"
         },
         {
-          "id": 43040,
+          "id": 204213,
           "name": "Minimize the Heights",
           "slug": "minimize-the-heights"
         },
         {
-          "id": 43044,
+          "id": 204218,
           "name": "Number of Subarrays That Match a Pattern I",
           "slug": "number-of-subarrays-that-match-a-pattern-i"
         }
       ],
       "2026-11-16": [
         {
-          "id": 42994,
+          "id": 204168,
           "name": "Bubble Sort",
           "slug": "bubble-sort"
         },
         {
-          "id": 43062,
+          "id": 204236,
           "name": "Insertion Sort",
           "slug": "insertion-sort"
         },
         {
-          "id": 43033,
+          "id": 204205,
           "name": "Jump Game II",
           "slug": "jump-game-ii"
         },
         {
-          "id": 43018,
+          "id": 204192,
           "name": "Odd Swap Sort",
           "slug": "odd-swap-sort"
         },
         {
-          "id": 43031,
+          "id": 204206,
           "name": "Selection Sort",
           "slug": "selection-sort"
         }
       ],
       "2026-11-19": [
         {
-          "id": 42997,
+          "id": 204171,
           "name": "Erase First or Second Letter",
           "slug": "erase-first-or-second-letter"
         },
         {
-          "id": 42975,
+          "id": 204149,
           "name": "K-Concatenation Maximum Sum",
           "slug": "k-concatenation-maximum-sum"
         }
       ],
       "2026-11-21": [
         {
-          "id": 43048,
+          "id": 204222,
           "name": "Decreasing Increasing Pattern",
           "slug": "decreasing-increasing-pattern"
         },
         {
-          "id": 42995,
+          "id": 204169,
           "name": "Pascal Triangle",
           "slug": "pascal-triangle"
         },
         {
-          "id": 42998,
+          "id": 204172,
           "name": "Subarrays with Sum ‘k'",
           "slug": "subarrays-with-sum-k"
         }
       ],
       "2026-11-23": [
         {
-          "id": 43017,
+          "id": 204191,
           "name": "Count Inversions",
           "slug": "count-inversions"
         },
         {
-          "id": 43034,
+          "id": 204209,
           "name": "Different queries",
           "slug": "different-queries"
         },
         {
-          "id": 42993,
+          "id": 204167,
           "name": "Minimum Common Value",
           "slug": "minimum-common-value"
         },
         {
-          "id": 42979,
+          "id": 204153,
           "name": "Sort an Array",
           "slug": "sort-an-array"
         }
       ],
       "2026-11-25": [
         {
-          "id": 43029,
+          "id": 204203,
           "name": "Max Consecutive Ones",
           "slug": "max-consecutive-ones"
         },
         {
-          "id": 42982,
+          "id": 204156,
           "name": "Max Sum Subarray of Size K",
           "slug": "max-sum-subarray-of-size-k"
         },
         {
-          "id": 43050,
+          "id": 204224,
           "name": "Merge Sorted Array",
           "slug": "merge-sorted-array"
         },
         {
-          "id": 43030,
+          "id": 204204,
           "name": "Running Sum of 1d Array",
           "slug": "running-sum-of-1d-array"
         }
       ]
-    },
-    "current_timeline": {
-      "2026-12-01": [
-        {
-          "id": 42984,
-          "name": "Max Consecutive Ones II",
-          "slug": "max-consecutive-ones-ii"
-        },
-        {
-          "id": 43028,
-          "name": "Max Consecutive Ones III",
-          "slug": "max-consecutive-ones-iii"
-        },
-        {
-          "id": 43014,
-          "name": "Maximum Difference Between Increasing Elements",
-          "slug": "maximum-difference-between-increasing-elements"
-        },
-        {
-          "id": 43015,
-          "name": "Maximum Subarray",
-          "slug": "maximum-subarray"
-        },
-        {
-          "id": 43027,
-          "name": "Prefix Max Array",
-          "slug": "prefix-max-array"
-        }
-      ]
     }
   },
-  "timestamp": "2026-12-04T05:22:40.255742113Z"
+  "timestamp": "2026-12-04T05:31:35.974534791Z"
 }

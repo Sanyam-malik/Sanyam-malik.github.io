@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/max_consecutive_ones_iii.java\n*/\nclass Solution {\n    public int longestOnes(int[] nums, int k) {\n        int left = 0;\n        int zeroCount = 0;\n        int maxLength = 0;\n\n        for (int right = 0; right < nums.length; right++) {\n            if (nums[right] == 0) {\n                zeroCount++;\n            }\n\n            while (zeroCount > k) {\n                if (nums[left] == 0) {\n                    zeroCount--;\n                }\n                left++;\n            }\n\n            maxLength = Math.max(maxLength, right - left + 1);\n        }\n\n        return maxLength;\n    }\n}",
-  "timestamp": "2026-12-04T05:27:00.173820735Z"
+  "timestamp": "2026-12-04T05:36:05.364976393Z"
 }

@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/squares_of_a_sorted_array.java\n*/\nclass Solution {\n    public int[] sortedSquares(int[] nums) {\n        int n = nums.length;\n        int[] result = new int[n];\n\n        int left = 0;\n        int right = n - 1;\n\n        // Fill the result array from right to left\n        for (int index = n - 1; index >= 0; index--) {\n\n            int leftSquare = nums[left] * nums[left];\n            int rightSquare = nums[right] * nums[right];\n\n            // Place the larger square at the current position\n            if (leftSquare > rightSquare) {\n                result[index] = leftSquare;\n                left++;\n            } else {\n                result[index] = rightSquare;\n                right--;\n            }\n        }\n\n        return result;\n    }\n}",
-  "timestamp": "2026-12-04T05:27:12.404071549Z"
+  "timestamp": "2026-12-04T05:36:21.145303400Z"
 }

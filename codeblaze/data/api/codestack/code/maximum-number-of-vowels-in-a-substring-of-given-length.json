@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/maximum_number_of_vowels_in_a_substring_of_given_length.java\n*/\nclass Solution {\n\n    public int maxVowels(String s, int k) {\n\n        int count = 0;\n        int max = 0;\n\n        // First window\n        for (int i = 0; i < k; i++) {\n            if (isVowel(s.charAt(i))) {\n                count++;\n            }\n        }\n\n        max = count;\n\n        // Sliding window\n        for (int i = k; i < s.length(); i++) {\n\n            // Add incoming character\n            if (isVowel(s.charAt(i))) {\n                count++;\n            }\n\n            // Remove outgoing character\n            if (isVowel(s.charAt(i - k))) {\n                count--;\n            }\n\n            max = Math.max(max, count);\n        }\n\n        return max;\n    }\n\n    private boolean isVowel(char c) {\n        return c == 'a' || c == 'e' || c == 'i'\n                || c == 'o' || c == 'u';\n    }\n}",
-  "timestamp": "2026-12-04T05:27:00.967431222Z"
+  "timestamp": "2026-12-04T05:36:06.414290647Z"
 }

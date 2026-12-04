@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/matrix_diagonal_sum.java\n*/\nclass Solution {\n    public int diagonalSum(int[][] mat) {\n        int n = mat.length;\n\n        int leftSum = 0;\n        int rightSum = 0;\n\n        for (int i = 0; i < n; i++) {\n            leftSum += mat[i][i];\n            rightSum += mat[i][n - 1 - i];\n        }\n\n        int result = leftSum + rightSum;\n\n        // Subtract the center element if the matrix has odd length\n        if (n % 2 != 0) {\n            result -= mat[n / 2][n / 2];\n        }\n\n        return result;\n    }\n}",
-  "timestamp": "2026-12-04T05:26:58.849421019Z"
+  "timestamp": "2026-12-04T05:36:03.753876349Z"
 }

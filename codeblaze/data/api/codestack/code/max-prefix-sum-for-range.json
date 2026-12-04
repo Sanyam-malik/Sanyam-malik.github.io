@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/max_prefix_sum_for_range.java\n*/\nclass Solution {\n    public ArrayList<Integer> maxPrefixSumQueries(int[] arr, int[][] queries) {\n        ArrayList<Integer> result = new ArrayList<>();\n\n        int n = arr.length;\n        long[] prefix = new long[n + 1];\n\n        for (int i = 0; i < n; i++) {\n            prefix[i + 1] = prefix[i] + arr[i];\n        }\n\n        for (int[] query : queries) {\n            int l = query[0];\n            int r = query[1];\n\n            long maxPrefix = Long.MIN_VALUE;\n\n            for (int i = l; i <= r; i++) {\n                maxPrefix = Math.max(maxPrefix, prefix[i + 1] - prefix[l]);\n            }\n\n            result.add((int) maxPrefix);\n        }\n\n        return result;\n    }\n}",
-  "timestamp": "2026-12-04T05:27:01.762992349Z"
+  "timestamp": "2026-12-04T05:36:07.352331234Z"
 }

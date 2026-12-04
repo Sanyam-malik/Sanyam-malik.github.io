@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/valid_palindrome_ii.java\n*/\nclass Solution {\n    public boolean validPalindrome(String s) {\n        int lp = 0, rp = s.length() - 1;\n\n        while(lp < rp){\n            if(s.charAt(lp) != s.charAt(rp)){\n                return isVal(s, lp + 1, rp) || isVal(s, lp, rp - 1);\n            }else{\n                lp++;\n                rp--;\n            }\n        }\n\n        return true;\n    }    \n\n    private boolean isVal(String s, int lp, int rp){\n        \n        while(lp < rp){\n            if(s.charAt(lp) != s.charAt(rp)){\n                return false;\n            }\n            lp++;\n            rp--;\n        }\n\n        return true;\n    }\n}",
-  "timestamp": "2026-12-04T05:27:16.652606159Z"
+  "timestamp": "2026-12-04T05:36:26.814603406Z"
 }

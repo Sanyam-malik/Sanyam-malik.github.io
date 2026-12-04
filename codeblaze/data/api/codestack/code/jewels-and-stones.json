@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/jewels_and_stones.java\n*/\nclass Solution {\n  public int numJewelsInStones(String jewels, String stones) {\n    int count = 0;\n\n    for (char c: stones.toCharArray()) {\n      if (jewels.indexOf(c) != -1) count++;\n    }\n\n    return count;\n  }\n}",
-  "timestamp": "2026-12-04T05:26:56.441333198Z"
+  "timestamp": "2026-12-04T05:36:00.869272362Z"
 }
