@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/matrix_snake_pattern.java\n*/\nclass Solution {\n    static ArrayList<Integer> snakePattern(int matrix[][]) {\n        ArrayList<Integer> arr = new ArrayList<>();\n        for(int i=0; i<matrix.length;i++) {\n            for(int j=0; j<matrix[0].length;j++) {\n                if(i % 2 == 0) {\n                    arr.add(matrix[i][j]);\n                } else {\n                    arr.add(matrix[i][matrix.length -1 - j]);\n                }\n            }   \n        }\n        \n        return arr;\n        \n    }\n}",
-  "timestamp": "2026-12-04T03:09:38.112288110Z"
+  "timestamp": "2026-12-04T05:26:59.116556188Z"
 }

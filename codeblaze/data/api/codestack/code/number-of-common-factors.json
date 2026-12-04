@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Basics/number_of_common_factors.java\n*/\npackage Basics;\n\nclass Solution {\n    public int commonFactors(int a, int b) {\n        int min = Math.min(a, b);\n        int count = 1; // Because of 1 as our first common factor\n        for(int i = 2; i<= min; i++) {\n            if(a%i == 0 && b%i == 0) count++;\n        }\n        return count;\n    }\n}",
-  "timestamp": "2026-12-04T03:09:43.181435823Z"
+  "timestamp": "2026-12-04T05:27:04.169753662Z"
 }

@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Basics/sums_of_i_th_row_and_i_th_column.java\n*/\nclass Solution {\n    public boolean sumOfRowCol(int[][] mat) {\n\n        int rows = mat.length;\n        int cols = mat[0].length;\n\n        // Compare i-th row sum with i-th column sum\n        int length = Math.min(rows, cols);\n\n        for (int i = 0; i < length; i++) {\n\n            int rowSum = 0;\n            int colSum = 0;\n\n            // Calculate row and column sums\n            for (int j = 0; j < cols; j++) {\n                rowSum += mat[i][j];\n            }\n\n            for (int j = 0; j < rows; j++) {\n                colSum += mat[j][i];\n            }\n\n            // Return false if sums are different\n            if (rowSum != colSum) {\n                return false;\n            }\n        }\n\n        return true;\n    }\n}",
-  "timestamp": "2026-12-04T03:09:53.289657170Z"
+  "timestamp": "2026-12-04T05:27:14.266258916Z"
 }

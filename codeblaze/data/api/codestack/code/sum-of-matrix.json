@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Basics/sum_of_matrix.java\n*/\nclass Solution {\n    public int sumOfMatrix(int[][] mat) {\n        // code here\n        int sum = 0;\n        for(int i = 0;i<mat.length;i++) {\n            for(int j=0; j<mat[0].length;j++) {\n                sum += mat[i][j];\n            }\n        }\n        \n        return sum;\n    }\n}",
-  "timestamp": "2026-12-04T03:09:52.759627079Z"
+  "timestamp": "2026-12-04T05:27:13.737013273Z"
 }

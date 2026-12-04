@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/replace_elements_with_greatest_element_on_right_side.java\n*/\nclass Solution {\n    public int[] replaceElements(int[] arr) {\n        int max=-1;\n        for(int i=arr.length-1;i>=0;i--){\n            if(arr[i]>max){\n                int temp=max;\n                max=arr[i];\n                arr[i]=temp;\n            }\n            else\n                arr[i]=max;\n        }\n        return arr;\n    }\n}",
-  "timestamp": "2026-12-04T03:09:47.421921508Z"
+  "timestamp": "2026-12-04T05:27:08.413383858Z"
 }

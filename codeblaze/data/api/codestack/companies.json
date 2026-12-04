@@ -6,496 +6,496 @@
       "slug": "deshaw",
       "logo": null,
       "gitSynced": true,
-      "id": "9UVZmWDaTBSJLlXzkxwOUQ",
-      "color_light": "#e2cecc",
-      "color_dark": "#6a7b9a"
+      "id": "0RA4oEThT4uq1jP3dXU5w",
+      "color_light": "#e2ffc6",
+      "color_dark": "#375756"
     },
     {
       "name": "Affirm",
       "slug": "affirm",
       "logo": null,
       "gitSynced": true,
-      "id": "pSotFMwIRtyouxgG4BnBg",
-      "color_light": "#b4b3c7",
-      "color_dark": "#2c4789"
+      "id": "nSLtS17jSRCoAXebGANTw",
+      "color_light": "#9fedac",
+      "color_dark": "#2d3658"
     },
     {
       "name": "Google",
       "slug": "google",
       "logo": null,
       "gitSynced": true,
-      "id": "z0pGIQs8TgmaDCEzvB9qUg",
-      "color_light": "#dfb4ad",
-      "color_dark": "#485186"
+      "id": "i1smDBJPQe6rRdgW1kkBg",
+      "color_light": "#eaa0e6",
+      "color_dark": "#217241"
     },
     {
       "name": "Yandex",
       "slug": "yandex",
       "logo": null,
       "gitSynced": true,
-      "id": "hOOnk2PBSciix8hxwPp0NA",
-      "color_light": "#cfb6ab",
-      "color_dark": "#6c4f88"
+      "id": "BTkPzFRwRvSFk4QqVdITA",
+      "color_light": "#eccaaa",
+      "color_dark": "#613f6b"
     },
     {
       "name": "Spotify",
       "slug": "spotify",
       "logo": null,
       "gitSynced": true,
-      "id": "SuUnLtuLRw6J3oimp23HA",
-      "color_light": "#caa8e4",
-      "color_dark": "#308642"
+      "id": "RCVU4RvaT4MKeLcouUqGA",
+      "color_light": "#d1d6f2",
+      "color_dark": "#305923"
     },
     {
       "name": "Yahoo",
       "slug": "yahoo",
       "logo": null,
       "gitSynced": true,
-      "id": "W9EqbgcT9OTAA5hcdblfQ",
-      "color_light": "#fb9ee1",
-      "color_dark": "#982d1f"
+      "id": "CbpbCTNARWyul6iMFTguA",
+      "color_light": "#a8b0f2",
+      "color_dark": "#61494f"
     },
     {
       "name": "Browserstack",
       "slug": "browserstack",
       "logo": null,
       "gitSynced": true,
-      "id": "zMgONjryQumnKzYBJEY8VQ",
-      "color_light": "#f2e4b6",
-      "color_dark": "#2b8a35"
+      "id": "QZPZzl95QWqfobG36ZAo7w",
+      "color_light": "#b5ebd2",
+      "color_dark": "#915394"
     },
     {
       "name": "Snapdeal",
       "slug": "snapdeal",
       "logo": null,
       "gitSynced": true,
-      "id": "bISGEUFuRci7M9zaMjIvg",
-      "color_light": "#a1f2e2",
-      "color_dark": "#58203d"
+      "id": "g1DZivRCRMOl3nMnbsnJg",
+      "color_light": "#beb2f4",
+      "color_dark": "#967a4e"
     },
     {
       "name": "Dell",
       "slug": "dell",
       "logo": null,
       "gitSynced": true,
-      "id": "nCBN1BRDRAG988Tx4UGbw",
-      "color_light": "#abfde1",
-      "color_dark": "#9b553f"
+      "id": "Pc625RgZQqOAgFcW6NeGeg",
+      "color_light": "#d0abdf",
+      "color_dark": "#566f27"
     },
     {
       "name": "American Express",
       "slug": "american-express",
       "logo": null,
       "gitSynced": true,
-      "id": "RezA1yFWTh62pfPUu2LTsg",
-      "color_light": "#e1bcc2",
-      "color_dark": "#246b2a"
+      "id": "hL3rwLAcR0GhxHEFHri1PA",
+      "color_light": "#e1e8ac",
+      "color_dark": "#726a4b"
     },
     {
       "name": "Cisco",
       "slug": "cisco",
       "logo": null,
       "gitSynced": true,
-      "id": "TduY92fpQSSqREVOjKc9mA",
-      "color_light": "#dbd7dc",
-      "color_dark": "#506c4a"
+      "id": "RLRe2dl5SVGstf4bLjiDcg",
+      "color_light": "#d7dba6",
+      "color_dark": "#68515d"
     },
     {
       "name": "Synopsys",
       "slug": "synopsys",
       "logo": null,
       "gitSynced": true,
-      "id": "q6Q8p3u9TmiOxek33xQHg",
-      "color_light": "#ada6c1",
-      "color_dark": "#6e6e9c"
+      "id": "yLfaNa5oSi6mDzSShuQ6XQ",
+      "color_light": "#a0b9bf",
+      "color_dark": "#3a8780"
     },
     {
       "name": "Tesla",
       "slug": "tesla",
       "logo": null,
       "gitSynced": true,
-      "id": "28Rc2vmHRdCYMqehS9Vsw",
-      "color_light": "#bcddcd",
-      "color_dark": "#5d3421"
+      "id": "jxAWr3SgQ6gMqgy9mjkUw",
+      "color_light": "#a1c6ea",
+      "color_dark": "#5c616f"
     },
     {
       "name": "Microsoft",
       "slug": "microsoft",
       "logo": null,
       "gitSynced": true,
-      "id": "tYekX3jTR2cnhTOS2iGSg",
-      "color_light": "#e3c1c6",
-      "color_dark": "#385c94"
+      "id": "lewx1RGyRV2dKOofFnnRNA",
+      "color_light": "#d0efd3",
+      "color_dark": "#2f4179"
     },
     {
       "name": "Paypal",
       "slug": "paypal",
       "logo": null,
       "gitSynced": true,
-      "id": "cgpLRm2QSO7rNcfmmH6vw",
-      "color_light": "#edcbf5",
-      "color_dark": "#7e6a7c"
+      "id": "bJc8QBOkShy4suKtauu8Cg",
+      "color_light": "#dceec9",
+      "color_dark": "#566544"
     },
     {
       "name": "Intel",
       "slug": "intel",
       "logo": null,
       "gitSynced": true,
-      "id": "pnZb21j1QzSiQWiABcY7g",
-      "color_light": "#aaf1c3",
-      "color_dark": "#7c4020"
+      "id": "uo9SGtkaT8CEOanfgxYUKQ",
+      "color_light": "#abeddf",
+      "color_dark": "#6b4874"
     },
     {
       "name": "Roblox",
       "slug": "roblox",
       "logo": null,
       "gitSynced": true,
-      "id": "i1Vyg4TfSO2vfnblSsAsug",
-      "color_light": "#dbc9e4",
-      "color_dark": "#602764"
+      "id": "ecauGXqTxeM2et0aT3x5Q",
+      "color_light": "#adf8ee",
+      "color_dark": "#842f2e"
     },
     {
       "name": "Adobe",
       "slug": "adobe",
       "logo": null,
       "gitSynced": true,
-      "id": "XQFtCeUnR3qgBAZmrXEnQ",
-      "color_light": "#bcf8a1",
-      "color_dark": "#972561"
+      "id": "gLhh7efQRrKt3WEowLGx3A",
+      "color_light": "#a6a5d7",
+      "color_dark": "#428469"
     },
     {
       "name": "Makemytrip",
       "slug": "makemytrip",
       "logo": null,
       "gitSynced": true,
-      "id": "CQBdJ45hTYuDU36jSppF4Q",
-      "color_light": "#ecc5d5",
-      "color_dark": "#654e2f"
+      "id": "1xF8QavvTaaLvS46sGNfSA",
+      "color_light": "#b2eeca",
+      "color_dark": "#752a99"
     },
     {
       "name": "Huawei",
       "slug": "huawei",
       "logo": null,
       "gitSynced": true,
-      "id": "wVxywHqQSiWbmFoIJVn1w",
-      "color_light": "#cceff8",
-      "color_dark": "#6e947b"
+      "id": "tzsO8vsS7O613bIrM6Xg",
+      "color_light": "#b0dfb0",
+      "color_dark": "#759338"
     },
     {
       "name": "Linkedin",
       "slug": "linkedin",
       "logo": null,
       "gitSynced": true,
-      "id": "AAVsXydSeCgQ6sI2UM4DQ",
-      "color_light": "#fac9fc",
-      "color_dark": "#286352"
+      "id": "vIH2hgVJRvK3tmlgzor18Q",
+      "color_light": "#d4b8ac",
+      "color_dark": "#62263e"
     },
     {
       "name": "Bytedance",
       "slug": "bytedance",
       "logo": null,
       "gitSynced": true,
-      "id": "ccnATEKpSTSHG353Eg4x4A",
-      "color_light": "#dfe4a0",
-      "color_dark": "#837c89"
+      "id": "2ZZZLiJjQeqTEiBtfkasJw",
+      "color_light": "#ef9efb",
+      "color_dark": "#7b2c24"
     },
     {
       "name": "Indeed",
       "slug": "indeed",
       "logo": null,
       "gitSynced": true,
-      "id": "FR4AkMbfRN2lknJauvxn8Q",
-      "color_light": "#b7c7a7",
-      "color_dark": "#44773b"
+      "id": "S29amP8oQE2KTl2K3GEAPw",
+      "color_light": "#edbbd5",
+      "color_dark": "#568729"
     },
     {
       "name": "Goldman Sachs",
       "slug": "goldman-sachs",
       "logo": null,
       "gitSynced": true,
-      "id": "qnBuRbvLSICqcP1tNZhiCg",
-      "color_light": "#f1a7cd",
-      "color_dark": "#485e47"
+      "id": "WVK148xeSDuWEEKVFRhxrA",
+      "color_light": "#efcfdc",
+      "color_dark": "#6c9121"
     },
     {
       "name": "Servicenow",
       "slug": "servicenow",
       "logo": null,
       "gitSynced": true,
-      "id": "4nY4YKT9RD26knWYrzHzPQ",
-      "color_light": "#f49fe4",
-      "color_dark": "#77908b"
+      "id": "PxN5bYoYRz2c1q6a37wLQ",
+      "color_light": "#a2f6d9",
+      "color_dark": "#403934"
     },
     {
       "name": "Expedia",
       "slug": "expedia",
       "logo": null,
       "gitSynced": true,
-      "id": "rIxu0qp5QtSHWwD5y7bvbg",
-      "color_light": "#eadbea",
-      "color_dark": "#997524"
+      "id": "9idJqaNS9am3jppV8Fug",
+      "color_light": "#d1afd9",
+      "color_dark": "#3b4694"
     },
     {
       "name": "Samsung",
       "slug": "samsung",
       "logo": null,
       "gitSynced": true,
-      "id": "kZe19cmvTZiWqu9dx9at8Q",
-      "color_light": "#c8a5cb",
-      "color_dark": "#4c6349"
+      "id": "AfqWApbbSBeU9lhXi1gFw",
+      "color_light": "#efacbb",
+      "color_dark": "#712c9b"
     },
     {
       "name": "Oyo",
       "slug": "oyo",
       "logo": null,
       "gitSynced": true,
-      "id": "ATwIm4dqQ421aWNAL8I3g",
-      "color_light": "#bccea7",
-      "color_dark": "#205949"
+      "id": "48hLLYaGSmOdMRnTpom5Qg",
+      "color_light": "#aac8f1",
+      "color_dark": "#693d8c"
     },
     {
       "name": "Wipro",
       "slug": "wipro",
       "logo": null,
       "gitSynced": true,
-      "id": "DU9AkDxTRO8EKkLDdmpDQ",
-      "color_light": "#d7c7b4",
-      "color_dark": "#26744a"
+      "id": "pyQS17GKSM6IViIGXvCQg",
+      "color_light": "#ede0c8",
+      "color_dark": "#702c41"
     },
     {
       "name": "Meta",
       "slug": "meta",
       "logo": null,
       "gitSynced": true,
-      "id": "6TP3Gi6JSeC2G5wd99eNxg",
-      "color_light": "#a3ade4",
-      "color_dark": "#387f80"
+      "id": "oTitoGYMRZeUEPM034HuXw",
+      "color_light": "#ebfcaa",
+      "color_dark": "#39476b"
     },
     {
       "name": "Vmware",
       "slug": "vmware",
       "logo": null,
       "gitSynced": true,
-      "id": "Zelm9sLQ3SPSLZncNW4A",
-      "color_light": "#f8cbf0",
-      "color_dark": "#939470"
+      "id": "swvHMXgTTuQ9EtXRxCQdw",
+      "color_light": "#b2b5ab",
+      "color_dark": "#857468"
     },
     {
       "name": "Wayfair",
       "slug": "wayfair",
       "logo": null,
       "gitSynced": true,
-      "id": "GVLEzmxuReS1b05E6d1Hg",
-      "color_light": "#bfecf3",
-      "color_dark": "#513073"
+      "id": "l1pZd3iTFq8f6LywTdKUQ",
+      "color_light": "#e9fc9f",
+      "color_dark": "#4b326d"
     },
     {
       "name": "Oracle",
       "slug": "oracle",
       "logo": null,
       "gitSynced": true,
-      "id": "kBWwC0ARQm0du5czNjkA",
-      "color_light": "#d3fedd",
-      "color_dark": "#53656b"
+      "id": "8P4MzmSIRUWNEPesz0KTbQ",
+      "color_light": "#a7f6f4",
+      "color_dark": "#477199"
     },
     {
       "name": "Snapchat",
       "slug": "snapchat",
       "logo": null,
       "gitSynced": true,
-      "id": "9Q87AMXETnajzfEknKnylg",
-      "color_light": "#cafdeb",
-      "color_dark": "#444d35"
+      "id": "cQYfwA4gQPOKnQZEWL6w",
+      "color_light": "#d2b6c6",
+      "color_dark": "#3b8265"
     },
     {
       "name": "Jio",
       "slug": "jio",
       "logo": null,
       "gitSynced": true,
-      "id": "PI54EkWjSFWCtkISBYqCA",
-      "color_light": "#a7f0c5",
-      "color_dark": "#1e813a"
+      "id": "8okgRqr3TfO5N310No9s0Q",
+      "color_light": "#a2fbeb",
+      "color_dark": "#8a5372"
     },
     {
       "name": "Sap Labs",
       "slug": "sap-labs",
       "logo": null,
       "gitSynced": true,
-      "id": "Xe0EWp2xRzqeyIqwF2uATg",
-      "color_light": "#befdd8",
-      "color_dark": "#601f82"
+      "id": "xpG5Q4VRL6eWnuAOYsWcw",
+      "color_light": "#b9c8b0",
+      "color_dark": "#404e81"
     },
     {
       "name": "Veritas",
       "slug": "veritas",
       "logo": null,
       "gitSynced": true,
-      "id": "sM4AIqdzSq6tV4iSfcrFfg",
-      "color_light": "#fcf7d1",
-      "color_dark": "#2a9c21"
+      "id": "SR7rXJehQomwmuv0kldlbw",
+      "color_light": "#e1a4d1",
+      "color_dark": "#8b7037"
     },
     {
       "name": "Tcs",
       "slug": "tcs",
       "logo": null,
       "gitSynced": true,
-      "id": "1hWTKXfSJOU0sxzRbxzoQ",
-      "color_light": "#badbf3",
-      "color_dark": "#798c2c"
+      "id": "0wkrBiJlTQSiozU5hnnKBQ",
+      "color_light": "#9fafc4",
+      "color_dark": "#6a7a1e"
     },
     {
       "name": "Intuit",
       "slug": "intuit",
       "logo": null,
       "gitSynced": true,
-      "id": "DVq7uj25TCiWlIAFl5QyrQ",
-      "color_light": "#e1e3a6",
-      "color_dark": "#45228a"
+      "id": "O3ZDOTUNQAO89zdC6s0ZFQ",
+      "color_light": "#bbf4bb",
+      "color_dark": "#526f44"
     },
     {
       "name": "Paytm",
       "slug": "paytm",
       "logo": null,
       "gitSynced": true,
-      "id": "u97Uu1lCSJCM0u6XeviJw",
-      "color_light": "#9ee1fc",
-      "color_dark": "#855f8c"
+      "id": "crphOX1oT3yY5rPb2oE1Jg",
+      "color_light": "#b3a8c6",
+      "color_dark": "#6e394c"
     },
     {
       "name": "Tiktok",
       "slug": "tiktok",
       "logo": null,
       "gitSynced": true,
-      "id": "mPbl94uTTOUOhqxmacZLQ",
-      "color_light": "#a6a3e7",
-      "color_dark": "#255f74"
+      "id": "1KQhvkcwRWK4e38e7vChw",
+      "color_light": "#ecdca8",
+      "color_dark": "#694a68"
     },
     {
       "name": "Booking.com",
       "slug": "booking-com",
       "logo": null,
       "gitSynced": true,
-      "id": "XqO1n8pUSdaIticxPB2hQ",
-      "color_light": "#e3cbcb",
-      "color_dark": "#592a27"
+      "id": "CL91QFn9RV6EPEAFZi0IRQ",
+      "color_light": "#f8ecbf",
+      "color_dark": "#243266"
     },
     {
       "name": "Npci",
       "slug": "npci",
       "logo": null,
       "gitSynced": true,
-      "id": "NRu7uAlvQ4OV5moTRvPSGw",
-      "color_light": "#c4adfa",
-      "color_dark": "#484522"
+      "id": "9NyQlFTZT6epXB5alO90sg",
+      "color_light": "#a3b1b2",
+      "color_dark": "#2c6f92"
     },
     {
       "name": "Jpmorgan",
       "slug": "jpmorgan",
       "logo": null,
       "gitSynced": true,
-      "id": "vVjpavVwR9mlNbFZXqrnYQ",
-      "color_light": "#a7a9fc",
-      "color_dark": "#917864"
+      "id": "Ai5B3BHjTySHBcuVWi1dw",
+      "color_light": "#bcdedf",
+      "color_dark": "#78205c"
     },
     {
       "name": "Salesforce",
       "slug": "salesforce",
       "logo": null,
       "gitSynced": true,
-      "id": "lsQ3zviSOakq2gMjcAw",
-      "color_light": "#b69fd5",
-      "color_dark": "#3f6c3e"
+      "id": "Wa2HQeLPRKBTURL4ZiyRg",
+      "color_light": "#bfa0ed",
+      "color_dark": "#9a247e"
     },
     {
       "name": "Morgan Stanley",
       "slug": "morgan-stanley",
       "logo": null,
       "gitSynced": true,
-      "id": "0W54cYpgTUe0OJRZEWbzg",
-      "color_light": "#a4dab2",
-      "color_dark": "#478120"
+      "id": "crMLDJvcSc60JmHqjnqAg",
+      "color_light": "#afc6e1",
+      "color_dark": "#313424"
     },
     {
       "name": "Zoom",
       "slug": "zoom",
       "logo": null,
       "gitSynced": true,
-      "id": "hY4wmObtTNWi41hJWMRTg",
-      "color_light": "#f9a1bb",
-      "color_dark": "#40738b"
+      "id": "qrEH4lGoSFSd0Q82yWsMhA",
+      "color_light": "#cbaad7",
+      "color_dark": "#9d5064"
     },
     {
       "name": "Accenture",
       "slug": "accenture",
       "logo": null,
       "gitSynced": true,
-      "id": "0o0SeCHwS8mljPd4l92lfw",
-      "color_light": "#e7edbf",
-      "color_dark": "#6d6d96"
+      "id": "R5nZGYRuTnm5MnPpcOloAg",
+      "color_light": "#9efdfa",
+      "color_dark": "#993055"
     },
     {
       "name": "Apple",
       "slug": "apple",
       "logo": null,
       "gitSynced": true,
-      "id": "awBiDsO1Ra49i2q8HyryA",
-      "color_light": "#c8e7e1",
-      "color_dark": "#38674f"
+      "id": "TSLCHv9DTt2825f76SWteQ",
+      "color_light": "#aba7b6",
+      "color_dark": "#805e2e"
     },
     {
       "name": "Zoho",
       "slug": "zoho",
       "logo": null,
       "gitSynced": true,
-      "id": "5WqyQDrOQMmejGr7NiltlQ",
-      "color_light": "#aceed2",
-      "color_dark": "#686564"
+      "id": "nxZPXZTRHiF2SPE452Vdg",
+      "color_light": "#dfb5df",
+      "color_dark": "#96975c"
     },
     {
       "name": "Uber",
       "slug": "uber",
       "logo": null,
       "gitSynced": true,
-      "id": "qqt7W0bARdysxaycPSkM3Q",
-      "color_light": "#adc0d8",
-      "color_dark": "#804520"
+      "id": "JhuEd8jQfla1QWS55USw",
+      "color_light": "#d1c9d1",
+      "color_dark": "#275e74"
     },
     {
       "name": "Walmart",
       "slug": "walmart",
       "logo": null,
       "gitSynced": true,
-      "id": "YBiYMNqmRTmIKyrptC1fqw",
-      "color_light": "#acd3d1",
-      "color_dark": "#21865d"
+      "id": "ZAnuhRnRRUiJm5fIWD5BQ",
+      "color_light": "#f0eeb9",
+      "color_dark": "#733849"
     },
     {
       "name": "Grofers",
       "slug": "grofers",
       "logo": null,
       "gitSynced": true,
-      "id": "N9FEOWseRxOoYwvDJpxMPA",
-      "color_light": "#c3a2d2",
-      "color_dark": "#849726"
+      "id": "eSiPeoh4RWKs2PEeG640pw",
+      "color_light": "#f5a7c7",
+      "color_dark": "#4c5770"
     },
     {
       "name": "Bloomberg",
       "slug": "bloomberg",
       "logo": null,
       "gitSynced": true,
-      "id": "CXeOdoTwRlCG4pYekYNlsw",
-      "color_light": "#e4d3c0",
-      "color_dark": "#428193"
+      "id": "BDUdoshQZ6yDzRDRb27hw",
+      "color_light": "#c3dab9",
+      "color_dark": "#9d7830"
     },
     {
       "name": "Amazon",
       "slug": "amazon",
       "logo": null,
       "gitSynced": true,
-      "id": "1ZF3VI8wThGnxRxrxNd7Sw",
-      "color_light": "#eafbb1",
-      "color_dark": "#62462f"
+      "id": "v0c6BfVKShCNRDLIVJEYA",
+      "color_light": "#efc1f1",
+      "color_dark": "#8c8a8e"
     }
   ],
-  "timestamp": "2026-12-04T03:05:17.839959413Z"
+  "timestamp": "2026-12-04T05:22:38.899893556Z"
 }

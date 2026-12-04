@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/count_pairs_whose_sum_is_less_than_target.java\n*/\nclass Solution {\n    public int countPairs(List<Integer> nums, int target) {\n        Collections.sort(nums); // sort the vector nums\n        int count = 0; // variable to store the count\n        int left = 0; // variable to store the left\n        int right = nums.size()-1; // variable to store the right\n        while(left < right){ // loop until left is less than right\n            if(nums.get(left) + nums.get(right) < target){ // if nums[left] + nums[right] is less than target\n                count += right-left; // update the count\n                left++; // increment the left\n            }\n            else{ // else\n                right--; // decrement the right\n            }\n        }\n        return count; // return the count\n        \n    }\n}",
-  "timestamp": "2026-12-04T03:09:31.169405542Z"
+  "timestamp": "2026-12-04T05:26:52.183193618Z"
 }

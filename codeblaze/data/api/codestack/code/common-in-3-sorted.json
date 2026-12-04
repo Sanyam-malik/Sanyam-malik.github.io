@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/common_in_3_sorted.java\n*/\nclass Solution {\n    public ArrayList<Integer> commonElements(int[] a, int[] b, int[] c) {\n        ArrayList<Integer> ans = new ArrayList<>();\n\n        int i = 0, j = 0, k = 0;\n\n        while (i < a.length && j < b.length && k < c.length) {\n\n            // If all elements are equal\n            if (a[i] == b[j] && b[j] == c[k]) {\n                // Avoid duplicates in answer\n                if (ans.isEmpty() || ans.get(ans.size() - 1) != a[i]) {\n                    ans.add(a[i]);\n                }\n\n                i++;\n                j++;\n                k++;\n            }\n\n            // Move the pointer with the smallest value\n            else if (a[i] < b[j]) {\n                i++;\n            } \n            else if (b[j] < c[k]) {\n                j++;\n            } \n            else {\n                k++;\n            }\n        }\n\n        return ans;\n    }\n}",
-  "timestamp": "2026-12-04T03:09:29.579863637Z"
+  "timestamp": "2026-12-04T05:26:50.585911182Z"
 }
