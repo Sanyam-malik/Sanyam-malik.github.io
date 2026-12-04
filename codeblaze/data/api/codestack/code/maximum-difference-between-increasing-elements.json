@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/maximum_difference_between_increasing_elements.java\n*/\nclass Solution {\n    public int maximumDifference(int[] nums) {\n        int minVal = nums[0];\n        int maxDiff = -1;\n\n        for (int i = 1; i < nums.length; i++) {\n            int num = nums[i];\n            if (num > minVal) {\n                maxDiff = Math.max(maxDiff, num - minVal);\n            } else {\n                minVal = num;\n            }\n        }\n\n        return maxDiff;\n    }\n}",
-  "timestamp": "2026-12-02T20:49:06.346948022Z"
+  "timestamp": "2026-12-04T03:09:39.705203322Z"
 }

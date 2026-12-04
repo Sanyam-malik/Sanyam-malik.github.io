@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/alternate_positive_negative.java\n*/\nclass Solution {\n    void rearrange(ArrayList<Integer> arr) {\n        // code here\n        List<Integer> posNo = new ArrayList<>();\n        List<Integer> negNo = new ArrayList<>();\n        ArrayList<Integer> result = new ArrayList<>();\n        \n        for(Integer a: arr) {\n            if(a >= 0) {\n                posNo.add(a);\n            } else {\n                negNo.add(a);\n            }\n        }\n        \n        \n        int posIndex = 0;\n        int negIndex = 0;\n        int posSize = posNo.size();\n        int negSize = negNo.size();\n        \n        while(posIndex < posSize && negIndex < negSize) {\n            if((result.size())%2 == 0) {\n                result.add(posNo.get(posIndex++));\n            } else {\n                result.add(negNo.get(negIndex++));\n            }\n        }\n        \n        while(posIndex < posSize) {\n            result.add(posNo.get(posIndex++));\n        }\n        \n        while(negIndex < negSize) {\n            result.add(negNo.get(negIndex++));\n        }\n        \n        for(int i=0; i<result.size();i++) {\n            arr.set(i, result.get(i));\n        }\n    }\n}",
-  "timestamp": "2026-12-02T20:48:54.084622729Z"
+  "timestamp": "2026-12-04T03:09:27.411609197Z"
 }

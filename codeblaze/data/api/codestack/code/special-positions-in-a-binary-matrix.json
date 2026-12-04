@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/special_positions_in_a_binary_matrix.java\n*/\nclass Solution {\n    public int numSpecial(int[][] mat) {\n        int m = mat.length;\n        int n = mat[0].length;\n        int[] row = new int[m];\n        int[] col = new int[n];\n        for(int i = 0;i<m;i++){\n            for(int j = 0;j<n;j++){\n                if(mat[i][j]==1){\n                    row[i]++;\n                    col[j]++;\n                }\n            }\n        }\n        int count= 0;\n        for(int i = 0;i<m;i++){\n            for(int j = 0;j<n;j++){\n                if(mat[i][j]==1&&\n                    row[i]==1&&\n                    col[j]==1){\n                        count++;\n                    }\n                }\n            }\n        \n        return count;\n        \n    }\n}",
-  "timestamp": "2026-12-02T20:49:17.638038318Z"
+  "timestamp": "2026-12-04T03:09:50.888566045Z"
 }

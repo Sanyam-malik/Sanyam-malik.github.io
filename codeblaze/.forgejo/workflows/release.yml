@@ -1,0 +1,51 @@
+name: Sync Codeblaze
+
+on:
+  push:
+    branches:
+      - release
+  workflow_dispatch:
+
+jobs:
+  sync-codeblaze:
+    name: Sync Codeblaze
+    runs-on: ubuntu
+
+    steps:
+      - name: Checkout release branch
+        uses: actions/checkout@v4
+        with:
+          ref: release
+          fetch-depth: 1
+
+      - name: Update target repo codeblaze folder
+        env:
+          GIT_TOKEN: ${{ vars.GIT_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          : "${GIT_TOKEN:?GIT_TOKEN is not configured}"
+
+          target_dir="$(mktemp -d)"
+          trap 'rm -rf "$target_dir"' EXIT
+
+          git clone --depth 1 --branch main \
+            "https://x-access-token:${GIT_TOKEN}@github.com/Sanyam-malik/Sanyam-malik.github.io.git" \
+            "$target_dir"
+
+          rm -rf "$target_dir/codeblaze"
+          mkdir -p "$target_dir/codeblaze"
+          git archive HEAD | tar -x -C "$target_dir/codeblaze"
+
+          cd "$target_dir"
+          git config user.name "Sanyam-malik"
+          git config user.email "sanyammalik105@gmail.com"
+          git add -A -f codeblaze
+
+          if git diff --cached --quiet; then
+            echo "No changes to codeblaze; skipping commit and push."
+            exit 0
+          fi
+
+          git commit -m "Update codeblaze build"
+          git push origin HEAD:main

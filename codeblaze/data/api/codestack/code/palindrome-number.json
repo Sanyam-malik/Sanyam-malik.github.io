@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/palindrome_number.java\n*/\nclass Solution {\n    public boolean isPalindrome(int x) {\n        if(x < 0) {\n            return false;\n        }\n\n        int original = x;\n        int reversed = 0;\n\n        while( x > 0) {\n            int digit = x % 10;\n            reversed = reversed * 10 + digit;\n            x /= 10;\n        }\n\n        return original == reversed;\n\n    }\n}",
-  "timestamp": "2026-12-02T20:49:11.741660641Z"
+  "timestamp": "2026-12-04T03:09:45.032793287Z"
 }

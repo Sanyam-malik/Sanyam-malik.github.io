@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/modify_the_matrix.java\n*/\nclass Solution {\n    public int[][] modifiedMatrix(int[][] matrix) {\n        for(int i = 0; i < matrix.length; i++){\n            for(int j = 0; j < matrix[i].length; j++){\n                if(matrix[i][j] == -1){\n                    matrix[i][j] = getColMax(matrix, j);\n                }   \n            }\n        }\n        return matrix;\n    }\n    public int getColMax(int[][]matrix, int col){\n        int max = Integer.MIN_VALUE;\n        for(int i = 0; i < matrix.length; i++){\n            if(matrix[i][col] > max) max = matrix[i][col];\n        }\n        return max;\n    }\n}",
-  "timestamp": "2026-12-02T20:49:09.596621893Z"
+  "timestamp": "2026-12-04T03:09:42.917741576Z"
 }

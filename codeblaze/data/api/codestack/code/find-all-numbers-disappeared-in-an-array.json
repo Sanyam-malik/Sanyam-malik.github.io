@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/find_all_numbers_disappeared_in_an_array.java\n*/\nclass Solution {\n    public List<Integer> findDisappearedNumbers(int[] nums) {\n        for (int i = 0; i < nums.length; i++) {\n            int idx = Math.abs(nums[i]) - 1;\n            if (nums[idx] > 0) {\n                nums[idx] *= -1;\n            }\n        }\n        \n        List<Integer> result = new ArrayList<>();\n        for (int i = 0; i < nums.length; i++) {\n            if (nums[i] > 0) {\n                result.add(i + 1);\n            }\n        }\n        return result;        \n    }\n}",
-  "timestamp": "2026-12-02T20:48:59.956981019Z"
+  "timestamp": "2026-12-04T03:09:33.288344072Z"
 }

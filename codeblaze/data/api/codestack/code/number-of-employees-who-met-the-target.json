@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/number_of_employees_who_met_the_target.java\n*/\nclass Solution {\n    public int numberOfEmployeesWhoMetTarget(int[] hours, int target) {\n         int count = 0;\n    for (int i = 0; i < hours.length; i++) {\n        if (hours[i] >= target) {\n            count++;\n        }\n    }\n    return count;\n    }\n}",
-  "timestamp": "2026-12-02T20:49:10.126577742Z"
+  "timestamp": "2026-12-04T03:09:43.445093778Z"
 }

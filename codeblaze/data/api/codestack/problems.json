@@ -9,7 +9,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://leetcode.com/problems/add-digits/description/",
       "status": "COMPLETED",
@@ -32,14 +32,14 @@
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "NPUJapAfTm2uz4TU02jFA"
+      "id": "Sd3swYyUReK6tik64bfMOw"
     },
     {
       "name": "Alternate Positive Negative",
@@ -50,7 +50,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/array-of-alternate-ve-and-ve-nos1401/1",
       "status": "COMPLETED",
@@ -73,50 +73,50 @@
           "slug": "paytm",
           "logo": null,
           "gitSynced": true,
-          "id": "2KWaiFvNSr65goSKcyDCiQ",
-          "color_light": "#efe4d1",
-          "color_dark": "#722190"
+          "id": "u97Uu1lCSJCM0u6XeviJw",
+          "color_light": "#9ee1fc",
+          "color_dark": "#855f8c"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Intuit",
           "slug": "intuit",
           "logo": null,
           "gitSynced": true,
-          "id": "C408KFdhSfOo19OTPRSxhw",
-          "color_light": "#9ef0f9",
-          "color_dark": "#827d70"
+          "id": "DVq7uj25TCiWlIAFl5QyrQ",
+          "color_light": "#e1e3a6",
+          "color_dark": "#45228a"
         },
         {
           "name": "Vmware",
           "slug": "vmware",
           "logo": null,
           "gitSynced": true,
-          "id": "9Bqrdcf8QZOBfEVDUPRyIQ",
-          "color_light": "#f5ceab",
-          "color_dark": "#5a8088"
+          "id": "Zelm9sLQ3SPSLZncNW4A",
+          "color_light": "#f8cbf0",
+          "color_dark": "#939470"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "1mqy3scwSZyINSWJnWkUvA"
+      "id": "ygmEoy7SuGhGx8I8R7zag"
     },
     {
       "name": "Armstrong Numbers",
@@ -127,7 +127,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1",
       "status": "COMPLETED",
@@ -150,23 +150,23 @@
           "slug": "vmware",
           "logo": null,
           "gitSynced": true,
-          "id": "9Bqrdcf8QZOBfEVDUPRyIQ",
-          "color_light": "#f5ceab",
-          "color_dark": "#5a8088"
+          "id": "Zelm9sLQ3SPSLZncNW4A",
+          "color_light": "#f8cbf0",
+          "color_dark": "#939470"
         },
         {
           "name": "Oracle",
           "slug": "oracle",
           "logo": null,
           "gitSynced": true,
-          "id": "3A2TZV5TXaDtsRi6i7Eg",
-          "color_light": "#fec8e9",
-          "color_dark": "#509689"
+          "id": "kBWwC0ARQm0du5czNjkA",
+          "color_light": "#d3fedd",
+          "color_dark": "#53656b"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "hul1p22hToSt33T17MhE3g"
+      "id": "YFb8mieRn2ytx8l0WKlHQ"
     },
     {
       "name": "Array",
@@ -177,7 +177,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://codeforces.com/problemset/problem/300/A",
       "status": "COMPLETED",
@@ -197,7 +197,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "EX9PTGoySy654G8Q1AWNEw"
+      "id": "LfGRo0TnRyWSrYGISqMw"
     },
     {
       "name": "Array Leaders",
@@ -208,7 +208,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1",
       "status": "COMPLETED",
@@ -231,23 +231,23 @@
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "XC1WZfoQXyxTQenP6x3tw"
+      "id": "NMl056gVSfujliLGLNrPw"
     },
     {
       "name": "Binary Subarrays With Sum",
@@ -258,7 +258,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/binary-subarrays-with-sum/description/",
       "status": "COMPLETED",
@@ -281,41 +281,41 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Uber",
           "slug": "uber",
           "logo": null,
           "gitSynced": true,
-          "id": "5mnugnMDRtODUDATjNPQQ",
-          "color_light": "#e0a29f",
-          "color_dark": "#823c29"
+          "id": "qqt7W0bARdysxaycPSkM3Q",
+          "color_light": "#adc0d8",
+          "color_dark": "#804520"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "9FvOa26SeiRniHtkA3xfA"
+      "id": "SdpKuzG6TfKSTxh4RMtKOQ"
     },
     {
       "name": "Bubble Sort",
@@ -326,7 +326,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/bubble-sort/1",
       "status": "COMPLETED",
@@ -349,59 +349,59 @@
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Wipro",
           "slug": "wipro",
           "logo": null,
           "gitSynced": true,
-          "id": "VQBwezDlQl68sdPLTogsJg",
-          "color_light": "#dcead6",
-          "color_dark": "#776b2b"
+          "id": "DU9AkDxTRO8EKkLDdmpDQ",
+          "color_light": "#d7c7b4",
+          "color_dark": "#26744a"
         },
         {
           "name": "Cisco",
           "slug": "cisco",
           "logo": null,
           "gitSynced": true,
-          "id": "ZSvt4xK9Q0eossifBC6gfQ",
-          "color_light": "#b5e4a6",
-          "color_dark": "#583983"
+          "id": "TduY92fpQSSqREVOjKc9mA",
+          "color_light": "#dbd7dc",
+          "color_dark": "#506c4a"
         },
         {
           "name": "Sap Labs",
           "slug": "sap-labs",
           "logo": null,
           "gitSynced": true,
-          "id": "FVy80n5RNGojKjhN0a3QQ",
-          "color_light": "#d6acc5",
-          "color_dark": "#822a33"
+          "id": "Xe0EWp2xRzqeyIqwF2uATg",
+          "color_light": "#befdd8",
+          "color_dark": "#601f82"
         },
         {
           "name": "Accenture",
           "slug": "accenture",
           "logo": null,
           "gitSynced": true,
-          "id": "87dwronzQD2B2pPGliqEug",
-          "color_light": "#eedefd",
-          "color_dark": "#684f99"
+          "id": "0o0SeCHwS8mljPd4l92lfw",
+          "color_light": "#e7edbf",
+          "color_dark": "#6d6d96"
         },
         {
           "name": "Huawei",
           "slug": "huawei",
           "logo": null,
           "gitSynced": true,
-          "id": "TYjVwZcBRzS5Q3VfbrqTkA",
-          "color_light": "#e3b1c8",
-          "color_dark": "#6e4a29"
+          "id": "wVxywHqQSiWbmFoIJVn1w",
+          "color_light": "#cceff8",
+          "color_dark": "#6e947b"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "YNk4xfHmR0auSKii1n9GGw"
+      "id": "bBa05yJRb6BVUpsQWbWtQ"
     },
     {
       "name": "Buy Two Chocolates",
@@ -412,7 +412,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/buy-two-chocolates/description/",
       "status": "COMPLETED",
@@ -435,23 +435,23 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "zSWTVfmbSc6DRXMiTsntyg"
+      "id": "O0Y8zkNQeO3hB1D0xvHTg"
     },
     {
       "name": "Check Sorted Array",
@@ -462,7 +462,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1",
       "status": "COMPLETED",
@@ -482,7 +482,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "IFiP1OfRNaeg0LTVRZrFA"
+      "id": "QrmAjo5StO7JlahH4HMA"
     },
     {
       "name": "Common in 3 Sorted",
@@ -493,7 +493,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/common-elements1132/1",
       "status": "COMPLETED",
@@ -516,23 +516,23 @@
           "slug": "vmware",
           "logo": null,
           "gitSynced": true,
-          "id": "9Bqrdcf8QZOBfEVDUPRyIQ",
-          "color_light": "#f5ceab",
-          "color_dark": "#5a8088"
+          "id": "Zelm9sLQ3SPSLZncNW4A",
+          "color_light": "#f8cbf0",
+          "color_dark": "#939470"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "PbFymbLEQPq8FQJK5bLw"
+      "id": "SyulavRtRS6kOe6H3BgBhg"
     },
     {
       "name": "Count Asterisks",
@@ -543,7 +543,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/count-asterisks/description/",
       "status": "COMPLETED",
@@ -566,23 +566,23 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "4MpSJY7LSDuQhTSVGAw5CQ"
+      "id": "PkGJn2LSLOHPFs4XkbZIQ"
     },
     {
       "name": "Count Elements With Maximum Frequency",
@@ -593,7 +593,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/count-elements-with-maximum-frequency/description/",
       "status": "COMPLETED",
@@ -613,7 +613,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "scHbuEwTMe5fIysep18Q"
+      "id": "1ntmEoQR2gxzZ6hXdSw"
     },
     {
       "name": "Count Inversions",
@@ -624,7 +624,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1",
       "status": "COMPLETED",
@@ -647,11 +647,11 @@
           "remark": "Try Again",
           "slug": "try-again",
           "gitSynced": true,
-          "id": "VHMQAyJT3aibng6W3St6Q"
+          "id": "v2hp1W5NQUyuaTGhbJRSzA"
         }
       ],
       "concepts": [],
-      "id": "fm0iY8uiQmGvmpD4sO62eQ"
+      "id": "sn4ChjjiThSSc3cxs5tNTg"
     },
     {
       "name": "Count Number of Nice Subarrays",
@@ -662,7 +662,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/description/",
       "status": "COMPLETED",
@@ -685,36 +685,36 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Booking.com",
           "slug": "booking-com",
           "logo": null,
           "gitSynced": true,
-          "id": "JF9JhSnIS7adhZ46SXY37A",
-          "color_light": "#b9b5cb",
-          "color_dark": "#985550"
+          "id": "XqO1n8pUSdaIticxPB2hQ",
+          "color_light": "#e3cbcb",
+          "color_dark": "#592a27"
         },
         {
           "name": "Roblox",
           "slug": "roblox",
           "logo": null,
           "gitSynced": true,
-          "id": "my5fZ3CTRQOsSeKVsAv7g",
-          "color_light": "#f9b6f8",
-          "color_dark": "#53274a"
+          "id": "i1Vyg4TfSO2vfnblSsAsug",
+          "color_light": "#dbc9e4",
+          "color_dark": "#602764"
         }
       ],
       "remarks": [
@@ -722,11 +722,11 @@
           "remark": "At Most Technique",
           "slug": "at-most-technique",
           "gitSynced": true,
-          "id": "bRoEsbglTeGgl519HasNhA"
+          "id": "a4WFNVRRQmCVrGrwcCHzQ"
         }
       ],
       "concepts": [],
-      "id": "abYIjVQXWZmEKqMbABTQ"
+      "id": "Y4clZuKDSym7llovHOILTA"
     },
     {
       "name": "Count Occurrences in Sorted",
@@ -737,7 +737,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/number-of-occurrence2259/1",
       "status": "COMPLETED",
@@ -760,32 +760,32 @@
           "slug": "zoho",
           "logo": null,
           "gitSynced": true,
-          "id": "0FhgaWlfTzmR8MY723biQ",
-          "color_light": "#eac8d1",
-          "color_dark": "#635348"
+          "id": "5WqyQDrOQMmejGr7NiltlQ",
+          "color_light": "#aceed2",
+          "color_dark": "#686564"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Makemytrip",
           "slug": "makemytrip",
           "logo": null,
           "gitSynced": true,
-          "id": "S5PCGw90QPS5OFLK9LOw",
-          "color_light": "#e7fdad",
-          "color_dark": "#246d6b"
+          "id": "CQBdJ45hTYuDU36jSppF4Q",
+          "color_light": "#ecc5d5",
+          "color_dark": "#654e2f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "sVQp5aJ1Qxm6V9zXyn4CBA"
+      "id": "BW0ybw10SUarCkSv72OHA"
     },
     {
       "name": "Count Pairs Whose Sum is Less than Target",
@@ -796,7 +796,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/description/",
       "status": "COMPLETED",
@@ -816,7 +816,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "4ZkJQkutRzeNcSFICBAxAQ"
+      "id": "nRQfyFBvRbWLD84p8cpg"
     },
     {
       "name": "Count Sorted Rows",
@@ -827,7 +827,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/count-sorted-rows2702/1",
       "status": "COMPLETED",
@@ -850,14 +850,14 @@
           "slug": "samsung",
           "logo": null,
           "gitSynced": true,
-          "id": "9CxPB0R5QlK8scYodUZjA",
-          "color_light": "#b7e4f5",
-          "color_dark": "#786a21"
+          "id": "kZe19cmvTZiWqu9dx9at8Q",
+          "color_light": "#c8a5cb",
+          "color_dark": "#4c6349"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "PiaV0ucbSWWl92pT532hNQ"
+      "id": "PFejL8O2Ru2gEp0SeIgHA"
     },
     {
       "name": "Count Vowel Strings in Ranges",
@@ -868,7 +868,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/count-vowel-strings-in-ranges/description/",
       "status": "COMPLETED",
@@ -891,14 +891,14 @@
           "slug": "paypal",
           "logo": null,
           "gitSynced": true,
-          "id": "5QbgV6ATv7YWYZG78dpg",
-          "color_light": "#a5e89e",
-          "color_dark": "#465d6f"
+          "id": "cgpLRm2QSO7rNcfmmH6vw",
+          "color_light": "#edcbf5",
+          "color_dark": "#7e6a7c"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "rRRKwFQGStKzxmWVLWIv0w"
+      "id": "8X54NEuNTxefig4AiBzAg"
     },
     {
       "name": "Decreasing Increasing Pattern",
@@ -909,7 +909,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/print-pattern3549/1",
       "status": "COMPLETED",
@@ -932,14 +932,14 @@
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "95fm21ehQoK5XVzBYnxjSA"
+      "id": "GAk5KmQXRAylUUhAH2hLag"
     },
     {
       "name": "Different queries",
@@ -950,7 +950,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.hackerearth.com/practice/algorithms/sorting/merge-sort/practice-problems/algorithm/jumbled-queries-afb23321/",
       "status": "COMPLETED",
@@ -970,7 +970,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "vJhcg4NGRdCKQhn4UIXb8g"
+      "id": "ILstz0hSOOGKpC9AtqrmA"
     },
     {
       "name": "Does it divide?",
@@ -981,7 +981,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://www.hackerearth.com/practice/math/number-theory/primality-tests/practice-problems/algorithm/does-it-divide-3c60b8fb/",
       "status": "COMPLETED",
@@ -1001,7 +1001,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "Hl7XRWmkRPm9tIzdINKA"
+      "id": "M385wvFzRNySPSq9q5saOA"
     },
     {
       "name": "Erase First or Second Letter",
@@ -1012,7 +1012,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://codeforces.com/problemset/problem/1917/B",
       "status": "COMPLETED",
@@ -1032,7 +1032,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "XxNmdNGPRcy4zkowbgOMWQ"
+      "id": "240iQxRT2iGa6TxtyWw"
     },
     {
       "name": "Fibonacci Number",
@@ -1043,7 +1043,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/fibonacci-number/description/",
       "status": "COMPLETED",
@@ -1066,77 +1066,77 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Meta",
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Oracle",
           "slug": "oracle",
           "logo": null,
           "gitSynced": true,
-          "id": "3A2TZV5TXaDtsRi6i7Eg",
-          "color_light": "#fec8e9",
-          "color_dark": "#509689"
+          "id": "kBWwC0ARQm0du5czNjkA",
+          "color_light": "#d3fedd",
+          "color_dark": "#53656b"
         },
         {
           "name": "Zoom",
           "slug": "zoom",
           "logo": null,
           "gitSynced": true,
-          "id": "765VPjZGRTkKYKLp02hiQ",
-          "color_light": "#f4fed0",
-          "color_dark": "#832b7b"
+          "id": "hY4wmObtTNWi41hJWMRTg",
+          "color_light": "#f9a1bb",
+          "color_dark": "#40738b"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "PFlCD01rTBW5wusxNW7Vbg"
+      "id": "rcfu62oORLe2yJIJQFAszw"
     },
     {
       "name": "Find All Numbers Disappeared in an Array",
@@ -1147,7 +1147,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/description/",
       "status": "COMPLETED",
@@ -1170,41 +1170,41 @@
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "orqUYeZTQ0eGyliLkmjNFA"
+      "id": "Lic9fPRtT46kFinkHEa7w"
     },
     {
       "name": "Find Pivot Index",
@@ -1215,7 +1215,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/find-pivot-index/description/",
       "status": "COMPLETED",
@@ -1238,77 +1238,77 @@
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Goldman Sachs",
           "slug": "goldman-sachs",
           "logo": null,
           "gitSynced": true,
-          "id": "nI9qYkhVQAqnKMgFwa7qAg",
-          "color_light": "#c6a9db",
-          "color_dark": "#298641"
+          "id": "qnBuRbvLSICqcP1tNZhiCg",
+          "color_light": "#f1a7cd",
+          "color_dark": "#485e47"
         },
         {
           "name": "Cisco",
           "slug": "cisco",
           "logo": null,
           "gitSynced": true,
-          "id": "ZSvt4xK9Q0eossifBC6gfQ",
-          "color_light": "#b5e4a6",
-          "color_dark": "#583983"
+          "id": "TduY92fpQSSqREVOjKc9mA",
+          "color_light": "#dbd7dc",
+          "color_dark": "#506c4a"
         },
         {
           "name": "Expedia",
           "slug": "expedia",
           "logo": null,
           "gitSynced": true,
-          "id": "0X5Oo6dHQzOjwavjFv7cLw",
-          "color_light": "#cdcea8",
-          "color_dark": "#643861"
+          "id": "rIxu0qp5QtSHWwD5y7bvbg",
+          "color_light": "#eadbea",
+          "color_dark": "#997524"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "2kNOrW3kStq5zRsGb3iJkA"
+      "id": "wcrzoGEWQEtM5IDFk7xtA"
     },
     {
       "name": "Find the Score of All Prefixes of an Array",
@@ -1319,7 +1319,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/find-the-score-of-all-prefixes-of-an-array/description/",
       "status": "COMPLETED",
@@ -1342,14 +1342,14 @@
           "slug": "tiktok",
           "logo": null,
           "gitSynced": true,
-          "id": "HeUGqqlGRb6ev3QEAJUQ",
-          "color_light": "#d5bff6",
-          "color_dark": "#614764"
+          "id": "mPbl94uTTOUOhqxmacZLQ",
+          "color_light": "#a6a3e7",
+          "color_dark": "#255f74"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "Eyr4QspRRSl3bBpHTfqMA"
+      "id": "pgdFWBtBSh22RVx7BZMVtw"
     },
     {
       "name": "First and Second Smallests",
@@ -1360,7 +1360,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/find-the-smallest-and-second-smallest-element-in-an-array3226/1",
       "status": "COMPLETED",
@@ -1383,32 +1383,32 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Goldman Sachs",
           "slug": "goldman-sachs",
           "logo": null,
           "gitSynced": true,
-          "id": "nI9qYkhVQAqnKMgFwa7qAg",
-          "color_light": "#c6a9db",
-          "color_dark": "#298641"
+          "id": "qnBuRbvLSICqcP1tNZhiCg",
+          "color_light": "#f1a7cd",
+          "color_dark": "#485e47"
         },
         {
           "name": "Npci",
           "slug": "npci",
           "logo": null,
           "gitSynced": true,
-          "id": "YJ1540e2TFmuw3Pr4SwXUg",
-          "color_light": "#fcaeea",
-          "color_dark": "#986f86"
+          "id": "NRu7uAlvQ4OV5moTRvPSGw",
+          "color_light": "#c4adfa",
+          "color_dark": "#484522"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "Zx1RuNrQS5yLs0MppcpMQ"
+      "id": "ml5elLj6RWewvIwM5X3MA"
     },
     {
       "name": "GCD of Two",
@@ -1419,7 +1419,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1",
       "status": "COMPLETED",
@@ -1442,23 +1442,23 @@
           "slug": "tcs",
           "logo": null,
           "gitSynced": true,
-          "id": "frgPLI0nS5yhLVcooEkFg",
-          "color_light": "#d8b5c4",
-          "color_dark": "#379c27"
+          "id": "1hWTKXfSJOU0sxzRbxzoQ",
+          "color_light": "#badbf3",
+          "color_dark": "#798c2c"
         },
         {
           "name": "Accenture",
           "slug": "accenture",
           "logo": null,
           "gitSynced": true,
-          "id": "87dwronzQD2B2pPGliqEug",
-          "color_light": "#eedefd",
-          "color_dark": "#684f99"
+          "id": "0o0SeCHwS8mljPd4l92lfw",
+          "color_light": "#e7edbf",
+          "color_dark": "#6d6d96"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "D4ZAEp8sQmuBOMLiXzeqXg"
+      "id": "GSedbDo3S5GGUiuS7GdXYg"
     },
     {
       "name": "Gone bananas",
@@ -1469,7 +1469,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://www.hackerearth.com/practice/math/number-theory/primality-tests/practice-problems/algorithm/monks-problem-ffeebf8a/?update=google&purpose=login&source=login",
       "status": "COMPLETED",
@@ -1489,7 +1489,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "iyAcb1OQQOvO3oAyWLVDg"
+      "id": "qkcVJLSWuDIuld6RRTuQ"
     },
     {
       "name": "Good Pairs",
@@ -1500,7 +1500,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://codeforces.com/problemset/problem/1656/A",
       "status": "COMPLETED",
@@ -1520,7 +1520,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "UvkNeZ6RDe3dqtT5E7TJA"
+      "id": "DZIj8Jg7QHGpF2Nb9kdwXw"
     },
     {
       "name": "Insertion Sort",
@@ -1531,7 +1531,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/insertion-sort/1",
       "status": "COMPLETED",
@@ -1554,59 +1554,59 @@
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Cisco",
           "slug": "cisco",
           "logo": null,
           "gitSynced": true,
-          "id": "ZSvt4xK9Q0eossifBC6gfQ",
-          "color_light": "#b5e4a6",
-          "color_dark": "#583983"
+          "id": "TduY92fpQSSqREVOjKc9mA",
+          "color_light": "#dbd7dc",
+          "color_dark": "#506c4a"
         },
         {
           "name": "Accenture",
           "slug": "accenture",
           "logo": null,
           "gitSynced": true,
-          "id": "87dwronzQD2B2pPGliqEug",
-          "color_light": "#eedefd",
-          "color_dark": "#684f99"
+          "id": "0o0SeCHwS8mljPd4l92lfw",
+          "color_light": "#e7edbf",
+          "color_dark": "#6d6d96"
         },
         {
           "name": "Dell",
           "slug": "dell",
           "logo": null,
           "gitSynced": true,
-          "id": "oiH0tfqKS5KEQ6jQdZ1OA",
-          "color_light": "#d5edcc",
-          "color_dark": "#27408c"
+          "id": "nCBN1BRDRAG988Tx4UGbw",
+          "color_light": "#abfde1",
+          "color_dark": "#9b553f"
         },
         {
           "name": "Veritas",
           "slug": "veritas",
           "logo": null,
           "gitSynced": true,
-          "id": "36NGe6DNSY6txlw0fuMsEA",
-          "color_light": "#d7d3ff",
-          "color_dark": "#53674a"
+          "id": "sM4AIqdzSq6tV4iSfcrFfg",
+          "color_light": "#fcf7d1",
+          "color_dark": "#2a9c21"
         },
         {
           "name": "Grofers",
           "slug": "grofers",
           "logo": null,
           "gitSynced": true,
-          "id": "9Xr6ECi8QEBD1QhYZO9fQ",
-          "color_light": "#dedbad",
-          "color_dark": "#2b6048"
+          "id": "N9FEOWseRxOoYwvDJpxMPA",
+          "color_light": "#c3a2d2",
+          "color_dark": "#849726"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "Jy4Ri7WnTAdiJoTNAELhQ"
+      "id": "JLXLMOgPT4i6fikUz0WkA"
     },
     {
       "name": "Jewels and Stones",
@@ -1617,7 +1617,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/jewels-and-stones/description/",
       "status": "COMPLETED",
@@ -1640,32 +1640,32 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "MeJLQlphRvmMf3dPOa7Eg"
+      "id": "4wmPeMwJTmCzmxt6J4E9dA"
     },
     {
       "name": "Jump Game II",
@@ -1676,7 +1676,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/jump-game-ii/description/",
       "status": "COMPLETED",
@@ -1699,63 +1699,63 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Tesla",
           "slug": "tesla",
           "logo": null,
           "gitSynced": true,
-          "id": "bmzI4MmRSo2SDcm7FEngQg",
-          "color_light": "#b0edc9",
-          "color_dark": "#568b69"
+          "id": "28Rc2vmHRdCYMqehS9Vsw",
+          "color_light": "#bcddcd",
+          "color_dark": "#5d3421"
         }
       ],
       "remarks": [
@@ -1763,7 +1763,7 @@
           "remark": "Try Again",
           "slug": "try-again",
           "gitSynced": true,
-          "id": "VHMQAyJT3aibng6W3St6Q"
+          "id": "v2hp1W5NQUyuaTGhbJRSzA"
         }
       ],
       "concepts": [
@@ -1771,10 +1771,10 @@
           "concept": "Greedy",
           "slug": "greedy",
           "gitSynced": true,
-          "id": "pilIbSPHRWucHKvmSyLAA"
+          "id": "2nWxyZYSBWeFP24OWTYqA"
         }
       ],
-      "id": "1UX1t8QPRQKo55zSfa1gYA"
+      "id": "KYmwN604TAes19E6JRPBw"
     },
     {
       "name": "K-Concatenation Maximum Sum",
@@ -1785,7 +1785,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/k-concatenation-maximum-sum/description/",
       "status": "COMPLETED",
@@ -1805,7 +1805,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "lZGq8F9KSYWMfESAhyUoQ"
+      "id": "FP03JM41SXaPnMZu3a4g"
     },
     {
       "name": "Lecture Sleep",
@@ -1816,7 +1816,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://codeforces.com/problemset/problem/961/B",
       "status": "COMPLETED",
@@ -1836,7 +1836,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "cMy79mGR1SXnYkJoidtGQ"
+      "id": "WyXA2J3Rrqc76TOKjVURQ"
     },
     {
       "name": "Left and Right Sum Differences",
@@ -1847,7 +1847,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/left-and-right-sum-differences/description/",
       "status": "COMPLETED",
@@ -1870,14 +1870,14 @@
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "XlrMkkgRfuD2DliWjt6g"
+      "id": "RinlHW9nQRqGc0k9wLGLw"
     },
     {
       "name": "Longest Alternating Subarray",
@@ -1888,7 +1888,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/longest-alternating-subarray/description/",
       "status": "COMPLETED",
@@ -1911,11 +1911,11 @@
           "remark": "Try Again",
           "slug": "try-again",
           "gitSynced": true,
-          "id": "VHMQAyJT3aibng6W3St6Q"
+          "id": "v2hp1W5NQUyuaTGhbJRSzA"
         }
       ],
       "concepts": [],
-      "id": "UNVdarBARLSy2F1Dw2Kg"
+      "id": "UAm4Db1sQSWEdsuGqTgyww"
     },
     {
       "name": "Longest Substring with Distinct Characters",
@@ -1926,7 +1926,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/longest-distinct-characters-in-string5848/1",
       "status": "COMPLETED",
@@ -1949,59 +1949,59 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Synopsys",
           "slug": "synopsys",
           "logo": null,
           "gitSynced": true,
-          "id": "muMdFftOSLmUliplre4Hw",
-          "color_light": "#deb4b8",
-          "color_dark": "#354f8f"
+          "id": "q6Q8p3u9TmiOxek33xQHg",
+          "color_light": "#ada6c1",
+          "color_dark": "#6e6e9c"
         },
         {
           "name": "Morgan Stanley",
           "slug": "morgan-stanley",
           "logo": null,
           "gitSynced": true,
-          "id": "t4hzp0OETt6Yi8Wet5VnHQ",
-          "color_light": "#ebaeba",
-          "color_dark": "#823390"
+          "id": "0W54cYpgTUe0OJRZEWbzg",
+          "color_light": "#a4dab2",
+          "color_dark": "#478120"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "HUx3hOaFSsGZ2aOJxrwMAQ"
+      "id": "D0szxZqCRoarm4UwupWhg"
     },
     {
       "name": "Lucky Numbers in a Matrix",
@@ -2012,7 +2012,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/lucky-numbers-in-a-matrix/description/",
       "status": "COMPLETED",
@@ -2035,14 +2035,14 @@
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "yfkGrotQdWTwoZA0SChDA"
+      "id": "B3vzBTfTCPI3GpdQjdA"
     },
     {
       "name": "Make The String Great",
@@ -2053,7 +2053,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/make-the-string-great/description/",
       "status": "COMPLETED",
@@ -2076,23 +2076,23 @@
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "Qj8k3IVVSe6osbhF2fiYgQ"
+      "id": "Id0LpwyZTwuhU1BbKzBPPw"
     },
     {
       "name": "Matrix Diagonal Sum",
@@ -2103,7 +2103,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/matrix-diagonal-sum/description/",
       "status": "COMPLETED",
@@ -2126,23 +2126,23 @@
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "NosZOWNNQGGFNxqUvTXeBw"
+      "id": "hL0KwRVKQejryOswEMZcg"
     },
     {
       "name": "Matrix Snake Pattern",
@@ -2153,7 +2153,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/print-matrix-in-snake-pattern-1587115621/1",
       "status": "COMPLETED",
@@ -2173,7 +2173,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "DLSTskS7RiCF6OCyGpjcQ"
+      "id": "236AR9Z4ThWuL9bpjGOg"
     },
     {
       "name": "Matrix Zig Zag Diagonal Traversal",
@@ -2184,7 +2184,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/print-matrix-in-diagonal-pattern/1",
       "status": "COMPLETED",
@@ -2207,14 +2207,14 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "pi13BgHAQbagguq2sIoc2Q"
+      "id": "Bz07raC1RKC4PlqDup6GgA"
     },
     {
       "name": "Max Consecutive Ones",
@@ -2225,7 +2225,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/max-consecutive-ones/description/",
       "status": "COMPLETED",
@@ -2248,23 +2248,23 @@
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "jrfkAVzUTxKj9rdhj22aVg"
+      "id": "fJQ5GJZoRECNKVw9OawDyw"
     },
     {
       "name": "Max Consecutive Ones II",
@@ -2275,7 +2275,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.jointaro.com/interviews/questions/max-consecutive-ones-ii/",
       "status": "COMPLETED",
@@ -2298,32 +2298,32 @@
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Meta",
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Yandex",
           "slug": "yandex",
           "logo": null,
           "gitSynced": true,
-          "id": "SqwFyAD7SRmGkSkIVEiRZw",
-          "color_light": "#e8cbee",
-          "color_dark": "#584847"
+          "id": "hOOnk2PBSciix8hxwPp0NA",
+          "color_light": "#cfb6ab",
+          "color_dark": "#6c4f88"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "vPWYaagSdWiRrg08mcERg"
+      "id": "ZTRLsZk6SoGDvQ97PThq1Q"
     },
     {
       "name": "Max Consecutive Ones III",
@@ -2334,7 +2334,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/max-consecutive-ones-iii/description/",
       "status": "COMPLETED",
@@ -2354,7 +2354,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "x34AXsIHQpCISzQVqiNsAQ"
+      "id": "zJjqI3GSgWt7ZRIymNmsw"
     },
     {
       "name": "Maximum Average Subarray I",
@@ -2365,7 +2365,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/maximum-average-subarray-i/submissions/2189440502/",
       "status": "COMPLETED",
@@ -2388,14 +2388,14 @@
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "UN7TlkITnueuJkD7FiZXg"
+      "id": "imxGjBLQHWW6Te9tJyS3Q"
     },
     {
       "name": "Maximum Difference Between Increasing Elements",
@@ -2406,7 +2406,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/maximum-difference-between-increasing-elements/description/",
       "status": "COMPLETED",
@@ -2429,23 +2429,23 @@
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Cisco",
           "slug": "cisco",
           "logo": null,
           "gitSynced": true,
-          "id": "ZSvt4xK9Q0eossifBC6gfQ",
-          "color_light": "#b5e4a6",
-          "color_dark": "#583983"
+          "id": "TduY92fpQSSqREVOjKc9mA",
+          "color_light": "#dbd7dc",
+          "color_dark": "#506c4a"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "BFhIKFbuTWicye2U5Omuuw"
+      "id": "HNA4Qz8oSr6kOu5lXGvvMg"
     },
     {
       "name": "Maximum Number of Vowels in a Substring of Given Length",
@@ -2456,7 +2456,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/description/",
       "status": "COMPLETED",
@@ -2476,7 +2476,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "hBZAoYIRLeNSn1VcTr6w"
+      "id": "JTlOEpDSMWDBY3etR5G8w"
     },
     {
       "name": "Maximum Population Year",
@@ -2487,7 +2487,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/maximum-population-year/description/",
       "status": "COMPLETED",
@@ -2510,32 +2510,32 @@
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Cisco",
           "slug": "cisco",
           "logo": null,
           "gitSynced": true,
-          "id": "ZSvt4xK9Q0eossifBC6gfQ",
-          "color_light": "#b5e4a6",
-          "color_dark": "#583983"
+          "id": "TduY92fpQSSqREVOjKc9mA",
+          "color_light": "#dbd7dc",
+          "color_dark": "#506c4a"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "jPgLoqBiRpSxzFS5ywP6g"
+      "id": "FPlACe1RdyBiUMpd3QDag"
     },
     {
       "name": "Maximum Subarray",
@@ -2546,7 +2546,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/maximum-subarray/description/",
       "status": "COMPLETED",
@@ -2569,131 +2569,131 @@
           "slug": "linkedin",
           "logo": null,
           "gitSynced": true,
-          "id": "w1sOK0SPTIma6oCzISQCqw",
-          "color_light": "#edbdba",
-          "color_dark": "#444d47"
+          "id": "AAVsXydSeCgQ6sI2UM4DQ",
+          "color_light": "#fac9fc",
+          "color_dark": "#286352"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Meta",
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         },
         {
           "name": "Uber",
           "slug": "uber",
           "logo": null,
           "gitSynced": true,
-          "id": "5mnugnMDRtODUDATjNPQQ",
-          "color_light": "#e0a29f",
-          "color_dark": "#823c29"
+          "id": "qqt7W0bARdysxaycPSkM3Q",
+          "color_light": "#adc0d8",
+          "color_dark": "#804520"
         },
         {
           "name": "Oracle",
           "slug": "oracle",
           "logo": null,
           "gitSynced": true,
-          "id": "3A2TZV5TXaDtsRi6i7Eg",
-          "color_light": "#fec8e9",
-          "color_dark": "#509689"
+          "id": "kBWwC0ARQm0du5czNjkA",
+          "color_light": "#d3fedd",
+          "color_dark": "#53656b"
         },
         {
           "name": "Jpmorgan",
           "slug": "jpmorgan",
           "logo": null,
           "gitSynced": true,
-          "id": "sLSJIDZTn2pAea2ROLp3g",
-          "color_light": "#edbbb9",
-          "color_dark": "#876294"
+          "id": "vVjpavVwR9mlNbFZXqrnYQ",
+          "color_light": "#a7a9fc",
+          "color_dark": "#917864"
         },
         {
           "name": "Cisco",
           "slug": "cisco",
           "logo": null,
           "gitSynced": true,
-          "id": "ZSvt4xK9Q0eossifBC6gfQ",
-          "color_light": "#b5e4a6",
-          "color_dark": "#583983"
+          "id": "TduY92fpQSSqREVOjKc9mA",
+          "color_light": "#dbd7dc",
+          "color_dark": "#506c4a"
         },
         {
           "name": "Samsung",
           "slug": "samsung",
           "logo": null,
           "gitSynced": true,
-          "id": "9CxPB0R5QlK8scYodUZjA",
-          "color_light": "#b7e4f5",
-          "color_dark": "#786a21"
+          "id": "kZe19cmvTZiWqu9dx9at8Q",
+          "color_light": "#c8a5cb",
+          "color_dark": "#4c6349"
         },
         {
           "name": "Goldman Sachs",
           "slug": "goldman-sachs",
           "logo": null,
           "gitSynced": true,
-          "id": "nI9qYkhVQAqnKMgFwa7qAg",
-          "color_light": "#c6a9db",
-          "color_dark": "#298641"
+          "id": "qnBuRbvLSICqcP1tNZhiCg",
+          "color_light": "#f1a7cd",
+          "color_dark": "#485e47"
         },
         {
           "name": "Servicenow",
           "slug": "servicenow",
           "logo": null,
           "gitSynced": true,
-          "id": "nLjbRoaT7q7l77skcjgw",
-          "color_light": "#f4edda",
-          "color_dark": "#985941"
+          "id": "4nY4YKT9RD26knWYrzHzPQ",
+          "color_light": "#f49fe4",
+          "color_dark": "#77908b"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "emgCgdMAQd6gDnHqYB25CA"
+      "id": "aVYOFVt0ST21DmX3mnlKg"
     },
     {
       "name": "Max Prefix Sum For Range",
@@ -2704,7 +2704,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/maximum-prefix-sum-for-a-given-range0227/1",
       "status": "COMPLETED",
@@ -2724,7 +2724,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "cXXTOtwmRjWgPqOB2G2CTQ"
+      "id": "GKIOSZjUQBiPN567cAQmFA"
     },
     {
       "name": "Max Sum Subarray of Size K",
@@ -2735,7 +2735,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1",
       "status": "COMPLETED",
@@ -2758,23 +2758,23 @@
           "slug": "npci",
           "logo": null,
           "gitSynced": true,
-          "id": "YJ1540e2TFmuw3Pr4SwXUg",
-          "color_light": "#fcaeea",
-          "color_dark": "#986f86"
+          "id": "NRu7uAlvQ4OV5moTRvPSGw",
+          "color_light": "#c4adfa",
+          "color_dark": "#484522"
         },
         {
           "name": "Oyo",
           "slug": "oyo",
           "logo": null,
           "gitSynced": true,
-          "id": "9RcSWcjfQLe5aWvnGavIVw",
-          "color_light": "#c6b1f2",
-          "color_dark": "#833f1e"
+          "id": "ATwIm4dqQ421aWNAL8I3g",
+          "color_light": "#bccea7",
+          "color_dark": "#205949"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "eCL0VGI2T0unBlyl7LlF3g"
+      "id": "WNbXJFXRyOCzPaNVfgNaA"
     },
     {
       "name": "Merge Sorted Array",
@@ -2785,7 +2785,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/merge-sorted-array/description/",
       "status": "COMPLETED",
@@ -2808,86 +2808,86 @@
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Linkedin",
           "slug": "linkedin",
           "logo": null,
           "gitSynced": true,
-          "id": "w1sOK0SPTIma6oCzISQCqw",
-          "color_light": "#edbdba",
-          "color_dark": "#444d47"
+          "id": "AAVsXydSeCgQ6sI2UM4DQ",
+          "color_light": "#fac9fc",
+          "color_dark": "#286352"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         },
         {
           "name": "Indeed",
           "slug": "indeed",
           "logo": null,
           "gitSynced": true,
-          "id": "Ren3BjqdSg69WiiXgcVFIQ",
-          "color_light": "#ccc9e4",
-          "color_dark": "#3d9b1f"
+          "id": "FR4AkMbfRN2lknJauvxn8Q",
+          "color_light": "#b7c7a7",
+          "color_dark": "#44773b"
         },
         {
           "name": "Uber",
           "slug": "uber",
           "logo": null,
           "gitSynced": true,
-          "id": "5mnugnMDRtODUDATjNPQQ",
-          "color_light": "#e0a29f",
-          "color_dark": "#823c29"
+          "id": "qqt7W0bARdysxaycPSkM3Q",
+          "color_light": "#adc0d8",
+          "color_dark": "#804520"
         },
         {
           "name": "Oracle",
           "slug": "oracle",
           "logo": null,
           "gitSynced": true,
-          "id": "3A2TZV5TXaDtsRi6i7Eg",
-          "color_light": "#fec8e9",
-          "color_dark": "#509689"
+          "id": "kBWwC0ARQm0du5czNjkA",
+          "color_light": "#d3fedd",
+          "color_dark": "#53656b"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "Qo2iZXTbQ9WwNNppDoDUmA"
+      "id": "gb0uUUmoSUSrk5XMqyTNrg"
     },
     {
       "name": "Min and Max in Array",
@@ -2898,7 +2898,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1",
       "status": "COMPLETED",
@@ -2918,7 +2918,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "bonRvnDRS6ABRcFqwTSA"
+      "id": "lZQTO6KjSaiqRFIvWiPc9w"
     },
     {
       "name": "Minimize the Heights",
@@ -2929,7 +2929,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1",
       "status": "COMPLETED",
@@ -2952,18 +2952,18 @@
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         }
       ],
       "remarks": [
@@ -2971,11 +2971,11 @@
           "remark": "Try Again",
           "slug": "try-again",
           "gitSynced": true,
-          "id": "VHMQAyJT3aibng6W3St6Q"
+          "id": "v2hp1W5NQUyuaTGhbJRSzA"
         }
       ],
       "concepts": [],
-      "id": "ivQHlKmQRymJy040JeoIQ"
+      "id": "OFjZ2eEBQXee1R8NZmxIA"
     },
     {
       "name": "Minimum Average Difference",
@@ -2986,7 +2986,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/minimum-average-difference/description/",
       "status": "COMPLETED",
@@ -3009,14 +3009,14 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "21mf0y75R7abBnj8V4fyTg"
+      "id": "4y3U8VL8SvSAfzJtZO4wgw"
     },
     {
       "name": "Minimum Common Value",
@@ -3027,7 +3027,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/minimum-common-value/description/",
       "status": "COMPLETED",
@@ -3050,23 +3050,23 @@
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "s4FQyWD2Tgi3uqTzDjl9g"
+      "id": "WQWa4wERRK0KCDvnc1YkA"
     },
     {
       "name": "Minimum Number Game",
@@ -3077,7 +3077,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/minimum-number-game/description/",
       "status": "COMPLETED",
@@ -3097,7 +3097,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "B4acAHR2SAOF8CmvR31pg"
+      "id": "HMCYVXLaQEa5c6FG3n2upA"
     },
     {
       "name": "Modify the Matrix",
@@ -3108,7 +3108,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/modify-the-matrix/description/",
       "status": "COMPLETED",
@@ -3128,7 +3128,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "DG58765TjGBEwyvIyFPIQ"
+      "id": "ow7UpTUYQjqifVnjWRDZTw"
     },
     {
       "name": "Number of Common Factors",
@@ -3139,7 +3139,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://leetcode.com/problems/number-of-common-factors/submissions/2183449716/",
       "status": "COMPLETED",
@@ -3159,7 +3159,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "nMkYoAscQYyLgOaq1G1ZQg"
+      "id": "PIP3boI1QPKqnuzQZgpQ"
     },
     {
       "name": "Number of Employees Who Met the Target",
@@ -3170,7 +3170,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/number-of-employees-who-met-the-target/description/",
       "status": "COMPLETED",
@@ -3190,7 +3190,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "xWHWD1dPS286xBmJy3cVg"
+      "id": "vrCqHwixT6ifTtexWMpkSQ"
     },
     {
       "name": "Number of Good Pairs",
@@ -3201,7 +3201,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/number-of-good-pairs/description/",
       "status": "COMPLETED",
@@ -3221,7 +3221,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "P3LSGQbGQZGWSqG71FHgBQ"
+      "id": "Mu2jnnVFS6edJLh8m4cdQ"
     },
     {
       "name": "Number of Subarrays That Match a Pattern I",
@@ -3232,7 +3232,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/description/",
       "status": "COMPLETED",
@@ -3252,7 +3252,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "gXPPhOBoQaejB480ue6RvA"
+      "id": "OtCLSXESfKMzfJqp6lOLA"
     },
     {
       "name": "Odd One Out",
@@ -3263,7 +3263,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://codeforces.com/contest/1915/problem/A",
       "status": "COMPLETED",
@@ -3283,7 +3283,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "mpTlWkuQHGiMhSvtvq8Ig"
+      "id": "sgSQhKIbRnqjH3ePWollIw"
     },
     {
       "name": "Odd Swap Sort",
@@ -3294,7 +3294,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://codeforces.com/problemset/problem/1638/B",
       "status": "COMPLETED",
@@ -3317,7 +3317,7 @@
           "remark": "Try Again",
           "slug": "try-again",
           "gitSynced": true,
-          "id": "VHMQAyJT3aibng6W3St6Q"
+          "id": "v2hp1W5NQUyuaTGhbJRSzA"
         }
       ],
       "concepts": [
@@ -3325,10 +3325,10 @@
           "concept": "Greedy",
           "slug": "greedy",
           "gitSynced": true,
-          "id": "pilIbSPHRWucHKvmSyLAA"
+          "id": "2nWxyZYSBWeFP24OWTYqA"
         }
       ],
-      "id": "Hj06Cyf7QT2CT2b6nX5Mw"
+      "id": "j0bnlEXWSvma8ybmLdMa4Q"
     },
     {
       "name": "Palindrome Digit Sum",
@@ -3339,7 +3339,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/sum-of-digit-is-pallindrome-or-not2751/1",
       "status": "COMPLETED",
@@ -3362,14 +3362,14 @@
           "slug": "snapdeal",
           "logo": null,
           "gitSynced": true,
-          "id": "pE40n9gcTKSEiE9LG7zAQ",
-          "color_light": "#fbabb4",
-          "color_dark": "#56613f"
+          "id": "bISGEUFuRci7M9zaMjIvg",
+          "color_light": "#a1f2e2",
+          "color_dark": "#58203d"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "419mjr0nR3ao5ezepvNVnQ"
+      "id": "wvyTJoDjQjS6KKvpYQS3w"
     },
     {
       "name": "Palindrome Number",
@@ -3380,7 +3380,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/palindrome-number/description/",
       "status": "COMPLETED",
@@ -3403,86 +3403,86 @@
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Meta",
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Yahoo",
           "slug": "yahoo",
           "logo": null,
           "gitSynced": true,
-          "id": "TGt5CGmaQICITpE27af9nA",
-          "color_light": "#a5f3f9",
-          "color_dark": "#717372"
+          "id": "W9EqbgcT9OTAA5hcdblfQ",
+          "color_light": "#fb9ee1",
+          "color_dark": "#982d1f"
         },
         {
           "name": "Uber",
           "slug": "uber",
           "logo": null,
           "gitSynced": true,
-          "id": "5mnugnMDRtODUDATjNPQQ",
-          "color_light": "#e0a29f",
-          "color_dark": "#823c29"
+          "id": "qqt7W0bARdysxaycPSkM3Q",
+          "color_light": "#adc0d8",
+          "color_dark": "#804520"
         },
         {
           "name": "Accenture",
           "slug": "accenture",
           "logo": null,
           "gitSynced": true,
-          "id": "87dwronzQD2B2pPGliqEug",
-          "color_light": "#eedefd",
-          "color_dark": "#684f99"
+          "id": "0o0SeCHwS8mljPd4l92lfw",
+          "color_light": "#e7edbf",
+          "color_dark": "#6d6d96"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "VZzC1viPRHm0djA8MwhAww"
+      "id": "gieZsqO7RMeisjaH7WkBCg"
     },
     {
       "name": "Palindrome String",
@@ -3493,7 +3493,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/palindrome-string0817/1",
       "status": "COMPLETED",
@@ -3516,59 +3516,59 @@
           "slug": "paytm",
           "logo": null,
           "gitSynced": true,
-          "id": "2KWaiFvNSr65goSKcyDCiQ",
-          "color_light": "#efe4d1",
-          "color_dark": "#722190"
+          "id": "u97Uu1lCSJCM0u6XeviJw",
+          "color_light": "#9ee1fc",
+          "color_dark": "#855f8c"
         },
         {
           "name": "Zoho",
           "slug": "zoho",
           "logo": null,
           "gitSynced": true,
-          "id": "0FhgaWlfTzmR8MY723biQ",
-          "color_light": "#eac8d1",
-          "color_dark": "#635348"
+          "id": "5WqyQDrOQMmejGr7NiltlQ",
+          "color_light": "#aceed2",
+          "color_dark": "#686564"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Deshaw",
           "slug": "deshaw",
           "logo": null,
           "gitSynced": true,
-          "id": "eZxW624uRqm4LtooMDCnFg",
-          "color_light": "#caf7a4",
-          "color_dark": "#8d662b"
+          "id": "9UVZmWDaTBSJLlXzkxwOUQ",
+          "color_light": "#e2cecc",
+          "color_dark": "#6a7b9a"
         },
         {
           "name": "Cisco",
           "slug": "cisco",
           "logo": null,
           "gitSynced": true,
-          "id": "ZSvt4xK9Q0eossifBC6gfQ",
-          "color_light": "#b5e4a6",
-          "color_dark": "#583983"
+          "id": "TduY92fpQSSqREVOjKc9mA",
+          "color_light": "#dbd7dc",
+          "color_dark": "#506c4a"
         },
         {
           "name": "Meta",
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "WQiP3njQuaLiFv5yEydCw"
+      "id": "YFFbtjMQR6yWy8OgB8TIw"
     },
     {
       "name": "Pascal Triangle",
@@ -3579,7 +3579,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/pascal-triangle0652/1",
       "status": "COMPLETED",
@@ -3602,27 +3602,27 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         }
       ],
       "remarks": [
@@ -3630,11 +3630,11 @@
           "remark": "Try Again",
           "slug": "try-again",
           "gitSynced": true,
-          "id": "VHMQAyJT3aibng6W3St6Q"
+          "id": "v2hp1W5NQUyuaTGhbJRSzA"
         }
       ],
       "concepts": [],
-      "id": "cpHxQ8TJOBVIXvbl9aTg"
+      "id": "3lf1SQgnSe2kRBmr1cK0aA"
     },
     {
       "name": "Plus One",
@@ -3645,7 +3645,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/plus-one/description/",
       "status": "COMPLETED",
@@ -3668,59 +3668,59 @@
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Bytedance",
           "slug": "bytedance",
           "logo": null,
           "gitSynced": true,
-          "id": "onodCShaQFeHEHjJKwytUw",
-          "color_light": "#e2cdda",
-          "color_dark": "#9a503e"
+          "id": "ccnATEKpSTSHG353Eg4x4A",
+          "color_light": "#dfe4a0",
+          "color_dark": "#837c89"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "ZeOr4K52RyiOgET8z6tw"
+      "id": "01QUK7jVRL6GeU17pXQbpA"
     },
     {
       "name": "Plus or Minus",
@@ -3731,7 +3731,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://codeforces.com/problemset/problem/1807/A",
       "status": "COMPLETED",
@@ -3751,7 +3751,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "0w9KkpKOTGyghMUEQGaSrQ"
+      "id": "R44MTB2ZSWWkFsN5OMxvw"
     },
     {
       "name": "Power of Two",
@@ -3762,7 +3762,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://leetcode.com/problems/power-of-two/description/",
       "status": "COMPLETED",
@@ -3785,41 +3785,41 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Snapchat",
           "slug": "snapchat",
           "logo": null,
           "gitSynced": true,
-          "id": "JD9BCioOTWJ3GpeSkoHqg",
-          "color_light": "#c0dbbb",
-          "color_dark": "#4e7130"
+          "id": "9Q87AMXETnajzfEknKnylg",
+          "color_light": "#cafdeb",
+          "color_dark": "#444d35"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "RPDkhGBnROSp2vvsLWHqJQ"
+      "id": "RU0hJwySTL6C6j7FjdrWvg"
     },
     {
       "name": "Prefix Max Array",
@@ -3830,7 +3830,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://learnyard.com/",
       "status": "COMPLETED",
@@ -3850,7 +3850,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "8s4HdTfVT7CRD2NElY3ARQ"
+      "id": "tsb1Lu50Q8qhgKr9rtDLDA"
     },
     {
       "name": "Prime Number",
@@ -3861,7 +3861,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://www.geeksforgeeks.org/problems/prime-number2314/1",
       "status": "COMPLETED",
@@ -3884,32 +3884,32 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Sap Labs",
           "slug": "sap-labs",
           "logo": null,
           "gitSynced": true,
-          "id": "FVy80n5RNGojKjhN0a3QQ",
-          "color_light": "#d6acc5",
-          "color_dark": "#822a33"
+          "id": "Xe0EWp2xRzqeyIqwF2uATg",
+          "color_light": "#befdd8",
+          "color_dark": "#601f82"
         },
         {
           "name": "Vmware",
           "slug": "vmware",
           "logo": null,
           "gitSynced": true,
-          "id": "9Bqrdcf8QZOBfEVDUPRyIQ",
-          "color_light": "#f5ceab",
-          "color_dark": "#5a8088"
+          "id": "Zelm9sLQ3SPSLZncNW4A",
+          "color_light": "#f8cbf0",
+          "color_dark": "#939470"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "CcvxeEJ3SfSFO8iHzsAzXQ"
+      "id": "2nRxiCLwRJanLF3AmdKcYQ"
     },
     {
       "name": "Rearrange Array Elements by Sign",
@@ -3920,7 +3920,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/rearrange-array-elements-by-sign/description/",
       "status": "COMPLETED",
@@ -3943,14 +3943,14 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "rCVuC5drQ8CbMfuRZTsfWQ"
+      "id": "VWrJEbXMRIm6dpgjKkGG2g"
     },
     {
       "name": "Replace Elements with Greatest Element on Right Side",
@@ -3961,7 +3961,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/description/",
       "status": "COMPLETED",
@@ -3981,7 +3981,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "0S5PZHciRDW3dXb6T9upcQ"
+      "id": "6XB6a6hTbSmbbFdpvuz5A"
     },
     {
       "name": "Reverse Only Letters",
@@ -3992,7 +3992,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/reverse-only-letters/description/",
       "status": "COMPLETED",
@@ -4015,14 +4015,14 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "mW3Lz8BSxKLdpMjUoNMiA"
+      "id": "jlMSm5RpStyQYd0LYOFOCw"
     },
     {
       "name": "Reverse String",
@@ -4033,7 +4033,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/reverse-string/description/",
       "status": "COMPLETED",
@@ -4056,68 +4056,68 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Meta",
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Tcs",
           "slug": "tcs",
           "logo": null,
           "gitSynced": true,
-          "id": "frgPLI0nS5yhLVcooEkFg",
-          "color_light": "#d8b5c4",
-          "color_dark": "#379c27"
+          "id": "1hWTKXfSJOU0sxzRbxzoQ",
+          "color_light": "#badbf3",
+          "color_dark": "#798c2c"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Intel",
           "slug": "intel",
           "logo": null,
           "gitSynced": true,
-          "id": "bxbvVWNNRKehIfxqEtyLZg",
-          "color_light": "#acb5bc",
-          "color_dark": "#67365a"
+          "id": "pnZb21j1QzSiQWiABcY7g",
+          "color_light": "#aaf1c3",
+          "color_dark": "#7c4020"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "4cwcBHSCRC6NEjtQbR3QDg"
+      "id": "6eBVYMCRl6jeobqLYJy6w"
     },
     {
       "name": "Richest Customer Wealth",
@@ -4128,7 +4128,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/richest-customer-wealth/description/",
       "status": "COMPLETED",
@@ -4151,14 +4151,14 @@
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "wQi091To6olCn2r1LlQ"
+      "id": "76G2Yv23QBi1jhJXd4OQDw"
     },
     {
       "name": "Rotate Array by One",
@@ -4169,7 +4169,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1",
       "status": "COMPLETED",
@@ -4189,7 +4189,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "NKRVQA9HTv2nV41SsFT9ag"
+      "id": "HHfQYhpTSSCh8CEYF6DIUQ"
     },
     {
       "name": "Rotate Image",
@@ -4200,7 +4200,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/rotate-image/description/",
       "status": "COMPLETED",
@@ -4223,68 +4223,68 @@
           "slug": "cisco",
           "logo": null,
           "gitSynced": true,
-          "id": "ZSvt4xK9Q0eossifBC6gfQ",
-          "color_light": "#b5e4a6",
-          "color_dark": "#583983"
+          "id": "TduY92fpQSSqREVOjKc9mA",
+          "color_light": "#dbd7dc",
+          "color_dark": "#506c4a"
         },
         {
           "name": "Meta",
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "6yS7D3dSlioKVYuyZWEUQ"
+      "id": "ns2f8WcVRkGdeINdc27Rw"
     },
     {
       "name": "Row with Max 1s in Rowwise Sorted",
@@ -4295,7 +4295,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/row-with-max-1s0023/1",
       "status": "COMPLETED",
@@ -4315,7 +4315,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "9nLvomIyTjO3MmgvdSRryQ"
+      "id": "vraoBZZdQeO4Q5dVmWVhkw"
     },
     {
       "name": "Running Sum of 1d Array",
@@ -4326,7 +4326,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/running-sum-of-1d-array/description/",
       "status": "COMPLETED",
@@ -4349,14 +4349,14 @@
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "gMB914YRzJFOOEj241w"
+      "id": "lcVcvmsuR5aXkOBXExYCQ"
     },
     {
       "name": "Satisfying Constraints",
@@ -4367,7 +4367,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://codeforces.com/contest/1920/problem/A",
       "status": "COMPLETED",
@@ -4387,7 +4387,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "JYOpctNR2aUCcf4JWxTGA"
+      "id": "CowSQBFRxu6OPYFBMfSjQ"
     },
     {
       "name": "Selection Sort",
@@ -4398,7 +4398,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/selection-sort/1",
       "status": "COMPLETED",
@@ -4421,14 +4421,14 @@
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "WXHgdbLVS8OStzknZzOv8w"
+      "id": "sbLYXJtASM6NCDwNVgZeBQ"
     },
     {
       "name": "Shifting Letters II",
@@ -4439,7 +4439,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/shifting-letters-ii/description/",
       "status": "COMPLETED",
@@ -4462,14 +4462,14 @@
           "slug": "veritas",
           "logo": null,
           "gitSynced": true,
-          "id": "36NGe6DNSY6txlw0fuMsEA",
-          "color_light": "#d7d3ff",
-          "color_dark": "#53674a"
+          "id": "sM4AIqdzSq6tV4iSfcrFfg",
+          "color_light": "#fcf7d1",
+          "color_dark": "#2a9c21"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "8VytGePRRVCMF34baPoedg"
+      "id": "L9hGTMmmSIaQzTKuGaMwQ"
     },
     {
       "name": "Smallest Range I",
@@ -4480,7 +4480,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/smallest-range-i/description/",
       "status": "COMPLETED",
@@ -4503,14 +4503,14 @@
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "5xzEDuAnRp2mIiLWd7XOqg"
+      "id": "QqRBjQsTDG1QijVeFUEyQ"
     },
     {
       "name": "Sort an Array",
@@ -4521,7 +4521,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/sort-an-array/description/",
       "status": "COMPLETED",
@@ -4541,7 +4541,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "FIbfIuhT9Oqvgsy9MKSrA"
+      "id": "HhEICUZeSpKfXtaTsehx7w"
     },
     {
       "name": "Special Positions in a Binary Matrix",
@@ -4552,7 +4552,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/special-positions-in-a-binary-matrix/description/",
       "status": "COMPLETED",
@@ -4575,32 +4575,32 @@
           "slug": "uber",
           "logo": null,
           "gitSynced": true,
-          "id": "5mnugnMDRtODUDATjNPQQ",
-          "color_light": "#e0a29f",
-          "color_dark": "#823c29"
+          "id": "qqt7W0bARdysxaycPSkM3Q",
+          "color_light": "#adc0d8",
+          "color_dark": "#804520"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "Lh3j9IlbRsOW6zWxF68WKA"
+      "id": "sffG4SdpSRi8u7tBKTKu5Q"
     },
     {
       "name": "Spiral Matrix",
@@ -4611,7 +4611,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/spiral-matrix/description/",
       "status": "COMPLETED",
@@ -4634,158 +4634,158 @@
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Meta",
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Adobe",
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Oracle",
           "slug": "oracle",
           "logo": null,
           "gitSynced": true,
-          "id": "3A2TZV5TXaDtsRi6i7Eg",
-          "color_light": "#fec8e9",
-          "color_dark": "#509689"
+          "id": "kBWwC0ARQm0du5czNjkA",
+          "color_light": "#d3fedd",
+          "color_dark": "#53656b"
         },
         {
           "name": "Jio",
           "slug": "jio",
           "logo": null,
           "gitSynced": true,
-          "id": "DO0NL7YCSVafn1tp4iiiw",
-          "color_light": "#fecfa8",
-          "color_dark": "#702376"
+          "id": "PI54EkWjSFWCtkISBYqCA",
+          "color_light": "#a7f0c5",
+          "color_dark": "#1e813a"
         },
         {
           "name": "Accenture",
           "slug": "accenture",
           "logo": null,
           "gitSynced": true,
-          "id": "87dwronzQD2B2pPGliqEug",
-          "color_light": "#eedefd",
-          "color_dark": "#684f99"
+          "id": "0o0SeCHwS8mljPd4l92lfw",
+          "color_light": "#e7edbf",
+          "color_dark": "#6d6d96"
         },
         {
           "name": "Oyo",
           "slug": "oyo",
           "logo": null,
           "gitSynced": true,
-          "id": "9RcSWcjfQLe5aWvnGavIVw",
-          "color_light": "#c6b1f2",
-          "color_dark": "#833f1e"
+          "id": "ATwIm4dqQ421aWNAL8I3g",
+          "color_light": "#bccea7",
+          "color_dark": "#205949"
         },
         {
           "name": "Zoho",
           "slug": "zoho",
           "logo": null,
           "gitSynced": true,
-          "id": "0FhgaWlfTzmR8MY723biQ",
-          "color_light": "#eac8d1",
-          "color_dark": "#635348"
+          "id": "5WqyQDrOQMmejGr7NiltlQ",
+          "color_light": "#aceed2",
+          "color_dark": "#686564"
         },
         {
           "name": "Uber",
           "slug": "uber",
           "logo": null,
           "gitSynced": true,
-          "id": "5mnugnMDRtODUDATjNPQQ",
-          "color_light": "#e0a29f",
-          "color_dark": "#823c29"
+          "id": "qqt7W0bARdysxaycPSkM3Q",
+          "color_light": "#adc0d8",
+          "color_dark": "#804520"
         },
         {
           "name": "Jpmorgan",
           "slug": "jpmorgan",
           "logo": null,
           "gitSynced": true,
-          "id": "sLSJIDZTn2pAea2ROLp3g",
-          "color_light": "#edbbb9",
-          "color_dark": "#876294"
+          "id": "vVjpavVwR9mlNbFZXqrnYQ",
+          "color_light": "#a7a9fc",
+          "color_dark": "#917864"
         },
         {
           "name": "Cisco",
           "slug": "cisco",
           "logo": null,
           "gitSynced": true,
-          "id": "ZSvt4xK9Q0eossifBC6gfQ",
-          "color_light": "#b5e4a6",
-          "color_dark": "#583983"
+          "id": "TduY92fpQSSqREVOjKc9mA",
+          "color_light": "#dbd7dc",
+          "color_dark": "#506c4a"
         },
         {
           "name": "Sap Labs",
           "slug": "sap-labs",
           "logo": null,
           "gitSynced": true,
-          "id": "FVy80n5RNGojKjhN0a3QQ",
-          "color_light": "#d6acc5",
-          "color_dark": "#822a33"
+          "id": "Xe0EWp2xRzqeyIqwF2uATg",
+          "color_light": "#befdd8",
+          "color_dark": "#601f82"
         },
         {
           "name": "Browserstack",
           "slug": "browserstack",
           "logo": null,
           "gitSynced": true,
-          "id": "dKDGRKDgStyGGblq8NLOUQ",
-          "color_light": "#e6d9dc",
-          "color_dark": "#918526"
+          "id": "zMgONjryQumnKzYBJEY8VQ",
+          "color_light": "#f2e4b6",
+          "color_dark": "#2b8a35"
         },
         {
           "name": "Salesforce",
           "slug": "salesforce",
           "logo": null,
           "gitSynced": true,
-          "id": "H9ZbSKqgSbq2QwbSODbOQ",
-          "color_light": "#a4b4af",
-          "color_dark": "#964b4e"
+          "id": "lsQ3zviSOakq2gMjcAw",
+          "color_light": "#b69fd5",
+          "color_dark": "#3f6c3e"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "qX9tVRSQSoKUQybbTtgS5w"
+      "id": "no4pzV7DQTGrd64kLfjrJQ"
     },
     {
       "name": "Squares of a Sorted Array",
@@ -4796,7 +4796,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/squares-of-a-sorted-array/description/",
       "status": "COMPLETED",
@@ -4819,50 +4819,50 @@
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Paypal",
           "slug": "paypal",
           "logo": null,
           "gitSynced": true,
-          "id": "5QbgV6ATv7YWYZG78dpg",
-          "color_light": "#a5e89e",
-          "color_dark": "#465d6f"
+          "id": "cgpLRm2QSO7rNcfmmH6vw",
+          "color_light": "#edcbf5",
+          "color_dark": "#7e6a7c"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "ReAMKY2QwGMs6DbIzqKyw"
+      "id": "S6MTbj9PRTuSTKV9uHKVeQ"
     },
     {
       "name": "Subarrays with Sum ‘k'",
@@ -4873,7 +4873,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.naukri.com/code360/problems/subarrays-with-sum-%E2%80%98k'_6922076?leftPanelTabValue=PROBLEM",
       "status": "COMPLETED",
@@ -4896,11 +4896,11 @@
           "remark": "Try Again",
           "slug": "try-again",
           "gitSynced": true,
-          "id": "VHMQAyJT3aibng6W3St6Q"
+          "id": "v2hp1W5NQUyuaTGhbJRSzA"
         }
       ],
       "concepts": [],
-      "id": "MHc2ntLTxCw5xLhazGuQA"
+      "id": "t6A81ojQZmBR1Gtwi3lQ"
     },
     {
       "name": "Sum Multiples",
@@ -4911,7 +4911,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://leetcode.com/problems/sum-multiples/description/",
       "status": "COMPLETED",
@@ -4934,14 +4934,14 @@
           "slug": "yahoo",
           "logo": null,
           "gitSynced": true,
-          "id": "TGt5CGmaQICITpE27af9nA",
-          "color_light": "#a5f3f9",
-          "color_dark": "#717372"
+          "id": "W9EqbgcT9OTAA5hcdblfQ",
+          "color_light": "#fb9ee1",
+          "color_dark": "#982d1f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "XCnWLwyrQviYjenwCeFBQ"
+      "id": "2OnJqI23TuSKJYuEJbU5A"
     },
     {
       "name": "Sum of Array",
@@ -4952,7 +4952,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://www.geeksforgeeks.org/problems/sum-all-array-elements/1",
       "status": "COMPLETED",
@@ -4972,7 +4972,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "XaW3Ooo2R8666IvmBK8BEw"
+      "id": "bsYZNautT1qQIh5MdLSBxg"
     },
     {
       "name": "Sum Of Digits",
@@ -4983,7 +4983,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://www.geeksforgeeks.org/problems/sum-of-digits1742/1",
       "status": "COMPLETED",
@@ -5003,7 +5003,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "e4sQpGlRXmU8pK3yAQcQ"
+      "id": "u60iyb1CSimqiaABrTY0iw"
     },
     {
       "name": "Sum of Matrix",
@@ -5014,7 +5014,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://www.geeksforgeeks.org/problems/sum-of-elements-in-a-matrix2000/1",
       "status": "COMPLETED",
@@ -5037,14 +5037,14 @@
           "slug": "zoho",
           "logo": null,
           "gitSynced": true,
-          "id": "0FhgaWlfTzmR8MY723biQ",
-          "color_light": "#eac8d1",
-          "color_dark": "#635348"
+          "id": "5WqyQDrOQMmejGr7NiltlQ",
+          "color_light": "#aceed2",
+          "color_dark": "#686564"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "iBFlIgwmTU6fzFC0fBoUFA"
+      "id": "0aYhw1hzRuuTvVYOknqtQ"
     },
     {
       "name": "Sum of Round Numbers",
@@ -5055,7 +5055,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://codeforces.com/contest/1352/problem/A",
       "status": "COMPLETED",
@@ -5075,7 +5075,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "oeS7uvNBRpK9xnvRHHwxbQ"
+      "id": "3KAqjd8yR02QTdSn70v0nQ"
     },
     {
       "name": "Sums of i-th row and i-th column",
@@ -5086,7 +5086,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://www.geeksforgeeks.org/problems/sums-of-i-th-row-and-i-th-column3054/1",
       "status": "COMPLETED",
@@ -5106,7 +5106,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "lTpvs0RYe0Frtem45g"
+      "id": "ttrSC8r4SmiGEAyyMkmuA"
     },
     {
       "name": "The Deadly Sin",
@@ -5117,7 +5117,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://www.codechef.com/problems/SINS?tab=statement",
       "status": "COMPLETED",
@@ -5137,7 +5137,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "CfVhsgzTZvzrLwLPEcbg"
+      "id": "pzkkhYzzQZCM4hgzAeQPA"
     },
     {
       "name": "Toeplitz Matrix",
@@ -5148,7 +5148,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/toeplitz-matrix/description/",
       "status": "COMPLETED",
@@ -5168,7 +5168,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "tov4gf5IStqxALOtB8jQA"
+      "id": "tlyzdNtgQOezpLYBCY0lg"
     },
     {
       "name": "To Lower Case",
@@ -5179,7 +5179,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/to-lower-case/description/",
       "status": "COMPLETED",
@@ -5202,14 +5202,14 @@
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "mdmLpyR7RwabU4ZCV1nwaQ"
+      "id": "8yNT4odkTFedEWTOYsywSg"
     },
     {
       "name": "Transpose Matrix",
@@ -5220,7 +5220,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/transpose-matrix/description/",
       "status": "COMPLETED",
@@ -5243,32 +5243,32 @@
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "6dhulCXnQtiicrzKLRYgQ"
+      "id": "6YcE1GC8S5yBlkJnaOqjRw"
     },
     {
       "name": "Ugly Number",
@@ -5279,7 +5279,7 @@
         "slug": "basics",
         "description": null,
         "gitSynced": true,
-        "id": "lrxr2JWCTjKJPzLVwzY4gA"
+        "id": "0qyobtkMR0uUG8fiCd4bA"
       },
       "url": "https://leetcode.com/problems/ugly-number/description/",
       "status": "COMPLETED",
@@ -5302,50 +5302,50 @@
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Meta",
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "cI9fWrTNQj2U3PsVOm7Q"
+      "id": "XL0qHcwvQbOfSlGxkd31g"
     },
     {
       "name": "Unique Number of Occurrences",
@@ -5356,7 +5356,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/unique-number-of-occurrences/description/?envType=daily-question&envId=2024-01-17",
       "status": "COMPLETED",
@@ -5376,7 +5376,7 @@
       "companies": [],
       "remarks": [],
       "concepts": [],
-      "id": "5ODoSSkLTb2vj1kT5KJA"
+      "id": "XHgJSCPlRyG28ygX50A57Q"
     },
     {
       "name": "Valid Anagram",
@@ -5387,7 +5387,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/valid-anagram/description/",
       "status": "COMPLETED",
@@ -5410,86 +5410,86 @@
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Spotify",
           "slug": "spotify",
           "logo": null,
           "gitSynced": true,
-          "id": "nw8bdRrQISADNuulCsVA",
-          "color_light": "#fccca3",
-          "color_dark": "#1e2168"
+          "id": "SuUnLtuLRw6J3oimp23HA",
+          "color_light": "#caa8e4",
+          "color_dark": "#308642"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Goldman Sachs",
           "slug": "goldman-sachs",
           "logo": null,
           "gitSynced": true,
-          "id": "nI9qYkhVQAqnKMgFwa7qAg",
-          "color_light": "#c6a9db",
-          "color_dark": "#298641"
+          "id": "qnBuRbvLSICqcP1tNZhiCg",
+          "color_light": "#f1a7cd",
+          "color_dark": "#485e47"
         },
         {
           "name": "Affirm",
           "slug": "affirm",
           "logo": null,
           "gitSynced": true,
-          "id": "KQt3vXTiRnuBIMARujrnfA",
-          "color_light": "#c8b7a2",
-          "color_dark": "#576730"
+          "id": "pSotFMwIRtyouxgG4BnBg",
+          "color_light": "#b4b3c7",
+          "color_dark": "#2c4789"
         },
         {
           "name": "Google",
           "slug": "google",
           "logo": null,
           "gitSynced": true,
-          "id": "78xVxGmFQO2iSXQQalQkiw",
-          "color_light": "#c6b4e9",
-          "color_dark": "#80489c"
+          "id": "z0pGIQs8TgmaDCEzvB9qUg",
+          "color_light": "#dfb4ad",
+          "color_dark": "#485186"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "xBTf6k2bTFimPZmm1L0Jw"
+      "id": "lvroepdTFSAJxdVt69Uvw"
     },
     {
       "name": "Valid Palindrome",
@@ -5500,7 +5500,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/valid-palindrome/description/",
       "status": "COMPLETED",
@@ -5523,86 +5523,86 @@
           "slug": "adobe",
           "logo": null,
           "gitSynced": true,
-          "id": "zUU2231Tgm2sk30BTOpSw",
-          "color_light": "#dbfac8",
-          "color_dark": "#4c4562"
+          "id": "XQFtCeUnR3qgBAZmrXEnQ",
+          "color_light": "#bcf8a1",
+          "color_dark": "#972561"
         },
         {
           "name": "Meta",
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         },
         {
           "name": "Wayfair",
           "slug": "wayfair",
           "logo": null,
           "gitSynced": true,
-          "id": "XSdf4rN1TDKdUlB2hbdlA",
-          "color_light": "#d1ccbf",
-          "color_dark": "#217c9d"
+          "id": "GVLEzmxuReS1b05E6d1Hg",
+          "color_light": "#bfecf3",
+          "color_dark": "#513073"
         },
         {
           "name": "Yandex",
           "slug": "yandex",
           "logo": null,
           "gitSynced": true,
-          "id": "SqwFyAD7SRmGkSkIVEiRZw",
-          "color_light": "#e8cbee",
-          "color_dark": "#584847"
+          "id": "hOOnk2PBSciix8hxwPp0NA",
+          "color_light": "#cfb6ab",
+          "color_dark": "#6c4f88"
         },
         {
           "name": "American Express",
           "slug": "american-express",
           "logo": null,
           "gitSynced": true,
-          "id": "bJ1egLMvR6CxuFFVX3LIDg",
-          "color_light": "#a2e9e3",
-          "color_dark": "#384a53"
+          "id": "RezA1yFWTh62pfPUu2LTsg",
+          "color_light": "#e1bcc2",
+          "color_dark": "#246b2a"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "g7h2HP05Rfq1pJzcrIQNnA"
+      "id": "E3EQpLogSIeHBnm6XmkMzg"
     },
     {
       "name": "Valid Palindrome II",
@@ -5613,7 +5613,7 @@
         "slug": "arrays",
         "description": null,
         "gitSynced": true,
-        "id": "aM5k8ExRQf9evJLJNGqIQ"
+        "id": "IUZxinIdSM2WiaUCyP0DVA"
       },
       "url": "https://leetcode.com/problems/valid-palindrome-ii/description/",
       "status": "COMPLETED",
@@ -5636,68 +5636,68 @@
           "slug": "meta",
           "logo": null,
           "gitSynced": true,
-          "id": "7fcNGsA9SlWYbFFByll1w",
-          "color_light": "#bccde5",
-          "color_dark": "#371f66"
+          "id": "6TP3Gi6JSeC2G5wd99eNxg",
+          "color_light": "#a3ade4",
+          "color_dark": "#387f80"
         },
         {
           "name": "Amazon",
           "slug": "amazon",
           "logo": null,
           "gitSynced": true,
-          "id": "Atiie6DuQCGwQWciQo5xg",
-          "color_light": "#a7b7ca",
-          "color_dark": "#85812b"
+          "id": "1ZF3VI8wThGnxRxrxNd7Sw",
+          "color_light": "#eafbb1",
+          "color_dark": "#62462f"
         },
         {
           "name": "Microsoft",
           "slug": "microsoft",
           "logo": null,
           "gitSynced": true,
-          "id": "HKGAi6bSSeucnWyIzJ0XoQ",
-          "color_light": "#fdf5b7",
-          "color_dark": "#2c5a47"
+          "id": "tYekX3jTR2cnhTOS2iGSg",
+          "color_light": "#e3c1c6",
+          "color_dark": "#385c94"
         },
         {
           "name": "Apple",
           "slug": "apple",
           "logo": null,
           "gitSynced": true,
-          "id": "22KGGxJeSe60b0dfS3ShxQ",
-          "color_light": "#fbf4dd",
-          "color_dark": "#897e2e"
+          "id": "awBiDsO1Ra49i2q8HyryA",
+          "color_light": "#c8e7e1",
+          "color_dark": "#38674f"
         },
         {
           "name": "Bloomberg",
           "slug": "bloomberg",
           "logo": null,
           "gitSynced": true,
-          "id": "gSyuUqSGaPFAHbteFXg",
-          "color_light": "#cacfc2",
-          "color_dark": "#9d7455"
+          "id": "CXeOdoTwRlCG4pYekYNlsw",
+          "color_light": "#e4d3c0",
+          "color_dark": "#428193"
         },
         {
           "name": "Oracle",
           "slug": "oracle",
           "logo": null,
           "gitSynced": true,
-          "id": "3A2TZV5TXaDtsRi6i7Eg",
-          "color_light": "#fec8e9",
-          "color_dark": "#509689"
+          "id": "kBWwC0ARQm0du5czNjkA",
+          "color_light": "#d3fedd",
+          "color_dark": "#53656b"
         },
         {
           "name": "Walmart",
           "slug": "walmart",
           "logo": null,
           "gitSynced": true,
-          "id": "7c1NkVhS5WjxAP07zLWwA",
-          "color_light": "#e5c4ac",
-          "color_dark": "#453a81"
+          "id": "YBiYMNqmRTmIKyrptC1fqw",
+          "color_light": "#acd3d1",
+          "color_dark": "#21865d"
         }
       ],
       "remarks": [],
       "concepts": [],
-      "id": "H94jTIUKS2yO1DhkCXkQ7w"
+      "id": "fWKwlD4ESuish0lF8FZu6Q"
     }
   ],
   "total-records": 108,
