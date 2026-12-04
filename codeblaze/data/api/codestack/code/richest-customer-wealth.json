@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/richest_customer_wealth.java\n*/\nclass Solution {\n    public int maximumWealth(int[][] accounts) {\n        int maxWealth = 0;\n        for(int[] account: accounts){\n            int sum = 0;\n            for(int amount: account){\n                sum += amount;\n            }\n            maxWealth = Math.max(maxWealth, sum);\n        }\n        return maxWealth;\n    }\n}",
-  "timestamp": "2026-12-04T05:36:17.442844754Z"
+  "timestamp": "2026-12-04T11:17:33.597163239Z"
 }

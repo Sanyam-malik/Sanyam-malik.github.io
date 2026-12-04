@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Lecture Sleep",
+    "slug": "lecture-sleep",
+    "description": "<p>Your friend Mishka and you attend a calculus lecture. Lecture lasts <em>n</em> minutes. Lecturer tells <em>a</em><sub><em>i</em></sub> theorems during the <em>i</em>-th minute.</p><p>Mishka is really interested in calculus, though it is so hard to stay awake for all the time of lecture. You are given an array <em>t</em> of Mishka's behavior. If Mishka is asleep during the <em>i</em>-th minute of the lecture then <em>t</em><sub><em>i</em></sub> will be equal to 0, otherwise it will be equal to 1. When Mishka is awake he writes down all the theorems he is being told — <em>a</em><sub><em>i</em></sub> during the <em>i</em>-th minute. Otherwise he writes nothing.</p><p>You know some secret technique to keep Mishka awake for <em>k</em> minutes straight. However you can use it only once. You can start using it at the beginning of any minute between 1 and <em>n</em> - <em>k</em> + 1. If you use it on some minute <em>i</em> then Mishka will be awake during minutes <em>j</em> such that <img src=\"https://espresso.codeforces.com/15d5dec74ccf16318a73dd7d12aa4c54762f9044.png\"> and will write down all the theorems lecturer tells.</p><p>You task is to calculate the maximum number of theorems Mishka will be able to write down if you use your technique only once to wake him up.</p><p><br></p><p>Example</p><p><br></p><p>Input</p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">6 3</div><div class=\"ql-code-block\" data-language=\"plain\">1 3 5 2 5 4</div><div class=\"ql-code-block\" data-language=\"plain\">1 1 0 1 0 0</div></div><p>Output</p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">16</div></div><p><br></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://codeforces.com/problemset/problem/961/B",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-15",
+    "filename": "lecture_sleep.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "I5I4SBBNStibFalQqUpwOg"
+  },
+  "timestamp": "2026-12-04T11:16:51.047272315Z"
+}

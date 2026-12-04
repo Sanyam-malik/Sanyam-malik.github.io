@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Max Prefix Sum For Range",
+    "slug": "max-prefix-sum-for-range",
+    "description": "<p>Given an integer array <strong>arr[]</strong> and a 2D array <strong>queries[][],</strong> where each query consists of two indices [left, right], defining a range in the array (inclusive).</p><p>For each query, find the maximum prefix sum within the given range arr[left..right].</p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [-1, 2, 3, -5], queries[][] = [[0, 3], [1, 3]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output:[4, 5]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: For the range [0, 3], the prefix sums are [-1, 1, 4, -1]. The maximum is 4.</div><div class=\"ql-code-block\" data-language=\"plain\">For the range [1, 3], the prefix sums are [2, 5, 0]. The maximum is 5.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [1, -2, 3, 4, -5], queries[][] = [[0, 4], [2, 3], [1, 3]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [6, 7, 5]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: For the range [0, 4], the prefix sums are [1, -1, 2, 6, 1]. The maximum is 6. </div><div class=\"ql-code-block\" data-language=\"plain\">For the range [2, 3], the prefix sums are [3, 7]. The maximum is 7. </div><div class=\"ql-code-block\" data-language=\"plain\">For the range [1, 3], the prefix sums are [-2, 1, 5]. The maximum is 5.</div></div><p><strong>Constraints:</strong></p><p>1 ≤ arr.size() ≤ 10<sup>5</sup></p><p>-10<sup>4</sup> ≤ arr[i] ≤ 10<sup>4</sup></p><p>1 ≤ queries.size() ≤ 10<sup>4</sup></p><p>queries[i].size() = 2</p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/maximum-prefix-sum-for-a-given-range0227/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-11-10",
+    "filename": "max_prefix_sum_for_range.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "4rOy7KTCRWiFR9oUxdBxaQ"
+  },
+  "timestamp": "2026-12-04T11:16:55.877136605Z"
+}

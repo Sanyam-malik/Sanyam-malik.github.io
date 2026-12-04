@@ -6,106 +6,106 @@
       "slug": "arrays",
       "description": null,
       "gitSynced": false,
-      "id": "5d393c8e-d606-48db-85de-7383cd2a3670"
+      "id": "d18969d2-3a0c-4266-b0c6-9d343b61563a"
     },
     {
       "name": "Basics",
       "slug": "basics",
       "description": null,
       "gitSynced": false,
-      "id": "c160af75-4cac-418e-8fad-447e667f3380"
+      "id": "3de770f0-7881-4c68-b63d-eba3438a5ce0"
     },
     {
       "name": "Bit_Manipulation",
       "slug": "bit-manipulation",
       "description": null,
       "gitSynced": false,
-      "id": "28e23bbd-d684-4436-b516-f980c361f866"
+      "id": "b2bfe162-90d3-469a-856e-d3614594a2ed"
     },
     {
       "name": "Contest",
       "slug": "contest",
       "description": null,
       "gitSynced": false,
-      "id": "93bef36d-5aea-43e8-959c-7b519286dba0"
+      "id": "c6c26217-8b3b-4bc3-91b0-63f9b0c697b5"
     },
     {
       "name": "HashMap",
       "slug": "hashmap",
       "description": null,
       "gitSynced": false,
-      "id": "9585cd03-faca-4454-9136-d329c7d033c9"
+      "id": "9f6d926d-a5c0-41c6-923c-00008cce8772"
     },
     {
       "name": "LinkedList",
       "slug": "linkedlist",
       "description": null,
       "gitSynced": false,
-      "id": "4a20572a-c67e-47e6-9bb5-d474fade4d87"
+      "id": "f2e62022-bc69-4096-adb5-20efb36f7ffe"
     },
     {
       "name": "Math",
       "slug": "math",
       "description": null,
       "gitSynced": false,
-      "id": "1099bc14-badf-482a-bed2-3d7d8ebca441"
+      "id": "3212e44e-fff0-4edb-b912-13fb9666b749"
     },
     {
       "name": "Problem_Of_The_Day",
       "slug": "problem-of-the-day",
       "description": null,
       "gitSynced": false,
-      "id": "6d3c1002-c4c6-42e7-b5bd-8d01c1e29966"
+      "id": "71b7b688-bbf3-4b5f-8297-2225707d0ae3"
     },
     {
       "name": "Queues",
       "slug": "queues",
       "description": null,
       "gitSynced": false,
-      "id": "84557db4-16f7-4372-9cc9-71600764ee5a"
+      "id": "739dfead-1b28-44b1-b1c7-ae8e6ae90629"
     },
     {
       "name": "Recursions",
       "slug": "recursions",
       "description": null,
       "gitSynced": false,
-      "id": "c1354df6-b5f6-4d81-8e97-5ab86a28d95f"
+      "id": "a39dcffb-f7bd-42d8-8952-ba555f5dff1d"
     },
     {
       "name": "Searching",
       "slug": "searching",
       "description": null,
       "gitSynced": false,
-      "id": "b027cd21-7821-42e1-b282-47e354303b34"
+      "id": "aa9fba04-5016-4c4e-8023-fca72b60da46"
     },
     {
       "name": "Sorting",
       "slug": "sorting",
       "description": null,
       "gitSynced": false,
-      "id": "cd780dc5-7258-49b3-8c3f-0b82f6b63e43"
+      "id": "05deec3e-d59c-4da8-880b-c47b0c6fa744"
     },
     {
       "name": "Stacks",
       "slug": "stacks",
       "description": null,
       "gitSynced": false,
-      "id": "8aaccc9d-a8a2-42aa-874a-b511a47c1211"
+      "id": "c5d291fc-065a-448b-8fb5-cca60ecd0296"
     },
     {
       "name": "Strings",
       "slug": "strings",
       "description": null,
       "gitSynced": false,
-      "id": "80ae655d-96cd-4125-8970-56805cac6499"
+      "id": "9d86479b-8bcf-4ff2-b56b-719b190794c1"
     },
     {
       "name": "Weekly_Contest",
       "slug": "weekly-contest",
       "description": null,
       "gitSynced": false,
-      "id": "4ccb4637-0139-43b8-9df6-c6313b53ff5b"
+      "id": "e8dc4036-db80-4a8b-af02-75ee05f64ff9"
     }
   ],
-  "timestamp": "2026-12-04T05:31:31.837973035Z"
+  "timestamp": "2026-12-04T11:16:32.879370250Z"
 }

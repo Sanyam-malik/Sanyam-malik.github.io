@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/maximum_subarray.java\n*/\nclass Solution {\n    public int maxSubArray(int[] nums) {\n        int sum = Integer.MIN_VALUE;\n        int runningSum = 0;\n        for(int n: nums) {\n            runningSum += n;\n            sum = Math.max(runningSum, sum);\n            if(runningSum < 0) {\n                runningSum = 0;\n            }\n        }\n\n        return sum;\n    }\n}",
-  "timestamp": "2026-12-04T05:36:07.046806709Z"
+  "timestamp": "2026-12-04T11:17:25.652028350Z"
 }

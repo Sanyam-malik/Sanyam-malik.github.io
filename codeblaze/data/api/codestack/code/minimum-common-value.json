@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/minimum_common_value.java\n*/\nclass Solution {\n    public int getCommon(int[] nums1, int[] nums2) {\n        int i=0,j=0;\n        while(i<nums1.length && j<nums2.length){\n            if (nums1[i] == nums2[j]) {\n                return nums1[i];\n            }\n            if (nums1[i] < nums2[j]) {\n                i++;\n            } else {\n                j++;\n            }\n        }\n        return -1;\n    }\n}",
-  "timestamp": "2026-12-04T05:36:09.519141694Z"
+  "timestamp": "2026-12-04T11:17:27.586207486Z"
 }

@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Palindrome Digit Sum",
+    "slug": "palindrome-digit-sum",
+    "description": "<p>Given a number <strong>n</strong>. Return <strong>true </strong>if the digit sum(or sum of digits) of n is a Palindrome number otherwise <strong>false</strong>.</p><p>A Palindrome number is a number that stays the same when reversed</p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 56</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The digit sum of 56 is 5+6 = 11. Since, 11 is a palindrome number.Thus, answer is true.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 98</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The digit sum of 98 is 9+8 = 17. Since 17 is not a palindrome,thus, answer is false.</div></div><p><strong>Constraints:</strong></p><p>1 ≤ n ≤ 10<sup>9</sup></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/sum-of-digit-is-pallindrome-or-not2751/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-11",
+    "filename": "palindrome_digit_sum.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Snapdeal",
+        "slug": "snapdeal",
+        "logo": null,
+        "gitSynced": true,
+        "id": "zWExoEWkRZKuZyhZTN5fKA",
+        "color_light": "#aaada2",
+        "color_dark": "#6c443c"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "VhvIrB3R1WJ4ihHjhLw0A"
+  },
+  "timestamp": "2026-12-04T11:17:00.140476830Z"
+}

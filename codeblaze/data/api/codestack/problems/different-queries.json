@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Different queries",
+    "slug": "different-queries",
+    "description": "<p>You are given an array  of size . You have to perform  queries on the array. Each of these queries belongs to the following types of queries:</p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>   : Add  to all elements in the range </li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>   : Set the value of all elements in the range  to </li></ol><p>However, it is not mandatory to perform the queries in order. Your task is to determine the lexicographically largest array that can be obtained by performing all the  queries.</p><p>Note:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>The queries cannot be changed or skipped. You can only change the order in which they are performed.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>If there exists an index  such than  and  for all , then the array  is lexicographically larger than an array .</li></ol><p><strong>Input format</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>First line: Two space-separated integers  and </li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Next line:  space-separated integers denoting the array </li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Next  lines: The queries to be performed of the    </li></ol><p><strong>Output format</strong></p><p>Print  space-separated integers that denote the lexicographically largest array that can be obtained as mentioned in the problem statement.</p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://www.hackerearth.com/practice/algorithms/sorting/merge-sort/practice-problems/algorithm/jumbled-queries-afb23321/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-23",
+    "filename": "different_queries.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "gmgHc45KQ6go1pPzeMrYg"
+  },
+  "timestamp": "2026-12-04T11:16:46.844426149Z"
+}

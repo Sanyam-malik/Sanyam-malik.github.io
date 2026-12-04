@@ -1,0 +1,68 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Power of Two",
+    "slug": "power-of-two",
+    "description": "<p>Given an integer <code>n</code>, return <code><em>true</em></code><em> if it is a power of two. Otherwise, return </em><code><em>false</em></code>.</p><p>An integer <code>n</code> is a power of two, if there exists an integer <code>x</code> such that <code>n == 2<sup>x</sup></code>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 1</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 20 = 1</div></div><p><br></p><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 16</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 24 = 16</div></div><p><br></p><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 3</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>-2<sup>31</sup> &lt;= n &lt;= 2<sup>31</sup> - 1</code></li></ol><p> </p><p><strong>Follow up:</strong> Could you solve it without loops/recursion?</p><p> </p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "pk6jzehgTvCIfI8eo0ntNA"
+    },
+    "url": "https://leetcode.com/problems/power-of-two/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-28",
+    "filename": "power_of_two.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EUTklqWTFmYBFuuNuM88g",
+        "color_light": "#baec9f",
+        "color_dark": "#207330"
+      },
+      {
+        "name": "Google",
+        "slug": "google",
+        "logo": null,
+        "gitSynced": true,
+        "id": "NdulybKySWOtW5E72KxhA",
+        "color_light": "#d5b6c2",
+        "color_dark": "#6e883d"
+      },
+      {
+        "name": "Snapchat",
+        "slug": "snapchat",
+        "logo": null,
+        "gitSynced": true,
+        "id": "ZYGJICvuS5CEnHDLbanfgg",
+        "color_light": "#b4b3e5",
+        "color_dark": "#37375d"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "IT5l3wZwQ6S5D1lj0q5zWw"
+  },
+  "timestamp": "2026-12-04T11:17:01.842542065Z"
+}

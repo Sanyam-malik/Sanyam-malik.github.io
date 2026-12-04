@@ -1,0 +1,113 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Valid Anagram",
+    "slug": "valid-anagram",
+    "description": "<p>Given two strings <code>s</code> and <code>t</code>, return <code>true</code> if <code>t</code> is an  of <code>s</code>, and <code>false</code> otherwise.</p><p> </p><p><strong>Example 1:</strong></p><p><strong>Input:</strong> s = \"anagram\", t = \"nagaram\"</p><p><strong>Output:</strong> true</p><p><strong>Example 2:</strong></p><p><strong>Input:</strong> s = \"rat\", t = \"car\"</p><p><strong>Output:</strong> false</p><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= s.length, t.length &lt;= 5  10<sup>4</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>s</code> and <code>t</code> consist of lowercase English letters.</li></ol><p> </p><p><strong>Follow up:</strong> What if the inputs contain Unicode characters? How would you adapt your solution to such a case?</p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/valid-anagram/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-02",
+    "filename": "valid_anagram.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "znDYNAmSRa2n44tOA42WQ",
+        "color_light": "#cbf8cd",
+        "color_dark": "#939388"
+      },
+      {
+        "name": "Bloomberg",
+        "slug": "bloomberg",
+        "logo": null,
+        "gitSynced": true,
+        "id": "UggvXCWzSQCbiFPgMUdALg",
+        "color_light": "#f9b9da",
+        "color_dark": "#442b78"
+      },
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      },
+      {
+        "name": "Spotify",
+        "slug": "spotify",
+        "logo": null,
+        "gitSynced": true,
+        "id": "eQAJLvGSLWV9dm8PKR79w",
+        "color_light": "#a3d1fc",
+        "color_dark": "#53458a"
+      },
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "j77dodKSneu6k0TSibWgw",
+        "color_light": "#addfa9",
+        "color_dark": "#1f8b8a"
+      },
+      {
+        "name": "Goldman Sachs",
+        "slug": "goldman-sachs",
+        "logo": null,
+        "gitSynced": true,
+        "id": "6qr3ZwTsTkejxMhrP24sIQ",
+        "color_light": "#f4d0eb",
+        "color_dark": "#563a8b"
+      },
+      {
+        "name": "Affirm",
+        "slug": "affirm",
+        "logo": null,
+        "gitSynced": true,
+        "id": "vl8yQ7TECqYvem8p3w",
+        "color_light": "#c9aacd",
+        "color_dark": "#6a5356"
+      },
+      {
+        "name": "Google",
+        "slug": "google",
+        "logo": null,
+        "gitSynced": true,
+        "id": "NdulybKySWOtW5E72KxhA",
+        "color_light": "#d5b6c2",
+        "color_dark": "#6e883d"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EUTklqWTFmYBFuuNuM88g",
+        "color_light": "#baec9f",
+        "color_dark": "#207330"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "Busyc9ShSRie20yhib3bIA"
+  },
+  "timestamp": "2026-12-04T11:17:11.147004014Z"
+}

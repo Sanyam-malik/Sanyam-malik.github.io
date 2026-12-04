@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Count Vowel Strings in Ranges",
+    "slug": "count-vowel-strings-in-ranges",
+    "description": null,
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/count-vowel-strings-in-ranges/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-11-07",
+    "filename": "count_vowel_strings_in_ranges.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Paypal",
+        "slug": "paypal",
+        "logo": null,
+        "gitSynced": true,
+        "id": "w9cVD4AbTWKl5rh0qMzzQ",
+        "color_light": "#d9cccf",
+        "color_dark": "#552486"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "Tg4KSKHxQMy6mLg9ylczcA"
+  },
+  "timestamp": "2026-12-04T11:16:46.268045678Z"
+}

@@ -1,0 +1,59 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Prime Number",
+    "slug": "prime-number",
+    "description": "<p>Given a number <strong>n</strong>, determine whether it is a <strong>prime number</strong> or not.</p><p><strong>Note:</strong> A prime number is a number greater than 1 that has no positive divisors other than 1 and itself.</p><p><br></p><p><strong>Examples :</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 7</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 7 has exactly two divisors: 1 and 7, making it a prime number.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 25</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 25 has more than two divisors: 1, 5, and 25, so it is not a prime number.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 1</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 1 has only one divisor (1 itself), which is not sufficient for it to be considered prime.</div></div><p><br></p><p><strong>Constraints:</strong></p><p>1 ≤ n ≤ 10<sup>9</sup></p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "pk6jzehgTvCIfI8eo0ntNA"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/prime-number2314/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-28",
+    "filename": "prime_number.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      },
+      {
+        "name": "Sap Labs",
+        "slug": "sap-labs",
+        "logo": null,
+        "gitSynced": true,
+        "id": "7fcOE93wQKq80ffNsKOYOQ",
+        "color_light": "#9fc9a4",
+        "color_dark": "#952d7d"
+      },
+      {
+        "name": "Vmware",
+        "slug": "vmware",
+        "logo": null,
+        "gitSynced": true,
+        "id": "9hdZ4FuQ0e3UdH0yYQ7rw",
+        "color_light": "#ade3d9",
+        "color_dark": "#8a7c42"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "8wOrXfdhRB2BRLvL7bH4UA"
+  },
+  "timestamp": "2026-12-04T11:17:02.391309321Z"
+}

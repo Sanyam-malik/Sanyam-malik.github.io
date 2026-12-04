@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/number_of_subarrays_that_match_a_pattern_i.java\n*/\nclass Solution {\n    public int countMatchingSubarrays(int[] nums, int[] pattern) {\n        int window = pattern.length + 1;\n        int count = 0;\n\n        for (int start = 0; start + window <= nums.length; start++) {\n            boolean match = true;\n\n            for (int i = 0; i < pattern.length; i++) {\n                if (!followsPattern(nums[start + i], nums[start + i + 1], pattern[i])) {\n                    match = false;\n                    break;\n                }\n            }\n\n            if (match) {\n                count++;\n            }\n        }\n\n        return count;\n    }\n\n    private boolean followsPattern(int a, int b, int p) {\n        if (p == 1) {\n            return a < b;\n        } else if (p == -1) {\n            return a > b;\n        } else {\n            return a == b;\n        }\n    }\n}",
-  "timestamp": "2026-12-04T05:36:11.433392009Z"
+  "timestamp": "2026-12-04T11:17:29.194307160Z"
 }

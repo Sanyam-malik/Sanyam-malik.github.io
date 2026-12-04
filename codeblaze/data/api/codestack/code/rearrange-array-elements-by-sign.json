@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/rearrange_array_elements_by_sign.java\n*/\nclass Solution {\n    public int[] rearrangeArray(int[] nums) {\n        int n = nums.length;\n\n        int[] ans = new int[n];\n\n        int posIndex = 0, negIndex = 1;\n\n        for (int i = 0; i < n; i++) {\n            if (nums[i] > 0) {\n                ans[posIndex] = nums[i];\n                posIndex += 2;\n            } else {\n                ans[negIndex] = nums[i];\n                negIndex += 2;\n            }\n        }\n\n        return ans;\n    }\n}",
-  "timestamp": "2026-12-04T05:36:16.111328704Z"
+  "timestamp": "2026-12-04T11:17:32.490271924Z"
 }

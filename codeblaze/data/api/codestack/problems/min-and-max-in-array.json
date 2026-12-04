@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Min and Max in Array",
+    "slug": "min-and-max-in-array",
+    "description": "<p>Given an array<strong> arr[]</strong>. Your task is to find the <strong>minimum </strong>and<strong> maximum </strong>elements in the array.</p><p><br></p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [1, 4, 3, 5, 8, 6]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1, 8]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: minimum and maximum elements of array are 1 and 8.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: arr[] = [12, 3, 15, 7, 9]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [3, 15]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: minimum and maximum element of array are 3 and 15.</div></div><p><br></p><p><strong>Constraints:</strong></p><p>1 ≤ arr.size() ≤ 10<sup>5</sup></p><p>1 ≤ arr[i] ≤ 10<sup>9</sup></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-29",
+    "filename": "min_and_max_in_array.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "tKRfUDKARYCcGYD0M60haA"
+  },
+  "timestamp": "2026-12-04T11:16:56.707650420Z"
+}

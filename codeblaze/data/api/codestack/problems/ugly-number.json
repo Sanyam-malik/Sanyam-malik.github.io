@@ -1,0 +1,77 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Ugly Number",
+    "slug": "ugly-number",
+    "description": "<p>An <strong>ugly number</strong> is a <em>positive</em> integer which does not have a prime factor other than 2, 3, and 5.</p><p>Given an integer <code>n</code>, return <code>true</code> <em>if</em> <code>n</code> <em>is an </em><strong><em>ugly number</em></strong>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 6</div><div class=\"ql-code-block\" data-language=\"plain\"><br></div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\"><br></div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 6 = 2 × 3</div></div><p><br></p><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 1</div><div class=\"ql-code-block\" data-language=\"plain\"><br></div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\"><br></div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 1 has no prime factors.</div></div><p><br></p><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 14</div><div class=\"ql-code-block\" data-language=\"plain\"><br></div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\"><br></div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 14 is not ugly since it includes the prime factor 7.</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>-2<sup>31</sup> &lt;= n &lt;= 2<sup>31</sup> - 1</code></li></ol><p><br></p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "pk6jzehgTvCIfI8eo0ntNA"
+    },
+    "url": "https://leetcode.com/problems/ugly-number/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-28",
+    "filename": "ugly_number.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Adobe",
+        "slug": "adobe",
+        "logo": null,
+        "gitSynced": true,
+        "id": "FqLaWysCTUuwSu9XTX54aw",
+        "color_light": "#afbbde",
+        "color_dark": "#572858"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EUTklqWTFmYBFuuNuM88g",
+        "color_light": "#baec9f",
+        "color_dark": "#207330"
+      },
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      },
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "znDYNAmSRa2n44tOA42WQ",
+        "color_light": "#cbf8cd",
+        "color_dark": "#939388"
+      },
+      {
+        "name": "Bloomberg",
+        "slug": "bloomberg",
+        "logo": null,
+        "gitSynced": true,
+        "id": "UggvXCWzSQCbiFPgMUdALg",
+        "color_light": "#f9b9da",
+        "color_dark": "#442b78"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "2cGnZwWEQBCkrV9jXffJFg"
+  },
+  "timestamp": "2026-12-04T11:17:10.598933315Z"
+}

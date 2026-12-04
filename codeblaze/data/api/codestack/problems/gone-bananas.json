@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Gone bananas",
+    "slug": "gone-bananas",
+    "description": "<p>You are required to distribute  bananas among some people according to the following conditions:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>You can select the number of people that receive bananas.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Each person should get more than one banana.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>One person cannot receive all the bananas.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>All the  bananas must be distributed.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Each person can only receive an integral number of bananas.</li></ol><p>Write a program to determine whether the bananas can be distributed among the people.</p><p><strong>Input format</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>First line:  denoting the number of test cases</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Next  lines: </li></ol><p><strong>Output format</strong></p><p>For each test case, print  or  depending upon the result.</p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "pk6jzehgTvCIfI8eo0ntNA"
+    },
+    "url": "https://www.hackerearth.com/practice/math/number-theory/primality-tests/practice-problems/algorithm/monks-problem-ffeebf8a/?update=google&purpose=login&source=login",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-29",
+    "filename": "gone_bananas.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "V9zielMcSdWFtqEQ0DbjbA"
+  },
+  "timestamp": "2026-12-04T11:16:49.369433726Z"
+}

@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/number_of_good_pairs.java\n*/\nclass Solution {\n\n    public int numIdenticalPairs(int[] A) {\n\n        // Stores the total number of good pairs\n        int ans = 0;\n\n        // cnt[a] stores how many times the number 'a'\n        // has appeared earlier in the array.\n        // The array size is 101 because values range from 1 to 100.\n        int cnt[] = new int[101];\n\n        // Iterate through each element in the array\n        for (int a : A) {\n\n            // Every previous occurrence of 'a' forms\n            // one new good pair with the current occurrence.\n            //\n            // First, add the previous count to ans.\n            // Then, increment cnt[a] for the current element.\n            ans += cnt[a]++;\n        }\n\n        // Return the total number of identical pairs\n        return ans;\n    }\n}",
-  "timestamp": "2026-12-04T05:36:11.120425675Z"
+  "timestamp": "2026-12-04T11:17:28.921030024Z"
 }

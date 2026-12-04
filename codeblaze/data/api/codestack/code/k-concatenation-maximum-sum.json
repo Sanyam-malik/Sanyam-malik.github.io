@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/k_concatenation_maximum_sum.java\n*/\nclass Solution {\n    int mod = 1000000007;\n    public int kConcatenationMaxSum(int[] arr, int k){\n        if(k==1){\n            return Kadanes(arr);\n        }\n        long sum=0;\n        for(int i : arr){\n            sum = (sum+i)%mod;\n        }\n\n        int newarr[] = new int[arr.length*2];\n        for(int i=0;i<arr.length;i++){\n            newarr[i] = arr[i];\n        }\n        for(int i=0;i<arr.length;i++){\n            newarr[i+arr.length] = arr[i];\n        }\n\n        if(sum<=0){\n            return Kadanes(newarr);\n        }\n\n        return (Kadanes(newarr) + (int)(((k-2)*sum)%mod))%mod;\n\n    }\n\n    public int Kadanes(int arr[]){\n        long ans=0;\n        long sum=0;\n        for(int i : arr){\n            sum+=i;\n            ans = Math.max(ans,sum);\n            if(sum<0){\n                sum=0;\n            }      \n        }\n        return (int)ans%mod;\n    }\n}",
-  "timestamp": "2026-12-04T05:36:01.516726362Z"
+  "timestamp": "2026-12-04T11:17:21.038586878Z"
 }

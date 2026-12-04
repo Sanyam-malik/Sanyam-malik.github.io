@@ -1,0 +1,50 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Armstrong Numbers",
+    "slug": "armstrong-numbers",
+    "description": "<p>You are given a<strong> 3-digit</strong> number <strong>n</strong>, Find whether it is an Armstrong<strong style=\"color: rgb(0, 0, 0);\"> </strong>number or not.</p><p>An <em>Armstrong number</em> of three digits is a number such that the sum of the cubes of its digits is equal to the <em>number </em>itself. 371 is an Armstrong number since 3<sup>3</sup> + 7<sup>3 </sup>+ 1<sup>3</sup> = 371.</p><p><br></p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 153</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 153 is an Armstrong number since 13 + 53 + 33 = 153.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 372</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 372 is not an Armstrong number since 33 + 73 + 23 = 378.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 100</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 100 is not an Armstrong number since 13 + 03 + 03 = 1.</div></div><p><br></p><p><strong>Constraints:</strong></p><p>100 ≤ n &lt; 1000</p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "pk6jzehgTvCIfI8eo0ntNA"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-29",
+    "filename": "armstrong_numbers.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Vmware",
+        "slug": "vmware",
+        "logo": null,
+        "gitSynced": true,
+        "id": "9hdZ4FuQ0e3UdH0yYQ7rw",
+        "color_light": "#ade3d9",
+        "color_dark": "#8a7c42"
+      },
+      {
+        "name": "Oracle",
+        "slug": "oracle",
+        "logo": null,
+        "gitSynced": true,
+        "id": "92N1IOQVQvSLjrRdaCEQFg",
+        "color_light": "#fba5dd",
+        "color_dark": "#507435"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "QrkRdupyQBF3glEmq903g"
+  },
+  "timestamp": "2026-12-04T11:16:42.107123923Z"
+}

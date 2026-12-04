@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/maximum_population_year.java\n*/\nclass Solution {\n    public int maximumPopulation(int[][] logs) {\n        int[] populationChangesByYear = new int[101];\n\n        // Record population changes for each year.\n        for (int[] log : logs) {\n            int birthYear = log[0];\n            int deathYear = log[1];\n\n            populationChangesByYear[birthYear - 1950]++;\n            populationChangesByYear[deathYear - 1950]--;\n        }\n\n        int currentPopulation = 0;\n        int maximumPopulation = 0;\n        int earliestYearWithMaximumPopulation = 1950;\n\n        // Calculate the population for each year using prefix sum.\n        for (int yearIndex = 0; yearIndex < populationChangesByYear.length; yearIndex++) {\n\n            currentPopulation += populationChangesByYear[yearIndex];\n\n            if (currentPopulation > maximumPopulation) {\n                maximumPopulation = currentPopulation;\n                earliestYearWithMaximumPopulation = yearIndex + 1950;\n            }\n        }\n\n        return earliestYearWithMaximumPopulation;\n    }\n}",
-  "timestamp": "2026-12-04T05:36:06.728186914Z"
+  "timestamp": "2026-12-04T11:17:25.376009327Z"
 }

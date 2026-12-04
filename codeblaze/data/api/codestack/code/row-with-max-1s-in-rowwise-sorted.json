@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/row_with_max_1s_in_rowwise_sorted.java\n*/\nclass Solution {\n    public int rowWithMax1s(int arr[][]) {\n        \n        int maxCount = 0;\n        int maxRow = -1;\n        \n        for(int i=0; i<arr.length;i++) {\n            int count = 0;\n            for(int j=0; j<arr[0].length;j++) {\n                count+=arr[i][j];\n            }\n            if(count > maxCount) {\n                maxCount = count;\n                maxRow = i;\n            }\n        }\n        \n        return maxRow;\n        \n    }\n}",
-  "timestamp": "2026-12-04T05:36:18.364832212Z"
+  "timestamp": "2026-12-04T11:17:34.421428391Z"
 }

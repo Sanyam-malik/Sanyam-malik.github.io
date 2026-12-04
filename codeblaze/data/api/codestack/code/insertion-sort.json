@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/insertion_sort.java\n*/\nclass Solution {\n    // Please change the array in-place\n    public void insertionSort(int input[]) {\n        // code here\n        for (int j = 1; j < input.length; j++) {\n            int key = input[j];\n            int i = j - 1;\n\n            while (i >= 0 && input[i] > key) {\n                input[i + 1] = input[i];\n                i--;\n            }\n\n            input[i + 1] = key;\n        }\n    }\n\n}",
-  "timestamp": "2026-12-04T05:36:00.518673014Z"
+  "timestamp": "2026-12-04T11:17:20.194919893Z"
 }

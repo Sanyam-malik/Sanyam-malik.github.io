@@ -1,0 +1,95 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Valid Palindrome II",
+    "slug": "valid-palindrome-ii",
+    "description": "<p>Given a string <code>s</code>, return <code>true</code> <em>if the </em><code>s</code><em> can be palindrome after deleting </em><strong><em>at most one</em></strong><em> character from it</em>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"aba\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"abca\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: You could delete the character 'c'.</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"abc\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>s</code> consists of lowercase English letters.</li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/valid-palindrome-ii/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-02",
+    "filename": "valid_palindrome_ii.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "znDYNAmSRa2n44tOA42WQ",
+        "color_light": "#cbf8cd",
+        "color_dark": "#939388"
+      },
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      },
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "j77dodKSneu6k0TSibWgw",
+        "color_light": "#addfa9",
+        "color_dark": "#1f8b8a"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EUTklqWTFmYBFuuNuM88g",
+        "color_light": "#baec9f",
+        "color_dark": "#207330"
+      },
+      {
+        "name": "Bloomberg",
+        "slug": "bloomberg",
+        "logo": null,
+        "gitSynced": true,
+        "id": "UggvXCWzSQCbiFPgMUdALg",
+        "color_light": "#f9b9da",
+        "color_dark": "#442b78"
+      },
+      {
+        "name": "Oracle",
+        "slug": "oracle",
+        "logo": null,
+        "gitSynced": true,
+        "id": "92N1IOQVQvSLjrRdaCEQFg",
+        "color_light": "#fba5dd",
+        "color_dark": "#507435"
+      },
+      {
+        "name": "Walmart",
+        "slug": "walmart",
+        "logo": null,
+        "gitSynced": true,
+        "id": "nze5KRlnSAWyucp219Meyg",
+        "color_light": "#a5e8a1",
+        "color_dark": "#778e8e"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "GMv7NdsIQ8aC4mCyYi1gQ"
+  },
+  "timestamp": "2026-12-04T11:17:11.698102081Z"
+}

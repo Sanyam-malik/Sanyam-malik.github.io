@@ -8,7 +8,7 @@
       "recurrence": "MONTHLY",
       "date": null,
       "gitSynced": true,
-      "id": "tsgsaopdTLiMsObHcHzuXg",
+      "id": "PxvhSpTAQ36ehFfwuiJP9A",
       "start_time": null,
       "end_time": null
     },
@@ -19,10 +19,10 @@
       "recurrence": "EVERY_SATURDAY",
       "date": null,
       "gitSynced": true,
-      "id": "CbRAnPRBQayFXFGGT1bVdQ",
+      "id": "lwLVCs0ZTLKRNuefVqAi6Q",
       "start_time": "18:30:00",
       "end_time": "20:00:00"
     }
   ],
-  "timestamp": "2026-12-04T05:31:33.614305345Z"
+  "timestamp": "2026-12-04T11:16:34.490257828Z"
 }

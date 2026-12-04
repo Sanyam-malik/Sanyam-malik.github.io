@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/transpose_matrix.java\n*/\nclass Solution {\n    public int[][] transpose(int[][] matrix) {\n        int[][] res = new int[matrix[0].length][matrix.length];\n\n        for (int r = 0; r < matrix.length; r++) {\n            for (int c = 0; c < matrix[0].length; c++) {\n                res[c][r] = matrix[r][c];\n            }\n        }\n\n        return res;        \n    }\n}",
-  "timestamp": "2026-12-04T05:36:25.051637337Z"
+  "timestamp": "2026-12-04T11:17:39.902350016Z"
 }

@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Rearrange Array Elements by Sign",
+    "slug": "rearrange-array-elements-by-sign",
+    "description": "<p>You are given a <strong>0-indexed</strong> integer array <code>nums</code> of <strong>even</strong> length consisting of an <strong>equal</strong> number of positive and negative integers.</p><p>You should return the array of nums such that the array follows the given conditions:</p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Every <strong>consecutive pair</strong> of integers have <strong>opposite signs</strong>.</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>For all integers with the same sign, the <strong>order</strong> in which they were present in <code>nums</code> is <strong>preserved</strong>.</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>The rearranged array begins with a positive integer.</li></ol><p>Return <em>the modified array after rearranging the elements to satisfy the aforementioned conditions</em>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [3,1,-2,-5,2,-4]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [3,-2,1,-5,2,-4]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation:</div><div class=\"ql-code-block\" data-language=\"plain\">The positive integers in nums are [3,1,2]. The negative integers are [-2,-5,-4].</div><div class=\"ql-code-block\" data-language=\"plain\">The only possible way to rearrange them such that they satisfy all conditions is [3,-2,1,-5,2,-4].</div><div class=\"ql-code-block\" data-language=\"plain\">Other ways such as [1,-2,2,-5,3,-4], [3,1,2,-2,-5,-4], [-2,3,-5,1,-4,2] are incorrect because they do not satisfy one or more conditions.  </div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [-1,1]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1,-1]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation:</div><div class=\"ql-code-block\" data-language=\"plain\">1 is the only positive integer and -1 the only negative integer in nums.</div><div class=\"ql-code-block\" data-language=\"plain\">So nums is rearranged to [1,-1].</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>2 &lt;= nums.length &lt;= 2  10<sup>5</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>nums.length</code> is <strong>even</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= |nums[i]| &lt;= 10<sup>5</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>nums</code> consists of <strong>equal</strong> number of positive and negative integers.</li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/rearrange-array-elements-by-sign/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-11-07",
+    "filename": "rearrange_array_elements_by_sign.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "gHMF9mEjRAaMc14veQK5Q"
+  },
+  "timestamp": "2026-12-04T11:17:02.664557852Z"
+}

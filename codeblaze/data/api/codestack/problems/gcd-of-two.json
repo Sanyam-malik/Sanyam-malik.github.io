@@ -1,0 +1,50 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "GCD of Two",
+    "slug": "gcd-of-two",
+    "description": "<p>Given two positive integers <strong>a</strong> and <strong>b</strong>, find <strong><a href=\"https://www.geeksforgeeks.org/greatest-common-divisor-gcd/\" rel=\"noopener noreferrer\" target=\"_blank\">GCD</a> </strong>of a and b.</p><p><strong>Note:</strong> Don't use the inbuilt gcd function</p><p><br></p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: a = 20, b = 28</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 4</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: GCD of 20 and 28 is 4</div><div class=\"ql-code-block\" data-language=\"plain\">Input: a = 60, b = 36</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 12</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: GCD of 60 and 36 is 12</div></div><p><br></p><p><strong>Constraints:</strong></p><p>1 ≤ a, b ≤ 10<sup>9</sup></p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "pk6jzehgTvCIfI8eo0ntNA"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-28",
+    "filename": "gcd_of_two.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Tcs",
+        "slug": "tcs",
+        "logo": null,
+        "gitSynced": true,
+        "id": "lkGut9sRK2peHc5JgXBYw",
+        "color_light": "#feefd0",
+        "color_dark": "#3a737c"
+      },
+      {
+        "name": "Accenture",
+        "slug": "accenture",
+        "logo": null,
+        "gitSynced": true,
+        "id": "qa6NOkpETY6xzp8wb8e3Iw",
+        "color_light": "#cf9ee9",
+        "color_dark": "#938f61"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "MyMvLYOjQ9WXsdge9hpA"
+  },
+  "timestamp": "2026-12-04T11:16:49.099978153Z"
+}

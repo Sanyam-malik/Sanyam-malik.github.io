@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/decreasing_increasing_pattern.java\n*/\nclass Solution {\n    public ArrayList<Integer> pattern(int n) {\n        ArrayList<Integer> res = new ArrayList<>();\n        \n        int curr = n;\n        \n        // decreasing\n        while (curr > 0) {\n            res.add(curr);\n            curr -= 5;\n        }\n        \n        res.add(curr); // last <= 0\n        \n        // increasing\n        curr += 5;\n        while (curr <= n) {\n            res.add(curr);\n            curr += 5;\n        }\n        \n        return res;\n    }\n}",
-  "timestamp": "2026-12-04T05:35:56.325709338Z"
+  "timestamp": "2026-12-04T11:17:16.920118416Z"
 }

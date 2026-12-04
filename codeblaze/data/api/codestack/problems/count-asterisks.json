@@ -1,0 +1,50 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Count Asterisks",
+    "slug": "count-asterisks",
+    "description": "<p>You are given a string <code>s</code>, where every <strong>two</strong> consecutive vertical bars <code>'|'</code> are grouped into a <strong>pair</strong>. In other words, the 1<sup>st</sup> and 2<sup>nd</sup> <code>'|'</code> make a pair, the 3<sup>rd</sup> and 4<sup>th</sup> <code>'|'</code> make a pair, and so forth.</p><p>Return <em>the number of </em><code>''</code><em> in </em><code>s</code><em>, </em><strong><em>excluding</em></strong><em> the </em><code>''</code><em> between each pair of </em><code>'|'</code>.</p><p><strong>Note</strong> that each <code>'|'</code> will belong to <strong>exactly</strong> one pair.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"l|eet|co|de|\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 2</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The considered characters are underlined: \"l|eet|co|de|\".</div><div class=\"ql-code-block\" data-language=\"plain\">The characters between the first and second '|' are excluded from the answer.</div><div class=\"ql-code-block\" data-language=\"plain\">Also, the characters between the third and fourth '|' are excluded from the answer.</div><div class=\"ql-code-block\" data-language=\"plain\">There are 2 asterisks considered. Therefore, we return 2.</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"iamprogrammer\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 0</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: In this example, there are no asterisks in s. Therefore, we return 0.</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"yo|uar|e|b|eau|tifu|l\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 5</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The considered characters are underlined: \"yo|uar|e|b|eau|tifu|l\". There are 5 asterisks considered. Therefore, we return 5.</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= s.length &lt;= 1000</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>s</code> consists of lowercase English letters, vertical bars <code>'|'</code>, and asterisks <code>''</code>.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>s</code> contains an <strong>even</strong> number of vertical bars <code>'|'</code>.</li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/count-asterisks/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-02",
+    "filename": "count_asterisks.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      },
+      {
+        "name": "Google",
+        "slug": "google",
+        "logo": null,
+        "gitSynced": true,
+        "id": "NdulybKySWOtW5E72KxhA",
+        "color_light": "#d5b6c2",
+        "color_dark": "#6e883d"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "0OM9bV6SRU67tkaMrWDxtg"
+  },
+  "timestamp": "2026-12-04T11:16:44.309380625Z"
+}

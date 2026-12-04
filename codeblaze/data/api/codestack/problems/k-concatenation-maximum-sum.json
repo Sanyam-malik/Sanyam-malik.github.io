@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "K-Concatenation Maximum Sum",
+    "slug": "k-concatenation-maximum-sum",
+    "description": "<p>Given an integer array <code>arr</code> and an integer <code>k</code>, modify the array by repeating it <code>k</code> times.</p><p>For example, if <code>arr = [1, 2]</code> and <code>k = 3 </code>then the modified array will be <code>[1, 2, 1, 2, 1, 2]</code>.</p><p>Return the maximum sub-array sum in the modified array. Note that the length of the sub-array can be <code>0</code> and its sum in that case is <code>0</code>.</p><p>As the answer can be very large, return the answer <strong>modulo</strong> <code>10<sup>9</sup> + 7</code>.</p><p> </p><p><strong>Example 1:</strong></p><p><strong>Input:</strong> arr = [1, 2], k = 3</p><p><strong>Output:</strong> 9</p><p><strong>Explanation:</strong></p><p>The concatenated array is <code>[1, 2, 1, 2, 1, 2]</code>.</p><p>The maximum-sum subarray is the entire array, with sum 1 + 2 + 1 + 2 + 1 + 2 = 9.</p><p><strong>Example 2:</strong></p><p><strong>Input:</strong> arr = [1, -2, 1], k = 5</p><p><strong>Output:</strong> 2</p><p><strong>Explanation:</strong></p><p>The concatenated array is <code>[1, -2, 1, 1, -2, 1, 1, -2, 1, 1, -2, 1, 1, -2, 1]</code>.</p><p>The maximum-sum subarray is <code>[1, 1]</code>, formed by the last element of one copy and the first element of the next copy, with sum 1 + 1 = 2.</p><p><strong>Example 3:</strong></p><p><strong>Input:</strong> arr = [-1, -2], k = 7</p><p><strong>Output:</strong> 0</p><p><strong>Explanation:</strong></p><p>Every element in the concatenated array is negative, so no subarray has a positive sum. Therefore, the maximum possible sum is 0.</p><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= arr.length &lt;= 10<sup>5</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= k &lt;= 10<sup>5</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>-10<sup>4</sup> &lt;= arr[i] &lt;= 10<sup>4</sup></code></li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/k-concatenation-maximum-sum/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-11-19",
+    "filename": "k_concatenation_maximum_sum.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "x42aRRQVSx29BdlBcRQ5A"
+  },
+  "timestamp": "2026-12-04T11:16:50.776245993Z"
+}

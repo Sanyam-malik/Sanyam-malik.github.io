@@ -1,0 +1,109 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Jump Game II",
+    "slug": "jump-game-ii",
+    "description": "<p>You are given a <strong>0-indexed</strong> array of integers <code>nums</code> of length <code>n</code>. You are initially positioned at index 0.</p><p>Each element <code>nums[i]</code> represents the maximum length of a forward jump from index <code>i</code>. In other words, if you are at index <code>i</code>, you can jump to any index <code>(i + j)</code> where:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>0 &lt;= j &lt;= nums[i]</code> and</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>i + j &lt; n</code></li></ol><p>Return <em>the minimum number of jumps to reach index </em><code>n - 1</code>. The test cases are generated such that you can reach index <code>n - 1</code>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [2,3,1,1,4]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 2</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The minimum number of jumps to reach the last index is 2. Jump 1 step from index 0 to 1, then 3 steps to the last index.</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [2,3,0,1,4]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 2</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= nums.length &lt;= 10<sup>4</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>0 &lt;= nums[i] &lt;= 1000</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>It's guaranteed that you can reach <code>nums[n - 1]</code>.</li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/jump-game-ii/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-11-16",
+    "filename": "jump_game_ii.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EUTklqWTFmYBFuuNuM88g",
+        "color_light": "#baec9f",
+        "color_dark": "#207330"
+      },
+      {
+        "name": "Bloomberg",
+        "slug": "bloomberg",
+        "logo": null,
+        "gitSynced": true,
+        "id": "UggvXCWzSQCbiFPgMUdALg",
+        "color_light": "#f9b9da",
+        "color_dark": "#442b78"
+      },
+      {
+        "name": "Google",
+        "slug": "google",
+        "logo": null,
+        "gitSynced": true,
+        "id": "NdulybKySWOtW5E72KxhA",
+        "color_light": "#d5b6c2",
+        "color_dark": "#6e883d"
+      },
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "j77dodKSneu6k0TSibWgw",
+        "color_light": "#addfa9",
+        "color_dark": "#1f8b8a"
+      },
+      {
+        "name": "Adobe",
+        "slug": "adobe",
+        "logo": null,
+        "gitSynced": true,
+        "id": "FqLaWysCTUuwSu9XTX54aw",
+        "color_light": "#afbbde",
+        "color_dark": "#572858"
+      },
+      {
+        "name": "Tesla",
+        "slug": "tesla",
+        "logo": null,
+        "gitSynced": true,
+        "id": "8OObLsVQuWALe6Xeyr6w",
+        "color_light": "#e2c9d6",
+        "color_dark": "#482d20"
+      }
+    ],
+    "remarks": [
+      {
+        "remark": "Try Again",
+        "slug": "try-again",
+        "gitSynced": true,
+        "id": "rUTp1XGMSiCr2QdrPH5iA"
+      }
+    ],
+    "concepts": [
+      {
+        "concept": "Greedy",
+        "slug": "greedy",
+        "gitSynced": true,
+        "id": "1bWKV6uDQwaFurNo4jfXXg"
+      }
+    ],
+    "id": "TSYVnX1ISFKen5nbyy8OLA"
+  },
+  "timestamp": "2026-12-04T11:16:50.481381580Z"
+}

@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Decreasing Increasing Pattern",
+    "slug": "decreasing-increasing-pattern",
+    "description": "<p>Given an integer `n`, generate a sequence following these rules:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Start with `n` and repeatedly subtract 5 until the number becomes less than or equal to 0.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Then, repeatedly add 5 until the sequence reaches the original number `n`.</li></ol><p>Solve the problem without using loops.</p><p><strong>Examples:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = -16</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [-16]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: Since -16 is less than or equal to 0, no subtraction occurs and the sequence terminates immediately with [-16].</div><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 10</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [10, 5, 0, 5, 10]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The value decreases by 5 until it reaches 0:10 -&gt; 5 -&gt; 0. Then, 5 is repeatedly added until it returns to 10: 0 -&gt; 5 -&gt; 10.</div></div><p><strong>Constraints:</strong></p><p>-10<sup>5</sup> ≤ n ≤ 10<sup>5</sup></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/print-pattern3549/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-21",
+    "filename": "decreasing_increasing_pattern.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "j77dodKSneu6k0TSibWgw",
+        "color_light": "#addfa9",
+        "color_dark": "#1f8b8a"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "MFcSJnUuSrW4ZIrK0y8dzg"
+  },
+  "timestamp": "2026-12-04T11:16:46.570293888Z"
+}

@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Lucky Numbers in a Matrix",
+    "slug": "lucky-numbers-in-a-matrix",
+    "description": "<p>Given an <code>m x n</code> matrix of <strong>distinct </strong>numbers, return <em>all </em><strong><em>lucky numbers</em></strong><em> in the matrix in </em><strong><em>any </em></strong><em>order</em>.</p><p>A <strong>lucky number</strong> is an element of the matrix such that it is the minimum element in its row and maximum in its column.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: matrix = [[3,7,8],[9,11,13],[15,16,17]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [15]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 15 is the only lucky number since it is the minimum in its row and the maximum in its column.</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: matrix = [[1,10,4,2],[9,3,8,7],[15,16,17,12]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [12]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 12 is the only lucky number since it is the minimum in its row and the maximum in its column.</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: matrix = [[7,8],[1,2]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [7]</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: 7 is the only lucky number since it is the minimum in its row and the maximum in its column.</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>m == mat.length</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>n == mat[i].length</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= n, m &lt;= 50</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= matrix[i][j] &lt;= 10<sup>5</sup></code>.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>All elements in the matrix are distinct.</li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/lucky-numbers-in-a-matrix/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-07",
+    "filename": "lucky_numbers_in_a_matrix.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EUTklqWTFmYBFuuNuM88g",
+        "color_light": "#baec9f",
+        "color_dark": "#207330"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "HKNGnxFQ8K5Xptc1FekNw"
+  },
+  "timestamp": "2026-12-04T11:16:52.206130786Z"
+}

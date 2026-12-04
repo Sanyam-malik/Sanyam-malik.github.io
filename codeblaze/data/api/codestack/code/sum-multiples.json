@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Basics/sum_multiples.java\n*/\npackage Basics;\n\nclass Solution {\n    public int sumOfMultiples(int n) {\n\n        int sum = 0;\n\n        for(int i = 1; i <= n; i++) {\n\n            if(i % 3 == 0 || i % 5 == 0 || i % 7 == 0) {\n                sum += i;\n            }\n        }\n\n        return sum;\n    }\n}",
-  "timestamp": "2026-12-04T05:36:21.752566901Z"
+  "timestamp": "2026-12-04T11:17:37.467464268Z"
 }

@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/max_consecutive_ones_ii.java\n*/\npublic class Solution {\n    public int findMaxConsecutiveOnes(int[] numbers) {\n        int maximumConsecutiveOnes = 0;\n        int left = 0;\n        int zerosInWindow = 0;\n\n        for (int right = 0; right < numbers.length; right++) {\n            if (numbers[right] == 0) {\n                zerosInWindow++;\n            }\n\n            // Shrink the window if we have more than one zero\n            while (zerosInWindow > 1) {\n                if (numbers[left] == 0) {\n                    zerosInWindow--;\n                }\n                left++;\n            }\n\n            // Update the maximum length of consecutive ones\n            maximumConsecutiveOnes = Math.max(maximumConsecutiveOnes, right - left + 1);\n        }\n\n        return maximumConsecutiveOnes;\n    }\n}",
-  "timestamp": "2026-12-04T05:36:05.051095154Z"
+  "timestamp": "2026-12-04T11:17:24.010073515Z"
 }

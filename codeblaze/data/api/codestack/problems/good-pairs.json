@@ -1,0 +1,31 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Good Pairs",
+    "slug": "good-pairs",
+    "description": "<p>You are given an array <em>a</em>1,<em>a</em>2,…,<em>an</em> of positive integers. A good pair is a pair of indices (<em>i</em>,<em>j</em>) with 1≤<em>i</em>,<em>j</em>≤<em>n</em> such that, for all 1≤<em>k</em>≤<em>n</em>, the following equality holds:</p><p><br></p><p class=\"ql-align-center\">|<em>ai</em>−<em>ak</em>|+|<em>ak</em>−<em>aj</em>|=|<em>ai</em>−<em>aj</em>|,</p><p>where |<em>x</em>| denotes the absolute value of <em>x</em>.</p><p><br></p><p>Find a good pair. Note that <em>i</em> can be equal to <em>j</em>.</p><p><br></p><p>Example</p><p>Input </p><p>3</p><p>3</p><p>5 2 7</p><p>5</p><p>1 4 2 2 3</p><p>1</p><p>2</p><p><br></p><p>Output</p><p>2 3</p><p>1 2</p><p>1 1</p><p><br></p><p><br></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://codeforces.com/problemset/problem/1656/A",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-01",
+    "filename": "good_pairs.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [],
+    "remarks": [],
+    "concepts": [],
+    "id": "rrCHlyxgQLy4ZW16pfbyg"
+  },
+  "timestamp": "2026-12-04T11:16:49.641440558Z"
+}

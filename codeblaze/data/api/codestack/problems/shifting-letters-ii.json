@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Shifting Letters II",
+    "slug": "shifting-letters-ii",
+    "description": "<p>You are given a string <code>s</code> of lowercase English letters and a 2D integer array <code>shifts</code> where <code>shifts[i] = [start<sub>i</sub>, end<sub>i</sub>, direction<sub>i</sub>]</code>. For every <code>i</code>, <strong>shift</strong> the characters in <code>s</code> from the index <code>start<sub>i</sub></code> to the index <code>end<sub>i</sub></code> (<strong>inclusive</strong>) forward if <code>direction<sub>i</sub> = 1</code>, or shift the characters backward if <code>direction<sub>i</sub> = 0</code>.</p><p>Shifting a character <strong>forward</strong> means replacing it with the <strong>next</strong> letter in the alphabet (wrapping around so that <code>'z'</code> becomes <code>'a'</code>). Similarly, shifting a character <strong>backward</strong> means replacing it with the <strong>previous</strong> letter in the alphabet (wrapping around so that <code>'a'</code> becomes <code>'z'</code>).</p><p>Return <em>the final string after all such shifts to </em><code>s</code><em> are applied</em>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"abc\", shifts = [[0,1,0],[1,2,1],[0,2,1]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: \"ace\"</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: Firstly, shift the characters from index 0 to index 1 backward. Now s = \"zac\".</div><div class=\"ql-code-block\" data-language=\"plain\">Secondly, shift the characters from index 1 to index 2 forward. Now s = \"zbd\".</div><div class=\"ql-code-block\" data-language=\"plain\">Finally, shift the characters from index 0 to index 2 forward. Now s = \"ace\".</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"dztz\", shifts = [[0,0,0],[1,1,1]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: \"catz\"</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: Firstly, shift the characters from index 0 to index 0 backward. Now s = \"cztz\".</div><div class=\"ql-code-block\" data-language=\"plain\">Finally, shift the characters from index 1 to index 1 forward. Now s = \"catz\".</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= s.length, shifts.length &lt;= 5  10<sup>4</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>shifts[i].length == 3</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>0 &lt;= start<sub>i</sub> &lt;= end<sub>i</sub> &lt; s.length</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>0 &lt;= direction<sub>i</sub> &lt;= 1</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>s</code> consists of lowercase English letters.</li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/shifting-letters-ii/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-11-09",
+    "filename": "shifting_letters_ii.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Veritas",
+        "slug": "veritas",
+        "logo": null,
+        "gitSynced": true,
+        "id": "hpMKFv3SHyJlineZygnIw",
+        "color_light": "#d0e7e4",
+        "color_dark": "#74231f"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "6To1hpQCSOOZ6Hco1dpgMw"
+  },
+  "timestamp": "2026-12-04T11:17:05.687802843Z"
+}

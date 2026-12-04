@@ -1,0 +1,41 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Sum Multiples",
+    "slug": "sum-multiples",
+    "description": "<p>Given a positive integer <code>n</code>, find the sum of all integers in the range <code>[1, n]</code> <strong>inclusive</strong> that are divisible by <code>3</code>, <code>5</code>, or <code>7</code>.</p><p>Return <em>an integer denoting the sum of all numbers in the given range satisfying the constraint.</em></p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 7</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 21</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: Numbers in the range [1, 7] that are divisible by 3, 5, or 7 are 3, 5, 6, 7. The sum of these numbers is 21.</div></div><p><br></p><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 10</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 40</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: Numbers in the range [1, 10] that are divisible by 3, 5, or 7 are 3, 5, 6, 7, 9, 10. The sum of these numbers is 40.</div></div><p><br></p><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: n = 9</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 30</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: Numbers in the range [1, 9] that are divisible by 3, 5, or 7 are 3, 5, 6, 7, 9. The sum of these numbers is 30.</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= n &lt;= 10<sup>3</sup></code></li></ol><p><br></p>",
+    "type": {
+      "name": "Basics",
+      "slug": "basics",
+      "description": null,
+      "gitSynced": true,
+      "id": "pk6jzehgTvCIfI8eo0ntNA"
+    },
+    "url": "https://leetcode.com/problems/sum-multiples/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-10-29",
+    "filename": "sum_multiples.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Yahoo",
+        "slug": "yahoo",
+        "logo": null,
+        "gitSynced": true,
+        "id": "P0yb4hKOQ0egCNyiV9Cg",
+        "color_light": "#bea6a4",
+        "color_dark": "#3c6b2c"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "0zMapb8yTw2ZVCnpv2xguw"
+  },
+  "timestamp": "2026-12-04T11:17:07.885151695Z"
+}

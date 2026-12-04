@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Arrays/rotate_image.java\n*/\nclass Solution {\n    public void rotate(int[][] matrix) {\n        int n = matrix.length;\n\n        // Step 1: Transpose the matrix\n        for (int i = 0; i < n; i++) {\n            for (int j = i+1; j < n; j++) {\n                // Swap elements at [i][j] and [j][i]\n                int temp = matrix[i][j];\n                matrix[i][j] = matrix[j][i];\n                matrix[j][i] = temp;\n            }\n        }\n\n        // Step 2: Reverse each row\n        for (int i = 0; i < n; i++) {\n            for (int j = 0; j < n / 2; j++) {\n                int temp = matrix[i][j];\n                matrix[i][j] = matrix[i][n - j - 1];\n                matrix[i][n - j - 1] = temp;\n            }\n        }\n    }\n}",
-  "timestamp": "2026-12-04T05:36:18.062948586Z"
+  "timestamp": "2026-12-04T11:17:34.151230162Z"
 }

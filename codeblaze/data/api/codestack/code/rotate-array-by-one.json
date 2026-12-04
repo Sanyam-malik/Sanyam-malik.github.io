@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Basics/rotate_array_by_one.java\n*/\nclass Solution {\n    public void rotate(int[] arr) {\n        int n = arr.length;\n\n        reverse(arr, 0, n - 1);\n        reverse(arr, 1, n - 1);\n    }\n\n    private void reverse(int[] arr, int left, int right) {\n        while (left < right) {\n            int temp = arr[left];\n            arr[left] = arr[right];\n            arr[right] = temp;\n\n            left++;\n            right--;\n        }\n    }\n}",
-  "timestamp": "2026-12-04T05:36:17.747698687Z"
+  "timestamp": "2026-12-04T11:17:33.872906088Z"
 }

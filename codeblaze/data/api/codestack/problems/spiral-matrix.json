@@ -1,0 +1,185 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Spiral Matrix",
+    "slug": "spiral-matrix",
+    "description": "<p>Given an <code>m x n</code> <code>matrix</code>, return <em>all elements of the</em> <code>matrix</code> <em>in spiral order</em>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: matrix = [[1,2,3],[4,5,6],[7,8,9]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1,2,3,6,9,8,7,4,5]</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: matrix = [[1,2,3,4],[5,6,7,8],[9,10,11,12]]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: [1,2,3,4,8,12,11,10,9,5,6,7]</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>m == matrix.length</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>n == matrix[i].length</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= m, n &lt;= 10</code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>-100 &lt;= matrix[i][j] &lt;= 100</code></li></ol>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/spiral-matrix/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-11-07",
+    "filename": "spiral_matrix.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "j77dodKSneu6k0TSibWgw",
+        "color_light": "#addfa9",
+        "color_dark": "#1f8b8a"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EUTklqWTFmYBFuuNuM88g",
+        "color_light": "#baec9f",
+        "color_dark": "#207330"
+      },
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      },
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "znDYNAmSRa2n44tOA42WQ",
+        "color_light": "#cbf8cd",
+        "color_dark": "#939388"
+      },
+      {
+        "name": "Google",
+        "slug": "google",
+        "logo": null,
+        "gitSynced": true,
+        "id": "NdulybKySWOtW5E72KxhA",
+        "color_light": "#d5b6c2",
+        "color_dark": "#6e883d"
+      },
+      {
+        "name": "Adobe",
+        "slug": "adobe",
+        "logo": null,
+        "gitSynced": true,
+        "id": "FqLaWysCTUuwSu9XTX54aw",
+        "color_light": "#afbbde",
+        "color_dark": "#572858"
+      },
+      {
+        "name": "Oracle",
+        "slug": "oracle",
+        "logo": null,
+        "gitSynced": true,
+        "id": "92N1IOQVQvSLjrRdaCEQFg",
+        "color_light": "#fba5dd",
+        "color_dark": "#507435"
+      },
+      {
+        "name": "Jio",
+        "slug": "jio",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Jg5PSFBsTHiNoQUM9Hmg",
+        "color_light": "#dcd59e",
+        "color_dark": "#505248"
+      },
+      {
+        "name": "Accenture",
+        "slug": "accenture",
+        "logo": null,
+        "gitSynced": true,
+        "id": "qa6NOkpETY6xzp8wb8e3Iw",
+        "color_light": "#cf9ee9",
+        "color_dark": "#938f61"
+      },
+      {
+        "name": "Oyo",
+        "slug": "oyo",
+        "logo": null,
+        "gitSynced": true,
+        "id": "sAYRW7fdTcyQwfL0lhgh7w",
+        "color_light": "#ffdeed",
+        "color_dark": "#6a9a23"
+      },
+      {
+        "name": "Zoho",
+        "slug": "zoho",
+        "logo": null,
+        "gitSynced": true,
+        "id": "mRmFRiiTRIaAlvvexGs6Jw",
+        "color_light": "#bbbee7",
+        "color_dark": "#3a4398"
+      },
+      {
+        "name": "Uber",
+        "slug": "uber",
+        "logo": null,
+        "gitSynced": true,
+        "id": "7W0rP5ZQRQCOqptBZc9ThA",
+        "color_light": "#fad4e9",
+        "color_dark": "#864529"
+      },
+      {
+        "name": "Jpmorgan",
+        "slug": "jpmorgan",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EM0tlvMISSakA9H8YQL5Q",
+        "color_light": "#aef6ec",
+        "color_dark": "#73732a"
+      },
+      {
+        "name": "Cisco",
+        "slug": "cisco",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Pb9ZSO2jTISg8CCRaGx7wQ",
+        "color_light": "#e0fda1",
+        "color_dark": "#3a746c"
+      },
+      {
+        "name": "Sap Labs",
+        "slug": "sap-labs",
+        "logo": null,
+        "gitSynced": true,
+        "id": "7fcOE93wQKq80ffNsKOYOQ",
+        "color_light": "#9fc9a4",
+        "color_dark": "#952d7d"
+      },
+      {
+        "name": "Browserstack",
+        "slug": "browserstack",
+        "logo": null,
+        "gitSynced": true,
+        "id": "hSM29jPbSDmq9lizztvYpw",
+        "color_light": "#f6d2d8",
+        "color_dark": "#449d45"
+      },
+      {
+        "name": "Salesforce",
+        "slug": "salesforce",
+        "logo": null,
+        "gitSynced": true,
+        "id": "oKexWlrrQaG4F5XFmIFXuA",
+        "color_light": "#d2c9a8",
+        "color_dark": "#3e9078"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "ANizeAU9TZaOWqGop3GZ1Q"
+  },
+  "timestamp": "2026-12-04T11:17:06.997480165Z"
+}

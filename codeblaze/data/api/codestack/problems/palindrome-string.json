@@ -1,0 +1,86 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Palindrome String",
+    "slug": "palindrome-string",
+    "description": "<p>Given a string <strong>s</strong>, find if it is a palindrome. A string is considered a palindrome if it reads the same forwards and backwards.</p><p><strong>Examples :</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"abba\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: \"abba\" reads the same forwards and backwards, so it is a palindrome.</div><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"abc\" </div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: \"abc\" does not read the same forwards and backwards, so it is not a palindrome.</div></div><p><strong>Constraints:</strong></p><p>1 ≤ s.size() ≤ 10<sup>6</sup></p><p>s consists only of lowercase English alphabets</p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://www.geeksforgeeks.org/problems/palindrome-string0817/1",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-11",
+    "filename": "palindrome_string.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Paytm",
+        "slug": "paytm",
+        "logo": null,
+        "gitSynced": true,
+        "id": "epdPxcQoRmago8r6tDjlOA",
+        "color_light": "#cecdbc",
+        "color_dark": "#5b6b59"
+      },
+      {
+        "name": "Zoho",
+        "slug": "zoho",
+        "logo": null,
+        "gitSynced": true,
+        "id": "mRmFRiiTRIaAlvvexGs6Jw",
+        "color_light": "#bbbee7",
+        "color_dark": "#3a4398"
+      },
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      },
+      {
+        "name": "Deshaw",
+        "slug": "deshaw",
+        "logo": null,
+        "gitSynced": true,
+        "id": "WiwPrlJhTWCNy6RMS2hr3g",
+        "color_light": "#c9cee8",
+        "color_dark": "#9c493b"
+      },
+      {
+        "name": "Cisco",
+        "slug": "cisco",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Pb9ZSO2jTISg8CCRaGx7wQ",
+        "color_light": "#e0fda1",
+        "color_dark": "#3a746c"
+      },
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "znDYNAmSRa2n44tOA42WQ",
+        "color_light": "#cbf8cd",
+        "color_dark": "#939388"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "ebrZVqqzSm1DmKeUaOCNQ"
+  },
+  "timestamp": "2026-12-04T11:17:00.751190319Z"
+}

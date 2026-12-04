@@ -1,0 +1,158 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Maximum Subarray",
+    "slug": "maximum-subarray",
+    "description": "<p>Given an integer array <code>nums</code>, find the  with the largest sum, and return <em>its sum</em>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [-2,1,-3,4,-1,2,1,-5,4]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 6</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The subarray [4,-1,2,1] has the largest sum 6.</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [1]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 1</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The subarray [1] has the largest sum 1.</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: nums = [5,4,-1,7,8]</div><div class=\"ql-code-block\" data-language=\"plain\">Output: 23</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: The subarray [5,4,-1,7,8] has the largest sum 23.</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>-10<sup>4</sup> &lt;= nums[i] &lt;= 10<sup>4</sup></code></li></ol><p> </p><p><strong>Follow up:</strong> If you have figured out the <code>O(n)</code> solution, try coding another solution using the <strong>divide and conquer</strong> approach, which is more subtle.</p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/maximum-subarray/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "MEDIUM",
+    "dateAdded": "2026-12-01",
+    "filename": "maximum_subarray.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Linkedin",
+        "slug": "linkedin",
+        "logo": null,
+        "gitSynced": true,
+        "id": "sb89i3aRCmpqUY0MRBU7w",
+        "color_light": "#a7e8b2",
+        "color_dark": "#8a4925"
+      },
+      {
+        "name": "Adobe",
+        "slug": "adobe",
+        "logo": null,
+        "gitSynced": true,
+        "id": "FqLaWysCTUuwSu9XTX54aw",
+        "color_light": "#afbbde",
+        "color_dark": "#572858"
+      },
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "znDYNAmSRa2n44tOA42WQ",
+        "color_light": "#cbf8cd",
+        "color_dark": "#939388"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EUTklqWTFmYBFuuNuM88g",
+        "color_light": "#baec9f",
+        "color_dark": "#207330"
+      },
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "j77dodKSneu6k0TSibWgw",
+        "color_light": "#addfa9",
+        "color_dark": "#1f8b8a"
+      },
+      {
+        "name": "Google",
+        "slug": "google",
+        "logo": null,
+        "gitSynced": true,
+        "id": "NdulybKySWOtW5E72KxhA",
+        "color_light": "#d5b6c2",
+        "color_dark": "#6e883d"
+      },
+      {
+        "name": "Bloomberg",
+        "slug": "bloomberg",
+        "logo": null,
+        "gitSynced": true,
+        "id": "UggvXCWzSQCbiFPgMUdALg",
+        "color_light": "#f9b9da",
+        "color_dark": "#442b78"
+      },
+      {
+        "name": "Uber",
+        "slug": "uber",
+        "logo": null,
+        "gitSynced": true,
+        "id": "7W0rP5ZQRQCOqptBZc9ThA",
+        "color_light": "#fad4e9",
+        "color_dark": "#864529"
+      },
+      {
+        "name": "Oracle",
+        "slug": "oracle",
+        "logo": null,
+        "gitSynced": true,
+        "id": "92N1IOQVQvSLjrRdaCEQFg",
+        "color_light": "#fba5dd",
+        "color_dark": "#507435"
+      },
+      {
+        "name": "Jpmorgan",
+        "slug": "jpmorgan",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EM0tlvMISSakA9H8YQL5Q",
+        "color_light": "#aef6ec",
+        "color_dark": "#73732a"
+      },
+      {
+        "name": "Cisco",
+        "slug": "cisco",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Pb9ZSO2jTISg8CCRaGx7wQ",
+        "color_light": "#e0fda1",
+        "color_dark": "#3a746c"
+      },
+      {
+        "name": "Samsung",
+        "slug": "samsung",
+        "logo": null,
+        "gitSynced": true,
+        "id": "Vy8Bt9HBQSare2OISl1H3w",
+        "color_light": "#feb6dd",
+        "color_dark": "#99595b"
+      },
+      {
+        "name": "Goldman Sachs",
+        "slug": "goldman-sachs",
+        "logo": null,
+        "gitSynced": true,
+        "id": "6qr3ZwTsTkejxMhrP24sIQ",
+        "color_light": "#f4d0eb",
+        "color_dark": "#563a8b"
+      },
+      {
+        "name": "Servicenow",
+        "slug": "servicenow",
+        "logo": null,
+        "gitSynced": true,
+        "id": "xalHjixvSUqMXSIXHqAvag",
+        "color_light": "#fcb3f2",
+        "color_dark": "#3c852e"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "Ksx93tuTdSnHXYhbzGHw"
+  },
+  "timestamp": "2026-12-04T11:16:55.605224943Z"
+}

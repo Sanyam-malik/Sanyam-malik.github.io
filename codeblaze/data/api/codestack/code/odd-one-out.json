@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Basics/odd_one_out.java\n*/\npackage Basics;\nimport java.io.BufferedReader;\nimport java.io.IOException;\nimport java.io.InputStreamReader;\nimport java.util.StringTokenizer;\n\npublic class Main {\n\n  public static void main(String[] args) throws IOException {\n    BufferedReader br = new BufferedReader(new InputStreamReader(System.in));\n\n    int t = Integer.parseInt(br.readLine().trim());\n\n    while (t-->0) {\n      StringTokenizer st = new StringTokenizer(br.readLine().trim());\n\n      int a = Integer.parseInt(st.nextToken());\n      int b = Integer.parseInt(st.nextToken());\n      int c = Integer.parseInt(st.nextToken());\n\n      if (a == b) {\n        System.out.println(c);\n      } else if (b == c) {\n        System.out.println(a);\n      } else {\n        System.out.println(b);\n      }\n\n    }\n  }\n}",
-  "timestamp": "2026-12-04T05:36:11.820679246Z"
+  "timestamp": "2026-12-04T11:17:29.482860221Z"
 }

@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Basics/power_of_two.java\n*/\npackage Basics;\n\nclass Solution {\n    public boolean isPowerOfTwo(int n) {\n        return n > 0 && (n & (n - 1)) == 0;\n    }\n}",
-  "timestamp": "2026-12-04T05:36:15.064050192Z"
+  "timestamp": "2026-12-04T11:17:31.685685632Z"
 }

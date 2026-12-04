@@ -1,0 +1,113 @@
+{
+  "message": "success",
+  "problem": {
+    "name": "Valid Palindrome",
+    "slug": "valid-palindrome",
+    "description": "<p>A phrase is a <strong>palindrome</strong> if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.</p><p>Given a string <code>s</code>, return <code>true</code><em> if it is a </em><strong><em>palindrome</em></strong><em>, or </em><code>false</code><em> otherwise</em>.</p><p> </p><p><strong>Example 1:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"A man, a plan, a canal: Panama\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: \"amanaplanacanalpanama\" is a palindrome.</div></div><p><strong>Example 2:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \"race a car\"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: false</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: \"raceacar\" is not a palindrome.</div></div><p><strong>Example 3:</strong></p><div class=\"ql-code-block-container\" spellcheck=\"false\"><div class=\"ql-code-block\" data-language=\"plain\">Input: s = \" \"</div><div class=\"ql-code-block\" data-language=\"plain\">Output: true</div><div class=\"ql-code-block\" data-language=\"plain\">Explanation: s is an empty string \"\" after removing non-alphanumeric characters.</div><div class=\"ql-code-block\" data-language=\"plain\">Since an empty string reads the same forward and backward, it is a palindrome.</div></div><p> </p><p><strong>Constraints:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>1 &lt;= s.length &lt;= 2  10<sup>5</sup></code></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><code>s</code> consists only of printable ASCII characters.</li></ol><p><br></p>",
+    "type": {
+      "name": "Arrays",
+      "slug": "arrays",
+      "description": null,
+      "gitSynced": true,
+      "id": "JQrqSMcnT2evmzxOSHaSpA"
+    },
+    "url": "https://leetcode.com/problems/valid-palindrome/description/",
+    "status": "COMPLETED",
+    "notes": null,
+    "level": "EASY",
+    "dateAdded": "2026-11-02",
+    "filename": "valid_palindrome.java",
+    "sheetItemStatus": true,
+    "includeCount": true,
+    "gitSynced": true,
+    "instructions": [],
+    "testCases": [],
+    "companies": [
+      {
+        "name": "Adobe",
+        "slug": "adobe",
+        "logo": null,
+        "gitSynced": true,
+        "id": "FqLaWysCTUuwSu9XTX54aw",
+        "color_light": "#afbbde",
+        "color_dark": "#572858"
+      },
+      {
+        "name": "Meta",
+        "slug": "meta",
+        "logo": null,
+        "gitSynced": true,
+        "id": "znDYNAmSRa2n44tOA42WQ",
+        "color_light": "#cbf8cd",
+        "color_dark": "#939388"
+      },
+      {
+        "name": "Amazon",
+        "slug": "amazon",
+        "logo": null,
+        "gitSynced": true,
+        "id": "tfKr4B34QrS8CR74F7wlA",
+        "color_light": "#b5cbb0",
+        "color_dark": "#375f81"
+      },
+      {
+        "name": "Apple",
+        "slug": "apple",
+        "logo": null,
+        "gitSynced": true,
+        "id": "EUTklqWTFmYBFuuNuM88g",
+        "color_light": "#baec9f",
+        "color_dark": "#207330"
+      },
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "logo": null,
+        "gitSynced": true,
+        "id": "j77dodKSneu6k0TSibWgw",
+        "color_light": "#addfa9",
+        "color_dark": "#1f8b8a"
+      },
+      {
+        "name": "Bloomberg",
+        "slug": "bloomberg",
+        "logo": null,
+        "gitSynced": true,
+        "id": "UggvXCWzSQCbiFPgMUdALg",
+        "color_light": "#f9b9da",
+        "color_dark": "#442b78"
+      },
+      {
+        "name": "Wayfair",
+        "slug": "wayfair",
+        "logo": null,
+        "gitSynced": true,
+        "id": "pvxmCiVS9mfA6WgMg2Mw",
+        "color_light": "#d5c4a9",
+        "color_dark": "#326088"
+      },
+      {
+        "name": "Yandex",
+        "slug": "yandex",
+        "logo": null,
+        "gitSynced": true,
+        "id": "dkUiqdg1SOWUpjEplsXEQ",
+        "color_light": "#deedf5",
+        "color_dark": "#7c8d8d"
+      },
+      {
+        "name": "American Express",
+        "slug": "american-express",
+        "logo": null,
+        "gitSynced": true,
+        "id": "DZx3uNevTxiqRXBH7rFEqQ",
+        "color_light": "#b8b5ee",
+        "color_dark": "#315925"
+      }
+    ],
+    "remarks": [],
+    "concepts": [],
+    "id": "JpNjTexKRZqO97Wd1rmC1g"
+  },
+  "timestamp": "2026-12-04T11:17:11.421442810Z"
+}

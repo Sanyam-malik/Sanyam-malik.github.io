@@ -1,5 +1,5 @@
 {
   "message": "success",
   "content": "/*\nFile: <root>/src/Basics/the_deadly_sin.java\n*/\nimport java.io.*;\nimport java.util.*;\n\nclass Codechef {\n    public static void main(String[] args) throws Exception {\n        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));\n        int t = Integer.parseInt(br.readLine());\n\n        StringBuilder sb = new StringBuilder();\n\n        while (t-- > 0) {\n            StringTokenizer st = new StringTokenizer(br.readLine());\n            long x = Long.parseLong(st.nextToken());\n            long y = Long.parseLong(st.nextToken());\n\n            while (true) {\n                if (x == y || x == 0 || y == 0)\n                    break;\n                else if (x > y) {\n                    if (x % y == 0)\n                        x = y;\n                    else\n                        x %= y;\n                } else {\n                    if (y % x == 0)\n                        y = x;\n                    else\n                        y %= x;\n                }\n            }\n\n            sb.append(x + y).append('\\n');\n        }\n\n        System.out.print(sb);\n    }\n}",
-  "timestamp": "2026-12-04T05:36:23.894542537Z"
+  "timestamp": "2026-12-04T11:17:39.075045870Z"
 }
